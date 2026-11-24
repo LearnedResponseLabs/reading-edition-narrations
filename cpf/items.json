@@ -1,0 +1,408 @@
+{
+ "note": "The narrated pages by item; page is relative to this folder.",
+ "items": {
+  "S01": {
+   "page": "cpf/S01/index.html",
+   "label": "S01 · flagship",
+   "seconds": 343.6
+  },
+  "S40": {
+   "page": "cpf/S40/index.html",
+   "label": "S40 · karp_minor",
+   "seconds": 336.1
+  },
+  "S05": {
+   "page": "cpf/S05/index.html",
+   "label": "S05 · part_le_sq_comass",
+   "seconds": 308.7
+  },
+  "S12": {
+   "page": "cpf/S12/index.html",
+   "label": "S12 · evenPairs_order",
+   "seconds": 344.6
+  },
+  "S22": {
+   "page": "cpf/S22/index.html",
+   "label": "S22 · wirtinger_value",
+   "seconds": 330.9
+  },
+  "S28": {
+   "page": "cpf/S28/index.html",
+   "label": "S28 · wedge_line_comass",
+   "seconds": 325.6
+  },
+  "H1": {
+   "page": "cpf/H1/index.html",
+   "label": "H1 · ranges",
+   "seconds": 287.1
+  },
+  "H2": {
+   "page": "cpf/H2/index.html",
+   "label": "H2 · full row rank",
+   "seconds": 275.1
+  },
+  "INT1": {
+   "page": "cpf/INT1/index.html",
+   "label": "INT1 · part and the participation ratio",
+   "seconds": 341.9,
+   "rows": [
+    "CyclicPoint.part",
+    "PG.participation",
+    "PG.total",
+    "PG.squares",
+    "CyclicPoint.bases",
+    "TP.maxMinor",
+    "TP.index",
+    "TP.Subset",
+    "CyclicPoint.plucker"
+   ]
+  },
+  "INT2": {
+   "page": "cpf/INT2/index.html",
+   "label": "INT2 · PositiveMaximal and SamePlane",
+   "seconds": 295.8,
+   "rows": [
+    "CyclicPoint.PositiveMaximal",
+    "CyclicPoint.Bases",
+    "CyclicPoint.plucker",
+    "CyclicPoint.FullRowRank",
+    "CyclicPoint.SamePlane"
+   ]
+  },
+  "INT5": {
+   "page": "cpf/INT5/index.html",
+   "label": "INT5 · cyclicValue, evenPairs and oddPairs",
+   "seconds": 321.2,
+   "rows": [
+    "CyclicPoint.Layer6.cyclicValue",
+    "CyclicPoint.Layer6.evenPairs",
+    "CyclicPoint.Layer6.oddPairs"
+   ]
+  },
+  "S02": {
+   "page": "cpf/S02/index.html",
+   "label": "S02 · karp_part",
+   "seconds": 70.1,
+   "base": "S01"
+  },
+  "S03": {
+   "page": "cpf/S03/index.html",
+   "label": "S03 · cyclicValue_self",
+   "seconds": 79.6,
+   "base": "S02"
+  },
+  "S34": {
+   "page": "cpf/S34/index.html",
+   "label": "S34 · flagship_bound",
+   "seconds": 90.3,
+   "base": "S01"
+  },
+  "S35": {
+   "page": "cpf/S35/index.html",
+   "label": "S35 · flagship_equality",
+   "seconds": 86.5,
+   "base": "S34"
+  },
+  "S43": {
+   "page": "cpf/S43/index.html",
+   "label": "S43 · zero_minor_strict",
+   "seconds": 81.1,
+   "base": "S34"
+  },
+  "S44": {
+   "page": "cpf/S44/index.html",
+   "label": "S44 · nonneg_bound_equality",
+   "seconds": 271.6
+  },
+  "S45": {
+   "page": "cpf/S45/index.html",
+   "label": "S45 · nonneg_boundary_strict",
+   "seconds": 76.4,
+   "base": "S44"
+  },
+  "INT3": {
+   "page": "cpf/INT3/index.html",
+   "label": "INT3 · karp and karpMinorValue",
+   "seconds": 318.3,
+   "rows": [
+    "CyclicPoint.Layer6.karp",
+    "CyclicPoint.Layer6.karpMinorValue"
+   ]
+  },
+  "INT9": {
+   "page": "cpf/INT9/index.html",
+   "label": "INT9 · twistedShift",
+   "seconds": 255.6,
+   "rows": [
+    "CyclicPoint.twistedShift"
+   ]
+  },
+  "S36": {
+   "page": "cpf/S36/index.html",
+   "label": "S36 · karp_even_frame",
+   "seconds": 347.9
+  },
+  "S37": {
+   "page": "cpf/S37/index.html",
+   "label": "S37 · karp_odd_frame",
+   "seconds": 108.7,
+   "base": "S36"
+  },
+  "S38": {
+   "page": "cpf/S38/index.html",
+   "label": "S38 · even_value",
+   "seconds": 332.6
+  },
+  "S39": {
+   "page": "cpf/S39/index.html",
+   "label": "S39 · odd_value",
+   "seconds": 102.6,
+   "base": "S38"
+  },
+  "S41": {
+   "page": "cpf/S41/index.html",
+   "label": "S41 · karp_positive",
+   "seconds": 79.5,
+   "base": "S40"
+  },
+  "S42": {
+   "page": "cpf/S42/index.html",
+   "label": "S42 · karp_twistedShift",
+   "seconds": 315.1
+  },
+  "H7": {
+   "page": "cpf/H7/index.html",
+   "label": "H7 · the comass as a hypothesis",
+   "seconds": 260.7
+  },
+  "INT4": {
+   "page": "cpf/INT4/index.html",
+   "label": "INT4 · formEval, IsComass, Attains and the Pfaffian forms",
+   "seconds": 339.7,
+   "rows": [
+    "CyclicPoint.Layer8.IsComass",
+    "CyclicPoint.Layer8.formEval",
+    "CyclicPoint.Layer8b.allOnes",
+    "CyclicPoint.Layer8.Attains",
+    "CyclicPoint.Layer8.powerForm",
+    "PG.LinearAlgebra.pf",
+    "PG.LinearAlgebra.pfPartner",
+    "PG.LinearAlgebra.pfDelete",
+    "CyclicPoint.Layer8b.wedgeOne",
+    "CyclicPoint.Layer8b.eraseAt"
+   ]
+  },
+  "S04": {
+   "page": "cpf/S04/index.html",
+   "label": "S04 · part_mul_gram",
+   "seconds": 333.4
+  },
+  "S06": {
+   "page": "cpf/S06/index.html",
+   "label": "S06 · part_eq_sq_comass_iff",
+   "seconds": 84.3,
+   "base": "S05"
+  },
+  "S07": {
+   "page": "cpf/S07/index.html",
+   "label": "S07 · signMatrix_pf",
+   "seconds": 325.5
+  },
+  "S08": {
+   "page": "cpf/S08/index.html",
+   "label": "S08 · allOnes_even_eq",
+   "seconds": 344.4
+  },
+  "S09": {
+   "page": "cpf/S09/index.html",
+   "label": "S09 · allOnes_odd_eq",
+   "seconds": 103.0,
+   "base": "S08"
+  },
+  "INT7": {
+   "page": "cpf/INT7/index.html",
+   "label": "INT7 · the sign kernel, its compression and the Fourier frames",
+   "seconds": 351.8,
+   "rows": [
+    "CyclicPoint.weightedSign",
+    "CyclicPoint.signMatrix",
+    "CyclicPoint.Layer6.ones",
+    "CyclicPoint.Layer6.evenFourier",
+    "CyclicPoint.Layer3.Orthonormal",
+    "CyclicPoint.Layer3.firstColumns",
+    "CyclicPoint.Layer3.gram",
+    "CyclicPoint.Layer3.IsTopEigenspace",
+    "CyclicPoint.Layer3.compressed",
+    "CyclicPoint.Layer1.projection",
+    "CyclicPoint.Layer1.normSq",
+    "CyclicPoint.Layer6.oddFourier",
+    "CyclicPoint.Layer3.columnsPerp",
+    "CyclicPoint.Layer3.lineFrame"
+   ]
+  },
+  "S10": {
+   "page": "cpf/S10/index.html",
+   "label": "S10 · evenFourier_orthonormal",
+   "seconds": 356.3
+  },
+  "S11": {
+   "page": "cpf/S11/index.html",
+   "label": "S11 · evenFourier_eigen",
+   "seconds": 349.6
+  },
+  "S13": {
+   "page": "cpf/S13/index.html",
+   "label": "S13 · evenFourier_top",
+   "seconds": 358.3
+  },
+  "S14": {
+   "page": "cpf/S14/index.html",
+   "label": "S14 · oddFourier_frame",
+   "seconds": 119.4,
+   "base": "S10"
+  },
+  "S15": {
+   "page": "cpf/S15/index.html",
+   "label": "S15 · oddFourier_eigen",
+   "seconds": 105.8,
+   "base": "S11"
+  },
+  "S16": {
+   "page": "cpf/S16/index.html",
+   "label": "S16 · oddPairs_order",
+   "seconds": 96.4,
+   "base": "S12"
+  },
+  "S17": {
+   "page": "cpf/S17/index.html",
+   "label": "S17 · oddFourier_top",
+   "seconds": 99.8,
+   "base": "S13"
+  },
+  "H3": {
+   "page": "cpf/H3/index.html",
+   "label": "H3 · the gap and range hypotheses",
+   "seconds": 295.2
+  },
+  "H5": {
+   "page": "cpf/H5/index.html",
+   "label": "H5 · skew matrix and given normal form",
+   "seconds": 319.4
+  },
+  "H6": {
+   "page": "cpf/H6/index.html",
+   "label": "H6 · interlacing hypotheses",
+   "seconds": 302.5
+  },
+  "INT6": {
+   "page": "cpf/INT6/index.html",
+   "label": "INT6 · SkewNormalForm, pairBlock and topEig",
+   "seconds": 341.0,
+   "rows": [
+    "CyclicPoint.Layer8.SkewNormalForm",
+    "CyclicPoint.Layer3.pairBlock",
+    "CyclicPoint.Layer8.topEig"
+   ]
+  },
+  "S18": {
+   "page": "cpf/S18/index.html",
+   "label": "S18 · skewNormalForm_exists",
+   "seconds": 347.2
+  },
+  "S19": {
+   "page": "cpf/S19/index.html",
+   "label": "S19 · compression_interlacing",
+   "seconds": 343.3
+  },
+  "S20": {
+   "page": "cpf/S20/index.html",
+   "label": "S20 · interlacing_equality",
+   "seconds": 97.7,
+   "base": "S19"
+  },
+  "S21": {
+   "page": "cpf/S21/index.html",
+   "label": "S21 · powerForm_eval",
+   "seconds": 340.4
+  },
+  "S23": {
+   "page": "cpf/S23/index.html",
+   "label": "S23 · wirtinger_rigid",
+   "seconds": 90.5,
+   "base": "S22"
+  },
+  "H4": {
+   "page": "cpf/H4/index.html",
+   "label": "H4 · the wedge-line hypotheses",
+   "seconds": 275.1
+  },
+  "H8": {
+   "page": "cpf/H8/index.html",
+   "label": "H8 · the frames of restriction",
+   "seconds": 264.0
+  },
+  "INT8": {
+   "page": "cpf/INT8/index.html",
+   "label": "INT8 · OnPerp, perpProj, IsComassPerp and pullback",
+   "seconds": 350.2,
+   "rows": [
+    "CyclicPoint.Layer8b.OnPerp",
+    "CyclicPoint.Layer8b.perpProj",
+    "CyclicPoint.Layer8b.IsComassPerp",
+    "CyclicPoint.Layer8b.pullback"
+   ]
+  },
+  "S24": {
+   "page": "cpf/S24/index.html",
+   "label": "S24 · pullback_eval",
+   "seconds": 337.2
+  },
+  "S25": {
+   "page": "cpf/S25/index.html",
+   "label": "S25 · pullback_powerForm",
+   "seconds": 337.8
+  },
+  "S26": {
+   "page": "cpf/S26/index.html",
+   "label": "S26 · pullback_attains",
+   "seconds": 350.7
+  },
+  "S27": {
+   "page": "cpf/S27/index.html",
+   "label": "S27 · wedgeOne_eval",
+   "seconds": 317.8
+  },
+  "S29": {
+   "page": "cpf/S29/index.html",
+   "label": "S29 · wedge_line_rigid",
+   "seconds": 359.9
+  },
+  "S30": {
+   "page": "cpf/S30/index.html",
+   "label": "S30 · wedge_eta_comass",
+   "seconds": 95.1,
+   "base": "S28"
+  },
+  "S31": {
+   "page": "cpf/S31/index.html",
+   "label": "S31 · wedge_powerForm_perp",
+   "seconds": 326.0
+  },
+  "H9": {
+   "page": "cpf/H9/index.html",
+   "label": "H9 · the degree ranges hm",
+   "seconds": 309.1
+  },
+  "S32": {
+   "page": "cpf/S32/index.html",
+   "label": "S32 · comass_allOnes_even",
+   "seconds": 355.3
+  },
+  "S33": {
+   "page": "cpf/S33/index.html",
+   "label": "S33 · comass_allOnes_odd",
+   "seconds": 84.5,
+   "base": "S32"
+  }
+ }
+}
