@@ -34,12 +34,12 @@
   "H1": {
    "page": "cpf/H1/index.html",
    "label": "H1 · ranges",
-   "seconds": 287.1
+   "seconds": 287.8
   },
   "H2": {
    "page": "cpf/H2/index.html",
    "label": "H2 · full row rank",
-   "seconds": 275.1
+   "seconds": 275.0
   },
   "INT1": {
    "page": "cpf/INT1/index.html",
@@ -112,7 +112,7 @@
   "S44": {
    "page": "cpf/S44/index.html",
    "label": "S44 · nonneg_bound_equality",
-   "seconds": 271.6
+   "seconds": 271.4
   },
   "S45": {
    "page": "cpf/S45/index.html",
@@ -140,18 +140,18 @@
   "S36": {
    "page": "cpf/S36/index.html",
    "label": "S36 · karp_even_frame",
-   "seconds": 347.9
+   "seconds": 348.8
   },
   "S37": {
    "page": "cpf/S37/index.html",
    "label": "S37 · karp_odd_frame",
-   "seconds": 108.7,
+   "seconds": 108.8,
    "base": "S36"
   },
   "S38": {
    "page": "cpf/S38/index.html",
    "label": "S38 · even_value",
-   "seconds": 332.6
+   "seconds": 332.9
   },
   "S39": {
    "page": "cpf/S39/index.html",
@@ -222,7 +222,7 @@
   "INT7": {
    "page": "cpf/INT7/index.html",
    "label": "INT7 · the sign kernel, its compression and the Fourier frames",
-   "seconds": 351.8,
+   "seconds": 352.3,
    "rows": [
     "CyclicPoint.weightedSign",
     "CyclicPoint.signMatrix",
@@ -243,34 +243,34 @@
   "S10": {
    "page": "cpf/S10/index.html",
    "label": "S10 · evenFourier_orthonormal",
-   "seconds": 356.3
+   "seconds": 357.1
   },
   "S11": {
    "page": "cpf/S11/index.html",
    "label": "S11 · evenFourier_eigen",
-   "seconds": 349.6
+   "seconds": 350.3
   },
   "S13": {
    "page": "cpf/S13/index.html",
    "label": "S13 · evenFourier_top",
-   "seconds": 358.3
+   "seconds": 358.2
   },
   "S14": {
    "page": "cpf/S14/index.html",
    "label": "S14 · oddFourier_frame",
-   "seconds": 119.4,
+   "seconds": 119.7,
    "base": "S10"
   },
   "S15": {
    "page": "cpf/S15/index.html",
    "label": "S15 · oddFourier_eigen",
-   "seconds": 105.8,
+   "seconds": 106.0,
    "base": "S11"
   },
   "S16": {
    "page": "cpf/S16/index.html",
    "label": "S16 · oddPairs_order",
-   "seconds": 96.4,
+   "seconds": 96.3,
    "base": "S12"
   },
   "S17": {
@@ -292,12 +292,12 @@
   "H6": {
    "page": "cpf/H6/index.html",
    "label": "H6 · interlacing hypotheses",
-   "seconds": 302.5
+   "seconds": 302.2
   },
   "INT6": {
    "page": "cpf/INT6/index.html",
    "label": "INT6 · SkewNormalForm, pairBlock and topEig",
-   "seconds": 341.0,
+   "seconds": 340.8,
    "rows": [
     "CyclicPoint.Layer8.SkewNormalForm",
     "CyclicPoint.Layer3.pairBlock",
@@ -307,17 +307,17 @@
   "S18": {
    "page": "cpf/S18/index.html",
    "label": "S18 · skewNormalForm_exists",
-   "seconds": 347.2
+   "seconds": 347.1
   },
   "S19": {
    "page": "cpf/S19/index.html",
    "label": "S19 · compression_interlacing",
-   "seconds": 343.3
+   "seconds": 343.2
   },
   "S20": {
    "page": "cpf/S20/index.html",
    "label": "S20 · interlacing_equality",
-   "seconds": 97.7,
+   "seconds": 97.4,
    "base": "S19"
   },
   "S21": {
