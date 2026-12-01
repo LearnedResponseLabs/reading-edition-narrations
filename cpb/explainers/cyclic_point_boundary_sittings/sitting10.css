@@ -1,0 +1,51 @@
+/* Sitting 10's scene (s10-S076): its own marks, in the page's colours (page.css), light and dark. Every rule is scoped
+   to the scene's section, so the eight earlier scenes draw as before. */
+#s10-S076 .picture svg .warn { fill: var(--negative); font-weight: 650; }
+#s10-S076 .picture svg .chi-line { font: 11.5px ui-monospace, monospace; font-variant-numeric: tabular-nums; }
+#s10-S076 .frac-rule { stroke: var(--ink); stroke-width: .8; }
+#s10-S076 .pair-chip { stroke: var(--rule); stroke-width: .6; }
+#s10-S076 .pair-chip.chosen { stroke: var(--positive); stroke-width: 1.2; }
+#s10-S076 .cutoff-mark { stroke: var(--negative); stroke-width: 2; stroke-dasharray: 4 3; }
+#s10-S076 .picture svg .bar-key { font-size: 9px; }
+#s10-S076 .gap-band { fill: var(--chosen); fill-opacity: .55; stroke: none; }
+#s10-S076 .cutoff { stroke: var(--negative); stroke-width: 1.6; stroke-dasharray: 4 3; }
+#s10-S076 .eig { fill: var(--surface); stroke: var(--accent); stroke-width: 1.4; }
+#s10-S076 .eig.in-frame { fill: var(--accent); }
+#s10-S076 .eig.kernel { fill: var(--muted); stroke: var(--muted); }
+#s10-S076 .quotient.yq { fill: var(--positive); stroke: var(--surface); stroke-width: 1; }
+#s10-S076 .quotient.xq { fill: var(--surface); stroke: var(--negative); stroke-width: 2; }
+#s10-S076 .row-box { fill: none; stroke: none; }
+#s10-S076 .picture svg .row-box.picked { fill: var(--chosen); fill-opacity: .7; stroke: var(--ink); stroke-width: 1.6; }
+#s10-S076 .line-column { fill: var(--matrix); stroke: var(--positive); stroke-width: 1; }
+#s10-S076 .plane-disk { fill: var(--chosen); fill-opacity: .5; stroke: var(--accent); stroke-width: 1.4; }
+#s10-S076 .out-line { stroke: var(--negative); stroke-width: 1.4; stroke-dasharray: 5 3; }
+#s10-S076 .faint-axis { stroke-opacity: .55; }
+#s10-S076 .vec.y-vec .shaft { stroke: var(--positive); stroke-width: 2.4; }
+#s10-S076 .vec.y-vec .head { fill: var(--positive); }
+#s10-S076 .picture svg :is(.cutoff-mark, .cutoff, .out-line):is(.lit, .hot) { stroke: var(--focus); stroke-width: 2.6; }
+#s10-S076 .picture svg .eig:is(.lit, .hot), #s10-S076 [data-geometry^="spectrum-pair"]:is(.lit, .hot) .eig { stroke: var(--focus); stroke-width: 2.4; }
+#s10-S076 .picture svg .row-box:is(.lit, .hot) { fill: var(--focus); fill-opacity: .18; stroke: var(--focus); stroke-width: 2; }
+#s10-S076 .picture svg .gap-band:is(.lit, .hot) { fill: var(--focus); fill-opacity: .3; }
+/* a minor's bar is drawn over its clickable column (.bar-hit), which takes the pointer for it */
+#s10-S076 .picture svg :is(.pbar, .nbar)[data-bar^="minor-"] { pointer-events: none; }
+/* the focus ring over the scene's own strokes (a chosen pair's, a picked bar's) */
+#s10-S076 .picture svg [tabindex]:focus-visible { stroke: var(--focus); stroke-width: 3; stroke-dasharray: none; }
+/* The explore panel's narrow frame (embed without fit, under 600 px; the edition's 306 × 720): this scene has 17
+   controls, so its two drawings stand side by side above them and every slider but the weights is one line (its
+   name, the slider, its value), as the weights already are there. The page, the edition's wider frames and a
+   narration's frames (fit) keep the shared layout. */
+@media (max-width: 599px) {
+  :root[data-embed="1"][data-fit="0"] #s10-S076 .panels { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-areas: "a b" "c c" "d d"; gap: 6px; align-items: start; }
+  :root[data-embed="1"][data-fit="0"] #s10-S076 .panel { display: contents; }
+  :root[data-embed="1"][data-fit="0"] #s10-S076 .panel > .picture { grid-area: a; }
+  :root[data-embed="1"][data-fit="0"] #s10-S076 .plot-panel > .picture { grid-area: b; }
+  :root[data-embed="1"][data-fit="0"] #s10-S076 .panel > .controls { grid-area: c; }
+  :root[data-embed="1"][data-fit="0"] #s10-S076 .plot-panel > .controls { grid-area: d; }
+  :root[data-embed="1"][data-fit="0"] #s10-S076 .control:not(.weight):has(> input[type=range]) { grid-column: 1 / -1;
+    grid-template-columns: auto minmax(60px, 1fr) auto; align-items: center; gap: 0 6px; }
+  :root[data-embed="1"][data-fit="0"] #s10-S076 .control:not(.weight):has(> input[type=range]) label { display: contents; }
+  :root[data-embed="1"][data-fit="0"] #s10-S076 .control:not(.weight):has(> input[type=range]) label span { order: 0; white-space: nowrap; font-size: .76rem; }
+  :root[data-embed="1"][data-fit="0"] #s10-S076 .control:not(.weight):has(> input[type=range]) input { order: 1; height: 20px; }
+  :root[data-embed="1"][data-fit="0"] #s10-S076 .control:not(.weight):has(> input[type=range]) output { order: 2; min-width: 2.6em; text-align: right; }
+}

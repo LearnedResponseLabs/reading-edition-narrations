@@ -1,0 +1,545 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>The cyclic point boundary, by sitting</title>
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="common/frame.css">
+<link rel="stylesheet" href="page.css">
+<link rel="stylesheet" href="sitting10.css">
+<link rel="stylesheet" href="sitting11.css">
+<link rel="stylesheet" href="sitting12.css">
+<link rel="stylesheet" href="sitting13.css">
+<link rel="stylesheet" href="sitting14.css">
+<link rel="stylesheet" href="sitting15.css">
+<link rel="stylesheet" href="sitting16.css">
+<script defer src="common/exact.js"></script>
+<script defer src="data.js"></script>
+<script defer src="numbers.js"></script>
+<script defer src="core.js"></script>
+<script defer src="visual.js"></script>
+<script defer src="geometry.js"></script>
+<script defer src="plots.js"></script>
+<script defer src="sittings58.js"></script>
+<script defer src="plots58.js"></script>
+<script defer src="sitting10.js"></script>
+<script defer src="plots10.js"></script>
+<script defer src="sitting11.js"></script>
+<script defer src="plots11.js"></script>
+<script defer src="sitting12.js"></script>
+<script defer src="plots12.js"></script>
+<script defer src="sitting13.js"></script>
+<script defer src="plots13.js"></script>
+<script defer src="sitting14.js"></script>
+<script defer src="plots14.js"></script>
+<script defer src="sitting15.js"></script>
+<script defer src="plots15.js"></script>
+<script defer src="sitting16.js"></script>
+<script defer src="plots16.js"></script>
+<script defer src="common/frame.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<main>
+<header class="series-header" id="page-header">
+<h1>The cyclic point boundary</h1>
+<label class="theme-control">Appearance <select id="theme"><option value="auto">System</option><option value="light">Light</option><option value="dark">Dark</option></select></label>
+</header>
+
+<noscript><p>Turn on JavaScript for the figures and sliders.</p></noscript>
+<div id="episodes">
+<section id="s01-S009" role="tabpanel" aria-labelledby="tab-s01-S009" tabindex="0" hidden>
+<div class="item-line"><span>Sitting 1 · S009</span><button type="button" class="note-badge" aria-label="Note: What to look for" aria-controls="note-s01-S009" aria-expanded="false">i</button></div>
+<div class="note" id="note-s01-S009" hidden><strong>What to look for</strong><span>Click a bar, or two columns in turn, to select a minor: its columns are boxed, its parallelogram outlined, and its 2 × 2 determinant written out. Increase a: column 3 tilts and Δ₃₄ pulls ahead while the support stays at five. Part(a) touches the bound 5 only at a = 1, where the five minors are equal.</span></div>
+<h2 class="question">When does Part equal the number of surviving minors?</h2>
+<figure aria-label="A two-row matrix and its six maximal minors">
+<div class="panels">
+<div class="panel">
+<div class="picture">
+<svg id="drawing-s01-S009" viewBox="0 0 360 270" role="img" aria-label="A two-row matrix and its six maximal minors"></svg>
+</div>
+<div class="controls" id="controls-s01-S009"></div>
+</div>
+</div>
+<div id="computed-s01-S009" class="exact-values" aria-live="polite"></div>
+<figcaption class="arithmetic">Both panels draw one state. The first panel is exact when every value is at an exact step, and shows decimals, marked ≈, between them; the plot&#x27;s values are rounded decimals.</figcaption>
+</figure>
+<div class="reading" id="source-s01-S009">
+<div class="look"><h3>What to look for</h3><p>Click a bar, or two columns in turn, to select a minor: its columns are boxed, its parallelogram outlined, and its 2 × 2 determinant written out. Increase a: column 3 tilts and Δ₃₄ pulls ahead while the support stays at five. Part(a) touches the bound 5 only at a = 1, where the five minors are equal.</p></div>
+<h3>Statement</h3>
+<p>Let X have full row rank, and let F be a nonempty set of k-element column subsets. If the maximal minors on F all equal the same positive number and every maximal minor outside F vanishes, then Part(X) = |F|.</p>
+<p><code>CyclicPoint.cleanRepresentative</code> · Participation of a uniform representative</p>
+<p data-item="S009" data-source="prop:clean"><cite>The Regular Cyclic Point on the Boundary: Weighted Positivity and Participation Maxima on Collision Cells</cite> · Proposition 8</p>
+<p><span data-reading="S009" aria-disabled="true">Cyclic Point Boundary Edition · S009</span></p>
+<div class="topics"><span class="chip">S002 · Row change of minors</span> <span class="chip">S003 · Row change of Part</span> <span class="chip">S010 · Support bound</span> <span class="chip">INT1 · Definition of Part</span> <span class="chip">INT2 · Clean cells</span></div>
+</div>
+</section>
+<section id="s02-S056" role="tabpanel" aria-labelledby="tab-s02-S056" tabindex="0" hidden>
+<div class="item-line"><span>Sitting 2 · S056</span><button type="button" class="note-badge" aria-label="Note: What to look for" aria-controls="note-s02-S056" aria-expanded="false">i</button></div>
+<div class="note" id="note-s02-S056" hidden><strong>What to look for</strong><span>Click a column or its header to end block 1 there; the last column cannot. One column of each colour gives a 1 in the minor table, two from one block give 0: count the 1s against the product. t spreads the columns; under the turn φ, a column headed −j is column j, and Part does not change.</span></div>
+<h2 class="question">Why does Part multiply the two block sizes?</h2>
+<figure aria-label="The endpoint matrix and its ordered maximal minors">
+<div class="panels">
+<div class="panel">
+<div class="picture">
+<svg id="drawing-s02-S056" viewBox="0 0 360 290" role="img" aria-label="The endpoint matrix and its ordered maximal minors"></svg>
+</div>
+<div class="controls" id="controls-s02-S056"></div>
+</div>
+</div>
+<div id="computed-s02-S056" class="exact-values" aria-live="polite"></div>
+<figcaption class="arithmetic">Both panels draw one state. The first panel is exact when every value is at an exact step, and shows decimals, marked ≈, between them; the plot&#x27;s values are rounded decimals.</figcaption>
+</figure>
+<div class="reading" id="source-s02-S056">
+<div class="look"><h3>What to look for</h3><p>Click a column or its header to end block 1 there; the last column cannot. One column of each colour gives a 1 in the minor table, two from one block give 0: count the 1s against the product. t spreads the columns; under the turn φ, a column headed −j is column j, and Part does not change.</p></div>
+<h3>Statement</h3>
+<p>For a partition of the columns into k consecutive nonempty blocks, the participation of the endpoint matrix is the product of the block sizes.</p>
+<p><code>CyclicPoint.endpoint_part</code> · Participation of the endpoint matrix</p>
+<p data-item="S056" data-source="thm:collision thm:value"><cite>The Regular Cyclic Point on the Boundary: Weighted Positivity and Participation Maxima on Collision Cells</cite> · Proofs of Theorems 3 and 4, case q = k</p>
+<p><span data-reading="S056" aria-disabled="true">Cyclic Point Boundary Edition · S056</span></p>
+<div class="topics"><span class="chip">S053 · Transversal minors</span> <span class="chip">S054 · Support count</span> <span class="chip">S055 · Row rank</span> <span class="chip">INT3 · Ordered blocks</span></div>
+</div>
+</section>
+<section id="s03-S025" role="tabpanel" aria-labelledby="tab-s03-S025" tabindex="0" hidden>
+<div class="item-line"><span>Sitting 3 · S025</span><button type="button" class="note-badge" aria-label="Note: What to look for" aria-controls="note-s03-S025" aria-expanded="false">i</button></div>
+<div class="note" id="note-s03-S025" hidden><strong>What to look for</strong><span>Click a cell (i, j) to put row i into I and column j into J; a label changes one set. The dashed label goes next. SÂS is Âₙ at s = 𝟙: for n = 4, compare I = {1, 3}, J = {2, 4} with I = {1, 2}, J = {3, 4}. Weights keep the minor&#x27;s sign.</span></div>
+<h2 class="question">How do two row labels and two column labels pick a compound entry?</h2>
+<figure aria-label="The sign matrix, its selected two-by-two block and the determinant">
+<div class="panels">
+<div class="panel">
+<div class="picture">
+<svg id="drawing-s03-S025" viewBox="0 0 360 270" role="img" aria-label="The sign matrix, its selected two-by-two block and the determinant"></svg>
+</div>
+<div class="controls" id="controls-s03-S025"></div>
+</div>
+</div>
+<div id="computed-s03-S025" class="exact-values" aria-live="polite"></div>
+<figcaption class="arithmetic">Both panels draw one state. The first panel is exact when every value is at an exact step, and shows decimals, marked ≈, between them; the plot&#x27;s values are rounded decimals.</figcaption>
+</figure>
+<div class="reading" id="source-s03-S025">
+<div class="look"><h3>What to look for</h3><p>Click a cell (i, j) to put row i into I and column j into J; a label changes one set. The dashed label goes next. SÂS is Âₙ at s = 𝟙: for n = 4, compare I = {1, 3}, J = {2, 4} with I = {1, 2}, J = {3, 4}. Weights keep the minor&#x27;s sign.</p></div>
+<h3>Statement</h3>
+<p>For any even r and any two r-element subsets I and J of the labels, the minor of the sign matrix Âₙ on rows I and columns J is nonnegative. These minors are the entries of its r-th compound.</p>
+<p><code>CyclicPoint.Layer1.evenNonnegative</code> · Nonnegativity of even sign-matrix minors</p>
+<p data-item="S025" data-source="eq:even-tn"><cite>The Regular Cyclic Point on the Boundary: Weighted Positivity and Participation Maxima on Collision Cells</cite> · Proposition 14, equation (11)</p>
+<p><span data-reading="S025" aria-disabled="true">Cyclic Point Boundary Edition · S025</span></p>
+<div class="topics"><span class="chip">S021 · Disjoint labels</span> <span class="chip">S023 · Shared labels</span> <span class="chip">S026 · Single exchanges</span> <span class="chip">INT5 · The sign matrix</span></div>
+</div>
+</section>
+<section id="s04-S047" role="tabpanel" aria-labelledby="tab-s04-S047" tabindex="0" hidden>
+<div class="item-line"><span>Sitting 4 · S047</span><button type="button" class="note-badge" aria-label="Note: What to look for" aria-controls="note-s04-S047" aria-expanded="false">i</button></div>
+<div class="note" id="note-s04-S047" hidden><strong>What to look for</strong><span>Increase one weight. The unweighted border stays fixed while the signed cofactor terms change. Add the nine terms and compare with the factored entry. Here I = J = {1, 2, 3}, so the weight factor is the square of s₁s₂s₃. In the plot, the chart stays a convex polygon in label order.</span></div>
+<h2 class="question">How does the star border factor the contracted entry?</h2>
+<figure aria-label="The star-bordered sign block and its signed weighted cofactor terms">
+<div class="panels">
+<div class="panel">
+<div class="picture">
+<svg id="drawing-s04-S047" viewBox="0 0 360 252" role="img" aria-label="The star-bordered sign block and its signed weighted cofactor terms"></svg>
+</div>
+<div class="controls" id="controls-s04-S047"></div>
+</div>
+</div>
+<div id="computed-s04-S047" class="exact-values" aria-live="polite"></div>
+<figcaption class="arithmetic">Both panels draw one state. The first panel is exact when every value is at an exact step, and shows decimals, marked ≈, between them; the plot&#x27;s values are rounded decimals.</figcaption>
+</figure>
+<div class="reading" id="source-s04-S047">
+<div class="look"><h3>What to look for</h3><p>Increase one weight. The unweighted border stays fixed while the signed cofactor terms change. Add the nine terms and compare with the factored entry. Here I = J = {1, 2, 3}, so the weight factor is the square of s₁s₂s₃. In the plot, the chart stays a convex polygon in label order.</p></div>
+<h3>Statement</h3>
+<p>For any weights s and (k + 1)-element subsets I and J, set S = diag(s) and g = s. The contracted entry of SÂS against g equals the product of the weights on I, times the product on J, times the determinant of the sign block with row labels I and column labels J with 0 at the star corner, +1 along the top and −1 down the left.</p>
+<p><code>CyclicPoint.Layer1.oddFactorization</code> · Factorization of the odd contracted entry</p>
+<p data-item="S047" data-source="eq:odd-bordered"><cite>The Regular Cyclic Point on the Boundary: Weighted Positivity and Participation Maxima on Collision Cells</cite> · Proposition 15, equation (14)</p>
+<p><span data-reading="S047" aria-disabled="true">Cyclic Point Boundary Edition · S047</span></p>
+<div class="topics"><span class="chip">S046 · Border scaling</span> <span class="chip">S048 · Cofactor sum</span> <span class="chip">S049 · Odd nonnegativity</span> <span class="chip">INT6 · The star border</span></div>
+</div>
+</section>
+<section id="s05-S042" role="tabpanel" aria-labelledby="tab-s05-S042" tabindex="0" hidden>
+<div class="item-line"><span>Sitting 5 · S042</span><button type="button" class="note-badge" aria-label="Note: What to look for" aria-controls="note-s05-S042" aria-expanded="false">i</button></div>
+<div class="note" id="note-s05-S042" hidden><strong>What to look for</strong><span>The opening H is all ones, the second compound of Â₃, and H𝟙 = 3 · 𝟙. Give x a negative entry: here xᵀHx falls below |x|ᵀH|x|. Set two entries of H to 0 and the graph disconnects. The plot’s v stays inside the triangle while the graph is connected; cut a node off and v moves to a side.</span></div>
+<h2 class="question">Why is the top eigenvector of a connected nonnegative matrix positive?</h2>
+<figure aria-label="A symmetric nonnegative matrix, its graph, and a vector beside its absolute value">
+<div class="panels">
+<div class="panel">
+<div class="picture">
+<svg id="drawing-s05-S042" viewBox="0 0 360 266" role="img" aria-label="A symmetric nonnegative matrix, its graph, and a vector beside its absolute value"></svg>
+</div>
+<div class="controls" id="controls-s05-S042"></div>
+</div>
+</div>
+<div id="computed-s05-S042" class="exact-values" aria-live="polite"></div>
+<figcaption class="arithmetic">Both panels draw one state. The first panel is exact when every value is at an exact step, and shows decimals, marked ≈, between them; the plot&#x27;s values are rounded decimals.</figcaption>
+</figure>
+<div class="reading" id="source-s05-S042">
+<div class="look"><h3>What to look for</h3><p>The opening H is all ones, the second compound of Â₃, and H𝟙 = 3 · 𝟙. Give x a negative entry: here xᵀHx falls below |x|ᵀH|x|. Set two entries of H to 0 and the graph disconnects. The plot’s v stays inside the triangle while the graph is connected; cut a node off and v moves to a side.</p></div>
+<h3>Statement</h3>
+<p>Let H be a real symmetric matrix with nonnegative entries whose positive off-diagonal entries connect all labels. Then H has a Rayleigh maximum L and a strictly positive unit eigenvector v for L; the eigenvectors for L are exactly the multiples of v, and every nonzero one is strictly positive or strictly negative.</p>
+<p><code>PG.LinearAlgebra.symmetricPerron</code> · The symmetric Perron theorem</p>
+<p data-item="S042" data-source="prop:positivity-even prop:positivity-odd"><cite>The Regular Cyclic Point on the Boundary: Weighted Positivity and Participation Maxima on Collision Cells</cite> · Proofs of Propositions 14 and 15, the Perron–Frobenius step</p>
+<p><span data-reading="S042" aria-disabled="true">Cyclic Point Boundary Edition · S042</span></p>
+<div class="topics"><span class="chip">S035 · Rayleigh maximum</span> <span class="chip">S036 · Equality and eigenvectors</span> <span class="chip">S038 · Absolute values</span> <span class="chip">S032 · Strict positivity</span> <span class="chip">S033 · The even compound</span> <span class="chip">INT7 · The Perron data</span></div>
+</div>
+</section>
+<section id="s06-S063" role="tabpanel" aria-labelledby="tab-s06-S063" tabindex="0" hidden>
+<div class="item-line"><span>Sitting 6 · S063</span><button type="button" class="note-badge" aria-label="Note: What to look for" aria-controls="note-s06-S063" aria-expanded="false">i</button></div>
+<div class="note" id="note-s06-S063" hidden><strong>What to look for</strong><span>Opening: entries 1 to 6 above the diagonal, Pf A = 6 − 10 + 12 = 8, det A = 64. Term j shows the entry and the remaining block behind each term. For any entries, det A = (Pf A)². In the plot, Pf is affine in one entry and det is its square: they vanish together.</span></div>
+<h2 class="question">How does the first row build the Pfaffian of a 4 × 4 alternating matrix?</h2>
+<figure aria-label="A four-by-four alternating matrix, its first-row terms, its Pfaffian and its determinant">
+<div class="panels">
+<div class="panel">
+<div class="picture">
+<svg id="drawing-s06-S063" viewBox="0 0 360 248" role="img" aria-label="A four-by-four alternating matrix, its first-row terms, its Pfaffian and its determinant"></svg>
+</div>
+<div class="controls" id="controls-s06-S063"></div>
+</div>
+</div>
+<div id="computed-s06-S063" class="exact-values" aria-live="polite"></div>
+<figcaption class="arithmetic">Both panels draw one state. The first panel is exact when every value is at an exact step, and shows decimals, marked ≈, between them; the plot&#x27;s values are rounded decimals.</figcaption>
+</figure>
+<div class="reading" id="source-s06-S063">
+<div class="look"><h3>What to look for</h3><p>Opening: entries 1 to 6 above the diagonal, Pf A = 6 − 10 + 12 = 8, det A = 64. Term j shows the entry and the remaining block behind each term. For any entries, det A = (Pf A)². In the plot, Pf is affine in one entry and det is its square: they vanish together.</p></div>
+<h3>Statement</h3>
+<p>For a 2(m + 1) × 2(m + 1) matrix A, Pf A is the sum over j = 0, …, 2m of (−1)ʲ times the entry of A in row 0 and column j + 1 times the Pfaffian of A with rows and columns 0 and j + 1 removed, the remaining labels kept in increasing order.</p>
+<p><code>PG.LinearAlgebra.pf_expand</code> · First-row expansion of the Pfaffian</p>
+<p data-item="S063" data-source="prop:k2value"><cite>The Regular Cyclic Point on the Boundary: Weighted Positivity and Participation Maxima on Collision Cells</cite> · Proof of Proposition 19</p>
+<p><span data-reading="S063" aria-disabled="true">Cyclic Point Boundary Edition · S063</span></p>
+<div class="topics"><span class="chip">S062 · The 2 × 2 Pfaffian</span> <span class="chip">S064 · Remaining labels in order</span> <span class="chip">S067 · Congruence</span> <span class="chip">S068 · Pf² = det</span> <span class="chip">INT8 · The Pfaffian&#x27;s conventions</span></div>
+</div>
+</section>
+<section id="s07-S072" role="tabpanel" aria-labelledby="tab-s07-S072" tabindex="0" hidden>
+<div class="item-line"><span>Sitting 7 · S072</span><button type="button" class="note-badge" aria-label="Note: What to look for" aria-controls="note-s07-S072" aria-expanded="false">i</button></div>
+<div class="note" id="note-s07-S072" hidden><strong>What to look for</strong><span>The opening shows the three matchings of four points: signs +, −, +, terms 6, −10, 12, sum 8 = Pf A. The sign is Lean&#x27;s parity, the sum of the partner offsets. Crossing chords agree here, by a script check (EX14), not a Lean statement. Weights give M = DAD: every term scales by ∏ sᵢ.</span></div>
+<h2 class="question">Which matchings of the points make up the Pfaffian, and with which signs?</h2>
+<figure aria-label="Points on a circle joined by one matching, and the signed terms of all matchings">
+<div class="panels">
+<div class="panel">
+<div class="picture">
+<svg id="drawing-s07-S072" viewBox="0 0 360 364" role="img" aria-label="Points on a circle joined by one matching, and the signed terms of all matchings"></svg>
+</div>
+<div class="controls" id="controls-s07-S072"></div>
+</div>
+</div>
+<div id="computed-s07-S072" class="exact-values" aria-live="polite"></div>
+<figcaption class="arithmetic">Both panels draw one state. The first panel is exact when every value is at an exact step, and shows decimals, marked ≈, between them; the plot&#x27;s values are rounded decimals.</figcaption>
+</figure>
+<div class="reading" id="source-s07-S072">
+<div class="look"><h3>What to look for</h3><p>The opening shows the three matchings of four points: signs +, −, +, terms 6, −10, 12, sum 8 = Pf A. The sign is Lean&#x27;s parity, the sum of the partner offsets. Crossing chords agree here, by a script check (EX14), not a Lean statement. Weights give M = DAD: every term scales by ∏ sᵢ.</p></div>
+<h3>Statement</h3>
+<p>For a 2m × 2m matrix A, Pf A is the sum over the canonical perfect matchings M of the 2m labels of (−1) to the parity of M times the product, over the pairs of M, of the entry of A at the pair&#x27;s two ends.</p>
+<p><code>PG.LinearAlgebra.pf_matching_sum</code> · The Pfaffian as a matching sum</p>
+<p data-item="S072" data-source="prop:k2value"><cite>The Regular Cyclic Point on the Boundary: Weighted Positivity and Participation Maxima on Collision Cells</cite> · Proof of Proposition 19</p>
+<p><span data-reading="S072" aria-disabled="true">Cyclic Point Boundary Edition · S072</span></p>
+<div class="topics"><span class="chip">S057 · Diagonal scaling</span> <span class="chip">S071 · Every label in one pair</span></div>
+</div>
+</section>
+<section id="s08-S017" role="tabpanel" aria-labelledby="tab-s08-S017" tabindex="0" hidden>
+<div class="item-line"><span>Sitting 8 · S017</span><button type="button" class="note-badge" aria-label="Note: What to look for" aria-controls="note-s08-S017" aria-expanded="false">i</button></div>
+<div class="note" id="note-s08-S017" hidden><strong>What to look for</strong><span>Opening: X = [[1,1,0],[0,1,1]], s = 𝟙; the minors sum to 3 and det(X SÂS Xᵀ) = 9 = 3². At s = (1, 2, 3) the Pf column repeats sᵢsⱼ; the star-bordered Pf is 6. Weights can be zero or negative. The plot is a reading aid: the terms sum to twice the path’s signed area.</span></div>
+<h2 class="question">Why is the squared weighted sum of minors a determinant?</h2>
+<figure aria-label="A two-row matrix, the weighted sign matrix, the weighted minors and the two sides of the identity">
+<div class="panels">
+<div class="panel">
+<div class="picture">
+<svg id="drawing-s08-S017" viewBox="0 0 360 352" role="img" aria-label="A two-row matrix, the weighted sign matrix, the weighted minors and the two sides of the identity"></svg>
+</div>
+<div class="controls" id="controls-s08-S017"></div>
+</div>
+</div>
+<div id="computed-s08-S017" class="exact-values" aria-live="polite"></div>
+<figcaption class="arithmetic">Both panels draw one state. The first panel is exact when every value is at an exact step, and shows decimals, marked ≈, between them; the plot&#x27;s values are rounded decimals.</figcaption>
+</figure>
+<div class="reading" id="source-s08-S017">
+<div class="look"><h3>What to look for</h3><p>Opening: X = [[1,1,0],[0,1,1]], s = 𝟙; the minors sum to 3 and det(X SÂS Xᵀ) = 9 = 3². At s = (1, 2, 3) the Pf column repeats sᵢsⱼ; the star-bordered Pf is 6. Weights can be zero or negative. The plot is a reading aid: the terms sum to twice the path’s signed area.</p></div>
+<h3>Statement</h3>
+<p>For any real weights s and any real 2m × n matrix X, the square of the sum over the 2m-subsets I of the columns of (the product of the weights on I) times the minor of X on I equals det(X · SÂS · Xᵀ), where S = diag(s).</p>
+<p><code>CyclicPoint.Layer4.even_numerator</code> · The even numerator</p>
+<p data-item="S017" data-source="thm:collision thm:unique"><cite>The Regular Cyclic Point on the Boundary: Weighted Positivity and Participation Maxima on Collision Cells</cite> · Proofs of Theorems 3 and 10</p>
+<p><span data-reading="S017" aria-disabled="true">Cyclic Point Boundary Edition · S017</span></p>
+<div class="topics"><span class="chip">S058 · Pfaffians of principal blocks</span> <span class="chip">S059 · The star-bordered block</span> <span class="chip">S018 · The odd numerator</span> <span class="chip">INT9 · The numerators as forms</span></div>
+</div>
+</section>
+<section id="s10-S076" role="tabpanel" aria-labelledby="tab-s10-S076" tabindex="0" hidden>
+<div class="item-line"><span>Sitting 10 · S076</span><button type="button" class="note-badge" aria-label="Note: What to look for" aria-controls="note-s10-S076" aria-expanded="false">i</button></div>
+<div class="note" id="note-s10-S076" hidden><strong>What to look for</strong><span>Opening: n = 3, s = 𝟙, even rank 2m = 2. χ(λ) = λ · (λ − 3)²: the pair value 3 comes twice, and the gap to 0 is strict. The three minors are equal, 0.58 each, in proportion to (s₀s₁, s₀s₂, s₁s₂). Move a weight: the pairs move and stay apart. Turn θ: the frame’s entries change, no minor does. Flip: every minor changes sign, which is why the statement says all positive or all negative. In odd rank K = PₛMPₛ kills s, and the line frame [s/‖s‖, Q] has one sign. The frames “pairs 2 to m + 1” and “Q without s” are computed contrasts, not Lean statements. The frame drawn is one choice; the statements hold for every frame.</span></div>
+<h2 class="question">Why do the minors of a top eigenspace’s frame all have one sign?</h2>
+<figure aria-label="The weighted sign matrix, its compression and their Gram matrices, the factored characteristic polynomial, the pair values and the frame’s minors as bars; the spectrum with the cutoff, the gap and two Rayleigh quotients; the frame turned inside its space">
+<div class="panels">
+<div class="panel">
+<div class="picture">
+<svg id="drawing-s10-S076" viewBox="0 0 360 426" role="img" aria-label="The weighted sign matrix, its compression and their Gram matrices, the factored characteristic polynomial, the pair values and the frame’s minors as bars; the spectrum with the cutoff, the gap and two Rayleigh quotients; the frame turned inside its space"></svg>
+</div>
+<div class="controls" id="controls-s10-S076"></div>
+</div>
+</div>
+<div id="computed-s10-S076" class="exact-values" aria-live="polite"></div>
+<figcaption class="arithmetic">Both panels draw one state. The first panel’s matrices and polynomial are exact when every weight in use is at an exact step, decimals marked ≈ between them; its minors, its quotients and any irrational pair value are computed decimals, in italics. The plot’s values are rounded decimals.</figcaption>
+</figure>
+<div class="reading" id="source-s10-S076">
+<div class="look"><h3>What to look for</h3><p>Opening: n = 3, s = 𝟙, even rank 2m = 2. χ(λ) = λ · (λ − 3)²: the pair value 3 comes twice, and the gap to 0 is strict. The three minors are equal, 0.58 each, in proportion to (s₀s₁, s₀s₂, s₁s₂). Move a weight: the pairs move and stay apart. Turn θ: the frame’s entries change, no minor does. Flip: every minor changes sign, which is why the statement says all positive or all negative. In odd rank K = PₛMPₛ kills s, and the line frame [s/‖s‖, Q] has one sign. The frames “pairs 2 to m + 1” and “Q without s” are computed contrasts, not Lean statements. The frame drawn is one choice; the statements hold for every frame.</p></div>
+<h3>Statement</h3>
+<p>Let s be positive weights on n points and m ≥ 1. If 2m ≤ n, the Gram matrix MᵀM of M = SÂS has a strictly separated top eigenspace with 2m columns (S075), and every orthonormal frame Q of one has one strict sign: its 2m × 2m minors on the rows are all positive or all negative (S076). If 2m + 1 ≤ n, the Gram matrix of K = PₛMPₛ has one too (S077); every such frame Q is perpendicular to s, and the line frame [s/‖s‖, Q] has one strict sign (S078). Two frames of a strictly separated top eigenspace of any symmetric matrix span the same space (S094).</p>
+<p><code>CyclicPoint.Layer3.evenPositivity</code> · Positivity of the even top frame</p>
+<p data-item="S076" data-source="thm:weighted-positivity prop:positivity-even prop:positivity-odd lem:simple thm:unique"><cite>The Regular Cyclic Point on the Boundary: Weighted Positivity and Participation Maxima on Collision Cells</cite> · Theorem 2; Propositions 14 and 15; Lemma 16; the uniqueness step in the proof of Theorem 10</p>
+<p><span data-reading="S076" aria-disabled="true">Cyclic Point Boundary Edition · S076</span></p>
+<div class="topics"><span class="chip">S075 · The even top space exists</span> <span class="chip">S077 · The odd top space exists</span> <span class="chip">S078 · The line frame’s one sign</span> <span class="chip">S094 · The top space is unique</span> <span class="chip">INT10 · Strictly separated top eigenspaces</span> <span class="chip">INT11 · Frames, minors and the line frame</span> <span class="chip">H8 · The ranges of m</span></div>
+</div>
+</section>
+<section id="s11-S104" role="tabpanel" aria-labelledby="tab-s11-S104" tabindex="0" hidden>
+<div class="item-line"><span>Sitting 11 · S104</span><button type="button" class="note-badge" aria-label="Note: What to look for" aria-controls="note-s11-S104" aria-expanded="false">i</button></div>
+<div class="note" id="note-s11-S104" hidden><strong>What to look for</strong><span>Opening: n = 3, M = SÂS at s = 𝟙, Q the top frame of MᵀM. B = QᵀMQ is skew, MQ − QB = 0, det B = 3 and (det B)² = 9 = det(QᵀGQ); the three minors are 0.58 each and their squares add to 1. Tilt φ: B stays skew and the squares still add to 1 (S145 needs no top frame, nor even an orthonormal Q; S095 needs only an orthonormal one), but Mq leaves the plane and (det B)² falls below det(QᵀGQ); at φ = 90° both are 0 although the plane is not invariant. Choose “SÂS + w·F”, another skew matrix: the skew lemmas hold the same, so they need no weights. Choose “SÂS + w·N” and move w: B is no longer skew and the top plane no longer invariant. Part “bound”: for the top frame the quotient never rises above det(QᵀGQ) (S106, any M). Part “rank one”: det(B + c·vuᵀ) is a line in c with slope the cofactor sum (S116), and so is every entry of the compound of M + c·ggᵀ (S117). Part “ends”: the line frame [g/‖g‖, Q] is orthonormal when Q ⟂ g (S079), and a square orthonormal frame’s one minor is ±1 (S099); tilt Q toward g and F is neither orthonormal nor, at φ = 90°, of full rank. The frame drawn is one choice; the statements hold for every frame.</span></div>
+<h2 class="question">Why is each a lemma about any matrix, and where do the headlines use it?</h2>
+<figure aria-label="The matrix M, the frame’s compression B = QᵀMQ, the residual MQ − QB, the determinants and the frame’s minors; the Gram matrix and the compound’s bound; a rank-one update’s cofactor terms and the contracted compound; the line frame; curves over the tilt of the frame, the quotient under its bound, the update as a line in c, and the plane in space">
+<div class="panels">
+<div class="panel">
+<div class="picture">
+<svg id="drawing-s11-S104" viewBox="0 0 360 440" role="img" aria-label="The matrix M, the frame’s compression B = QᵀMQ, the residual MQ − QB, the determinants and the frame’s minors; the Gram matrix and the compound’s bound; a rank-one update’s cofactor terms and the contracted compound; the line frame; curves over the tilt of the frame, the quotient under its bound, the update as a line in c, and the plane in space"></svg>
+</div>
+<div class="controls" id="controls-s11-S104"></div>
+</div>
+</div>
+<div id="computed-s11-S104" class="exact-values" aria-live="polite"></div>
+<figcaption class="arithmetic">Both panels draw one state. The first panel’s matrices, compounds and cofactor terms are exact when every variable in use is at an exact step, decimals marked ≈ between them; the frame, B, the residual, the frame’s determinants and minors and the quotients are computed decimals, in italics. The plot’s values are rounded decimals.</figcaption>
+</figure>
+<div class="reading" id="source-s11-S104">
+<div class="look"><h3>What to look for</h3><p>Opening: n = 3, M = SÂS at s = 𝟙, Q the top frame of MᵀM. B = QᵀMQ is skew, MQ − QB = 0, det B = 3 and (det B)² = 9 = det(QᵀGQ); the three minors are 0.58 each and their squares add to 1. Tilt φ: B stays skew and the squares still add to 1 (S145 needs no top frame, nor even an orthonormal Q; S095 needs only an orthonormal one), but Mq leaves the plane and (det B)² falls below det(QᵀGQ); at φ = 90° both are 0 although the plane is not invariant. Choose “SÂS + w·F”, another skew matrix: the skew lemmas hold the same, so they need no weights. Choose “SÂS + w·N” and move w: B is no longer skew and the top plane no longer invariant. Part “bound”: for the top frame the quotient never rises above det(QᵀGQ) (S106, any M). Part “rank one”: det(B + c·vuᵀ) is a line in c with slope the cofactor sum (S116), and so is every entry of the compound of M + c·ggᵀ (S117). Part “ends”: the line frame [g/‖g‖, Q] is orthonormal when Q ⟂ g (S079), and a square orthonormal frame’s one minor is ±1 (S099); tilt Q toward g and F is neither orthonormal nor, at φ = 90°, of full rank. The frame drawn is one choice; the statements hold for every frame.</p></div>
+<h3>Statement</h3>
+<p>For a real skew M and any Q, QᵀMQ is skew (S145); for a strict top frame Q of MᵀM, MQ = Q(QᵀMQ) (S104). For any M, an orthonormal Q and any B with MQ = QB, (det B)² = det(Qᵀ(MᵀM)Q) (S105). The minors of an orthonormal frame form a unit vector (S095). A real skew matrix has det ≥ 0 (S138). A square orthonormal frame has one strict sign (S099), and the identity is a strict top frame of any symmetric matrix (S100). If g ≠ 0 and Q is orthonormal with columns ⟂ g, then [g/‖g‖, Q] is orthonormal (S079). For any M and a strict top frame Q of MᵀM with r columns, xᵀC_r(MᵀM)x ≤ det(QᵀMᵀMQ)·xᵀx (S106). det(B + vuᵀ) = det B + cofactor(B, v, u) (S116), and C_{k+1}(M + c·ggᵀ) = C_{k+1}(M) + c·contracted_k(M, g) (S117).</p>
+<p><code>CyclicPoint.Layer3.skew_top_invariant</code> · The top frame of a skew matrix is invariant</p>
+<p data-item="S104" data-source="prop:positivity-even prop:positivity-odd sec:open sec:value"><cite>The Regular Cyclic Point on the Boundary: Weighted Positivity and Participation Maxima on Collision Cells</cite> · None of the eleven is stated in the paper; each is a step it takes without stating it: in the proofs of Propositions 14 and 15 (the span of the top pairs carried into itself, the spectral radius ρ = ∏σₐ², the full-size case, the line frame g ∧ q and the contracted compound’s entries), the compression K of §8, and the Pfaffian and the unit Plücker vector in §7</p>
+<p><span data-reading="S104" aria-disabled="true">Cyclic Point Boundary Edition · S104</span></p>
+<div class="topics"><span class="chip">S145 · The compression of a skew matrix is skew</span> <span class="chip">S105 · (det B)² is the compressed Gram determinant</span> <span class="chip">S095 · The Plücker vector is a unit vector</span> <span class="chip">S138 · A skew matrix has det ≥ 0</span> <span class="chip">S099 · A square frame has one strict sign</span> <span class="chip">S100 · The identity is a top frame</span> <span class="chip">S079 · The line frame is orthonormal</span> <span class="chip">S106 · The compound’s Rayleigh bound</span> <span class="chip">S116 · The rank-one determinant update</span> <span class="chip">S117 · The rank-one compound update</span></div>
+</div>
+</section>
+<section id="s12-S112" role="tabpanel" aria-labelledby="tab-s12-S112" tabindex="0" hidden>
+<div class="item-line"><span>Sitting 12 · S112</span><button type="button" class="note-badge" aria-label="Note: What to look for" aria-controls="note-s12-S112" aria-expanded="false">i</button></div>
+<div class="note" id="note-s12-S112" hidden><strong>What to look for</strong><span>Opening: n = 3, s = 𝟙, the even statement with r = 2 and the top two columns of a pair basis. C₂(M) is the all-ones matrix, whose top eigenvalue is 3; MQ = QB with det B = 3, so C₂(M)p(Q) = 3 · p(Q) (S112), every premise of S098 holds, and the three minors are 0.58 each. Tilt φ: MQ is no longer QB, the angle between C₂(M)p(Q) and p(Q) opens, hInv and hTop fail, and S098 says nothing. Move a, h or ψ: the frame moves inside its plane and p(Q) only scales by det X = a, changing sign with it (S109). The integer frame has p(Q) = (−2, 1, 2) and det QᵀQ = 9 = 4 + 1 + 4 (S096). From n = 4 the frame can start at the second pair (u₁, v₁): its plane is invariant too, but det B = σ₁² is below the top, so hInv holds, hTop fails, and the minors take both signs. The compound statements hold for every matrix; the scene shows them at M = SÂS. In the odd statement T is the contracted compound and L its Rayleigh maximum. The pair basis is drawn for S120 and S121, which are open: stated, not proved, and nothing depends on them.</span></div>
+<h2 class="question">When is a frame’s Plücker vector an eigenvector of its compound?</h2>
+<figure aria-label="The compound, the weighted sign matrix, the frame and its image, the column change, the compression and a pair basis as matrices; the frame’s minors as bars; the statements’ two sides at this state; the Perron consumers’ premises as a checklist; the plane of the frame in space with its Plücker vector and its image; the tilted pair-basis frame’s angle and quotient; the minors beside their image; the pair basis’s blocks">
+<div class="panels">
+<div class="panel">
+<div class="picture">
+<svg id="drawing-s12-S112" viewBox="0 0 360 470" role="img" aria-label="The compound, the weighted sign matrix, the frame and its image, the column change, the compression and a pair basis as matrices; the frame’s minors as bars; the statements’ two sides at this state; the Perron consumers’ premises as a checklist; the plane of the frame in space with its Plücker vector and its image; the tilted pair-basis frame’s angle and quotient; the minors beside their image; the pair basis’s blocks"></svg>
+</div>
+<div class="controls" id="controls-s12-S112"></div>
+</div>
+</div>
+<div id="computed-s12-S112" class="exact-values" aria-live="polite"></div>
+<figcaption class="arithmetic">Both panels draw one state. The first panel’s compound, matrices and integer or coordinate frames are exact when every value they use is at an exact step, decimals marked ≈ between them; a pair-basis frame, a line frame and what depends on them are computed decimals, in italics. The plot’s values are rounded decimals.</figcaption>
+</figure>
+<div class="reading" id="source-s12-S112">
+<div class="look"><h3>What to look for</h3><p>Opening: n = 3, s = 𝟙, the even statement with r = 2 and the top two columns of a pair basis. C₂(M) is the all-ones matrix, whose top eigenvalue is 3; MQ = QB with det B = 3, so C₂(M)p(Q) = 3 · p(Q) (S112), every premise of S098 holds, and the three minors are 0.58 each. Tilt φ: MQ is no longer QB, the angle between C₂(M)p(Q) and p(Q) opens, hInv and hTop fail, and S098 says nothing. Move a, h or ψ: the frame moves inside its plane and p(Q) only scales by det X = a, changing sign with it (S109). The integer frame has p(Q) = (−2, 1, 2) and det QᵀQ = 9 = 4 + 1 + 4 (S096). From n = 4 the frame can start at the second pair (u₁, v₁): its plane is invariant too, but det B = σ₁² is below the top, so hInv holds, hTop fails, and the minors take both signs. The compound statements hold for every matrix; the scene shows them at M = SÂS. In the odd statement T is the contracted compound and L its Rayleigh maximum. The pair basis is drawn for S120 and S121, which are open: stated, not proved, and nothing depends on them.</p></div>
+<h3>Statement</h3>
+<p>For every n × n matrix M and n × r frame Q: p(MQ) = C_r(M)p(Q) (S107); p(QB) = det B · p(Q) for every r × r matrix B (S109); det(QᵀQ) = Σ_I p_I(Q)² (S096), the case A = Qᵀ, B = Q of Cauchy–Binet (S101); and the Plücker vector of an orthonormal frame is not 0 (S108). The compound respects products, transposes, the identity and orthogonal matrices (S110, S102, S103, S111). If MQ = QB, then C_r(M)p(Q) = det B · p(Q) (S112). For M = SÂS with positive weights: if r is even, 0 &lt; r &lt; n, QᵀQ = 1, MQ = QB and det B is the Rayleigh maximum of C_r(M), the minors of Q have one strict sign (S098); if k is even, k + 1 &lt; n, the line frame F = [s/‖s‖, Q] is orthonormal, L is the Rayleigh maximum of the contracted compound T and T p(F) = L p(F), the minors of F have one strict sign (S113). These premises are hypotheses (H9). Pₛ and the compression K = PₛMPₛ send s to 0 (S114, S115); a top frame of MᵀM with r &lt; n is perpendicular to every vector M sends to 0 (S119), and a top frame of KᵀK to s (S080). S120 and S121 state the same conclusions from an explicit pair basis; they are open.</p>
+<p><code>CyclicPoint.Layer3.invariantPlucker</code> · The invariant plane’s Plücker vector is an eigenvector of the compound</p>
+<p data-item="S112" data-source="prop:positivity-even prop:positivity-odd"><cite>The Regular Cyclic Point on the Boundary: Weighted Positivity and Participation Maxima on Collision Cells</cite> · Propositions 14 and 15 and their proofs: the compound, the wedge of the top pairs and the Perron step</p>
+<p><span data-reading="S112" aria-disabled="true">Cyclic Point Boundary Edition · S112</span></p>
+<div class="topics"><span class="chip">S101 · Cauchy–Binet over the bases</span> <span class="chip">S107 · The Plücker vector of a product</span> <span class="chip">S096 · The Gram determinant as a sum of squares</span> <span class="chip">S108 · An orthonormal frame’s Plücker vector is not 0</span> <span class="chip">S109 · A change of columns</span> <span class="chip">S098 · The even Perron consumer</span> <span class="chip">S113 · The odd Perron consumer</span> <span class="chip">S110 · The compound of a product</span> <span class="chip">S102 · The compound of a transpose</span> <span class="chip">S103 · The compound of the identity</span> <span class="chip">S111 · The compound of an orthogonal matrix</span> <span class="chip">S114 · The projection sends g to 0</span> <span class="chip">S115 · The compression sends s to 0</span> <span class="chip">S119 · A top frame is perpendicular to the kernel</span> <span class="chip">S080 · The odd top frame is perpendicular to s</span> <span class="chip">S120 · The even pair basis (open)</span> <span class="chip">S121 · The odd pair basis (open)</span> <span class="chip">H9 · The Perron consumers’ premises</span></div>
+</div>
+</section>
+<section id="s13-S124" role="tabpanel" aria-labelledby="tab-s13-S124" tabindex="0" hidden>
+<div class="item-line"><span>Sitting 13 · S124</span><button type="button" class="note-badge" aria-label="Note: What to look for" aria-controls="note-s13-S124" aria-expanded="false">i</button></div>
+<div class="note" id="note-s13-S124" hidden><strong>What to look for</strong><span>Opening: adjacentBlocks 1 (n = 4 columns, columns 0 and 1 in block 0, q = 3 blocks), k = 2, Y = [[1, 1, 0], [0, 1, 1]] and w = (1/2, 3/2, 1, 1). The minor Δ₀₁ of X is 0, its two columns in one block; each other minor is wᵢwⱼ times a minor of Y (S091), all positive, so X is in the cell (S081). Part is 25/6. Averaging block 0’s weights to their mean 1 gives w̄ = 𝟙 and Part 5 (S124), strictly more, since w is not constant on block 0. Slide t from 0 to 1: the point climbs the curve of Part along w₀ + w₁ = 2 to its top at the mean, the block sum held and the sum of squares falling. At t = 1, X = [[1, 1, 1, 0], [0, 0, 1, 1]], EX19’s point. Its reduced point Z = [[√2, 1, 0], [0, 1, 1]] has weightedPart(√|B|, Z) = 5 = Part of its un-reduction (S125), and 5 is the bound det(QᵀMQ) for M = SÂS with s = (√2, 1, 1) (S126), attained: Z is the top plane. Together with S081 and S124 this gives Part ≤ 5 on the whole cell, and EX19’s point reaches it. Move a or b: Z leaves the top plane and weightedPart falls below 5. Make a weight negative: a separated minor turns negative, X leaves the cell and S124 no longer applies, while S091 and S125, which need no positivity, still hold. Choose adjacentBlocks 2 for the Gr(3, 5) collision: the bound is ‖s‖² det(QᵀKQ) = 5 · 7/5 = 7 (S127), and the numerator is the bordered determinant that S118 writes as a quadratic form in Z’s minors. Both cells here have q = k + 1, where the bound is the number of separated minors; the paper’s corollaries on clean cells say it is smaller when q ≥ k + 2. S124 holds Y fixed and changes only the weights; S126 and S127 bound weightedPart over every Z with independent rows, not only points of the cell. A block across the cyclic seam (SeamCell) is not shown here.</span></div>
+<h2 class="question">Why does averaging within a block never lower Part, and what bounds it?</h2>
+<figure aria-label="The reduced point Y and the reduced plane Z with their minors; the collision matrix X with its blocks and weights; the minors of X as bars over their block factorization; the cell test, Part before and after averaging, weightedPart and its bound; the columns of X on their blocks’ rays, block 0’s weight split with Part along it, Z’s plane beside the top plane, and the form on unit Plücker vectors">
+<div class="panels">
+<div class="panel">
+<div class="picture">
+<svg id="drawing-s13-S124" viewBox="0 0 360 482" role="img" aria-label="The reduced point Y and the reduced plane Z with their minors; the collision matrix X with its blocks and weights; the minors of X as bars over their block factorization; the cell test, Part before and after averaging, weightedPart and its bound; the columns of X on their blocks’ rays, block 0’s weight split with Part along it, Z’s plane beside the top plane, and the form on unit Plücker vectors"></svg>
+</div>
+<div class="controls" id="controls-s13-S124"></div>
+</div>
+</div>
+<div id="computed-s13-S124" class="exact-values" aria-live="polite"></div>
+<figcaption class="arithmetic">Both panels draw one state. The first panel’s numbers are exact when every variable in use is at an exact step, in ℚ(√2) (the block weights √|B| are 1 or √2 here), decimals marked ≈ between them; the top frame is computed in floating point and its determinant checked against the exact bound. The plot’s values are rounded decimals.</figcaption>
+</figure>
+<div class="reading" id="source-s13-S124">
+<div class="look"><h3>What to look for</h3><p>Opening: adjacentBlocks 1 (n = 4 columns, columns 0 and 1 in block 0, q = 3 blocks), k = 2, Y = [[1, 1, 0], [0, 1, 1]] and w = (1/2, 3/2, 1, 1). The minor Δ₀₁ of X is 0, its two columns in one block; each other minor is wᵢwⱼ times a minor of Y (S091), all positive, so X is in the cell (S081). Part is 25/6. Averaging block 0’s weights to their mean 1 gives w̄ = 𝟙 and Part 5 (S124), strictly more, since w is not constant on block 0. Slide t from 0 to 1: the point climbs the curve of Part along w₀ + w₁ = 2 to its top at the mean, the block sum held and the sum of squares falling. At t = 1, X = [[1, 1, 1, 0], [0, 0, 1, 1]], EX19’s point. Its reduced point Z = [[√2, 1, 0], [0, 1, 1]] has weightedPart(√|B|, Z) = 5 = Part of its un-reduction (S125), and 5 is the bound det(QᵀMQ) for M = SÂS with s = (√2, 1, 1) (S126), attained: Z is the top plane. Together with S081 and S124 this gives Part ≤ 5 on the whole cell, and EX19’s point reaches it. Move a or b: Z leaves the top plane and weightedPart falls below 5. Make a weight negative: a separated minor turns negative, X leaves the cell and S124 no longer applies, while S091 and S125, which need no positivity, still hold. Choose adjacentBlocks 2 for the Gr(3, 5) collision: the bound is ‖s‖² det(QᵀKQ) = 5 · 7/5 = 7 (S127), and the numerator is the bordered determinant that S118 writes as a quadratic form in Z’s minors. Both cells here have q = k + 1, where the bound is the number of separated minors; the paper’s corollaries on clean cells say it is smaller when q ≥ k + 2. S124 holds Y fixed and changes only the weights; S126 and S127 bound weightedPart over every Z with independent rows, not only points of the cell. A block across the cyclic seam (SeamCell) is not shown here.</p></div>
+<h3>Statement</h3>
+<p>Let D order n columns into q consecutive blocks, and 1 ≤ k ≤ q. For any Y and w, a minor of X = collisionMatrix(D, Y, w) through two columns of one block is 0, and a separated one is ∏ w over its columns times the minor of Y on their blocks, taken in increasing order (S091, S123). X is in the collision cell (separated minors &gt; 0, the others 0) exactly when X = collisionMatrix(D, Y, w) for some Y with every maximal minor positive and some w &gt; 0 (S081). For such Y and w, collisionMatrix(D, Y, blockMean w) is in the cell and its Part is at least Part(X), with equality exactly when w is constant on each block (S124). For every Z, Part(unreduce Z) = weightedPart(√|B|, Z) (S125); unreduce Z is in the cell when every maximal minor of Z is positive (S130); unreduce Z and unreduce W have the same row space exactly when Z and W do (S131). Two matrices with independent rows have the same row space exactly when Z = RW with det R ≠ 0 (S087), and they do when their Plücker vectors are proportional (S092). For any M, g and (k + 1) × q matrix Z, det border(ZMZᵀ, Zg) = Σ_I Σ_J Δ_I(Z) · contracted(M, g)_IJ · Δ_J(Z) (S118). For positive s and Z with independent rows, weightedPart(s, Z) ≤ det(QᵀMQ) with M = SÂS and Q a strict top frame of MᵀM when k = 2m ≤ q (S126), and ≤ ‖s‖² det(QᵀKQ) with K = PₛMPₛ when k = 2m + 1 ≤ q (S127), with equality exactly at the top plane (for odd k, the line frame’s).</p>
+<p><code>CyclicPoint.Layer5.blockAveraging</code> · Block averaging does not lower Part</p>
+<p data-item="S124" data-source="thm:collision prop:reduction thm:value"><cite>The Regular Cyclic Point on the Boundary: Weighted Positivity and Participation Maxima on Collision Cells</cite> · Theorem 3 (every collision cell) and its proof: averaging within each block, the orthonormal block basis and SÂS with S = diag(√|B_a|); Proposition 9 (the weight-split reduction) and its proof; the value in the proof of Theorem 4</p>
+<p><span data-reading="S124" aria-disabled="true">Cyclic Point Boundary Edition · S124</span></p>
+<div class="topics"><span class="chip">S123 · Separated sets have increasing blocks</span> <span class="chip">S091 · The minors of a collision point</span> <span class="chip">S081 · The cell is the image of the top cell and positive weights</span> <span class="chip">S125 · Part of the un-reduction is weightedPart</span> <span class="chip">S130 · A positive reduced point un-reduces into the cell</span> <span class="chip">S131 · Un-reduction keeps and detects the row space</span> <span class="chip">S087 · The same row space is a row change</span> <span class="chip">S092 · Proportional Plücker vectors give the same row space</span> <span class="chip">S118 · The bordered Cauchy–Binet expansion</span> <span class="chip">S126 · The even weighted maximum</span> <span class="chip">S127 · The odd weighted maximum</span> <span class="chip">INT12 · The reduced point and weightedPart</span> <span class="chip">INT13 · Ordered blocks, separated sets and the cell</span> <span class="chip">H10 · The ranges of k</span> <span class="chip">H11 · The ranges of m, and independent rows</span></div>
+</div>
+</section>
+<section id="s14-S082" role="tabpanel" aria-labelledby="tab-s14-S082" tabindex="0" hidden>
+<div class="item-line"><span>Sitting 14 · S082</span><button type="button" class="note-badge" aria-label="Note: What to look for" aria-controls="note-s14-S082" aria-expanded="false">i</button></div>
+<div class="note" id="note-s14-S082" hidden><strong>What to look for</strong><span>Opening: D = (2, 1, 1), the cell of Table 1’s first row and adjacentBlocks 1, with k = 2 and P built from Pascal’s Y with weights 𝟙: P = [[1, 1, 1, 1], [0, 0, 1, 2]] is in Cell(D) with Part 49/11, below the value 5.00000 that S128 gives and the maximizer X₀ reaches. The plot’s path from P to X₀ stays in the cell and meets the value line at its end. Turn r: the necklace turns, and with k = 2 a column that crosses the cut changes sign; for 0 &lt; r &lt; 4, X leaves Cell(D) but lies in SeamCell(D, r), with the same Part (S089, S083), and at r = 4, X = −P (S088). T, a shift of the column reversal that keeps D’s blocks (Table 1’s (12)(34)), keeps the cell and Part and fixes X₀’s plane (S097). Lean has the signed shift and any such T as a hypothesis; the paper’s whole symmetry group, its reflection w₀ and fixedness by them are not formalized (UF-14).</span></div>
+<h2 class="question">Where is Part largest on a collision cell, and what does the shift keep?</h2>
+<figure aria-label="The cell’s blocks and the statement that gives its maximizer and value; Table 1’s cells; the point P, its Part and the cell test; X with shift^r X = P, its Part, the cell and seam tests, n shifts and planes; the signs of the minors of P, X and TP; the map T and the maximizer’s plane under it; the necklace of the turned columns with the blocks, the cut and the seam; Part along a path to the maximizer against the value; the minors of P, X and TP as bars.">
+<div class="panels">
+<div class="panel">
+<div class="picture">
+<svg id="drawing-s14-S082" viewBox="0 0 360 588" role="img" aria-label="The cell’s blocks and the statement that gives its maximizer and value; Table 1’s cells; the point P, its Part and the cell test; X with shift^r X = P, its Part, the cell and seam tests, n shifts and planes; the signs of the minors of P, X and TP; the map T and the maximizer’s plane under it; the necklace of the turned columns with the blocks, the cut and the seam; Part along a path to the maximizer against the value; the minors of P, X and TP as bars."></svg>
+</div>
+<div class="controls" id="controls-s14-S082"></div>
+</div>
+</div>
+<div id="computed-s14-S082" class="exact-values" aria-live="polite"></div>
+<figcaption class="arithmetic">Both panels draw one state. The first panel’s P, X and their minors are exact when P is built from Pascal’s Y at weights on their steps, and at q = k; a point built from X₀ at q &gt; k, X₀ and the value are computed decimals (matrix entries in italics). The shift r turns the necklace continuously; the first panel takes the nearest whole shift. The plot’s values are rounded decimals.</figcaption>
+</figure>
+<div class="reading" id="source-s14-S082">
+<div class="look"><h3>What to look for</h3><p>Opening: D = (2, 1, 1), the cell of Table 1’s first row and adjacentBlocks 1, with k = 2 and P built from Pascal’s Y with weights 𝟙: P = [[1, 1, 1, 1], [0, 0, 1, 2]] is in Cell(D) with Part 49/11, below the value 5.00000 that S128 gives and the maximizer X₀ reaches. The plot’s path from P to X₀ stays in the cell and meets the value line at its end. Turn r: the necklace turns, and with k = 2 a column that crosses the cut changes sign; for 0 &lt; r &lt; 4, X leaves Cell(D) but lies in SeamCell(D, r), with the same Part (S089, S083), and at r = 4, X = −P (S088). T, a shift of the column reversal that keeps D’s blocks (Table 1’s (12)(34)), keeps the cell and Part and fixes X₀’s plane (S097). Lean has the signed shift and any such T as a hypothesis; the paper’s whole symmetry group, its reflection w₀ and fixedness by them are not formalized (UF-14).</p></div>
+<h3>Statement</h3>
+<p>For blocks D of the n columns into q consecutive blocks and 2 ≤ k ≤ q, Cell(D) (separated minors &gt; 0, every other minor 0) has a point X₀ with Part(X) ≤ Part(X₀) for every X in it, with equality exactly when X has X₀’s row space (S082; S093 for adjacentBlocks). At q = k, X₀ is the endpoint matrix, with value ∏|Bₐ| (S122); for k = 2m &lt; q it has the row space of the un-reduction of a strict top eigenframe Q of the Gram matrix of SÂS, with value det(QᵀSÂSQ) (S128); for k = 2m + 1 &lt; q, that of the line frame [s/‖s‖, Q], with value n · det(QᵀKQ) (S129). The signed shift keeps Part for every real matrix (S089), and two matrices have one row space exactly when their shifts do (S090), and n shifts give (−1)ᵏ⁻¹ X (S088). SeamCell(D, r), the matrices whose r-fold shift lies in Cell(D), has one maximizing row space for every r (S083). A map T that sends Cell(D) into itself and keeps Part there sends X₀ to X₀’s row space (S097).</p>
+<p><code>CyclicPoint.Layer5.collision</code> · The collision cell has one maximizing plane</p>
+<p data-item="S082" data-source="thm:collision thm:unique"><cite>The Regular Cyclic Point on the Boundary: Weighted Positivity and Participation Maxima on Collision Cells</cite> · Theorem 3 and its proof, Theorem 4’s values, Lemma 5, Proposition 8, Theorem 10 and Table 1</p>
+<p><span data-reading="S082" aria-disabled="true">Cyclic Point Boundary Edition · S082</span></p>
+<div class="topics"><span class="chip">S122 · The clean endpoint, q = k</span> <span class="chip">S128 · The even maximizer and its value</span> <span class="chip">S129 · The odd maximizer and its value</span> <span class="chip">S093 · The adjacent collision cell</span> <span class="chip">S097 · A map keeping the cell and Part fixes the maximizer’s plane</span> <span class="chip">S089 · The signed shift keeps Part</span> <span class="chip">S090 · The signed shift keeps planes</span> <span class="chip">S088 · n shifts give (−1)ᵏ⁻¹ X</span> <span class="chip">S083 · The seam cells</span> <span class="chip">INT14 · The signed shift and the dihedral group</span> <span class="chip">H13 · The map T of the fixedness statement</span></div>
+</div>
+</section>
+<section id="s15-S136" role="tabpanel" aria-labelledby="tab-s15-S136" tabindex="0" hidden>
+<div class="item-line"><span>Sitting 15 · S136</span><button type="button" class="note-badge" aria-label="Note: What to look for" aria-controls="note-s15-S136" aria-expanded="false">i</button></div>
+<div class="note" id="note-s15-S136" hidden><strong>What to look for</strong><span>Opening: q = 4 blocks of sizes d = (2, 1, 1, 1), the cell of Gr(2, 5) with one collided pair (Table 1). The table reads the characteristic polynomial off the principal minors: det Â_j is 1 for even j and 0 for odd j (S139), the principal minor of SÂS on J is ∏_J d for even |J| and 0 for odd |J| (S140), so charpoly(SÂS) = X⁴ + 9X² + 2 = evenCharpoly(d) (S132, S133) and R_d(t) = t² − 9t + 2 (INT15). Putting λ = iσ and t = σ² gives the characteristic polynomial back (S141), and the Gram matrix MᵀM has R_d(X)² (S142). R_d’s roots (9 ± √73)/2 are MᵀM’s positive eigenvalues (S143), each twice (S142); the top frame’s det(QᵀMQ) is the larger (S135), and it is the cell’s maximal participation, (9 + √73)/2 ≈ 8.77 (S136). Reorder the blocks: M changes, R_d does not (S134), and every order of the sizes has one value (S137). Set every size to 1: the largest root is cot²(π/2q) (S144). Make a size fractional: the identities hold for any weights, but there is no cell, so S136 does not apply. At q = 0 the optional S146 fails, 1 against 0, and it is recorded false; for q ≥ 1 it holds (sitting 16’s S147). S084 is open by its full name; its text, for every rank, is proved as sitting 16’s S085.</span></div>
+<h2 class="question">Why is the rank-two value the largest root of R_d?</h2>
+<figure aria-label="The weighted sign matrix SÂS; for each j its e_j, the sign matrix’s determinant, the sum of the principal minors, the characteristic polynomial’s coefficient and R_d’s term; the statements’ two sides at this state; R_d’s roots beside the Gram eigenvalues and the value; R_d as a curve over t with its roots and the Gram eigenvalues dropped onto them; the eigenvalues ±iσ joined to t = σ²; the largest root for all-single blocks against cot²(π/2n)">
+<div class="panels">
+<div class="panel">
+<div class="picture">
+<svg id="drawing-s15-S136" viewBox="0 0 360 470" role="img" aria-label="The weighted sign matrix SÂS; for each j its e_j, the sign matrix’s determinant, the sum of the principal minors, the characteristic polynomial’s coefficient and R_d’s term; the statements’ two sides at this state; R_d’s roots beside the Gram eigenvalues and the value; R_d as a curve over t with its roots and the Gram eigenvalues dropped onto them; the eigenvalues ±iσ joined to t = σ²; the largest root for all-single blocks against cot²(π/2n)"></svg>
+</div>
+<div class="controls" id="controls-s15-S136"></div>
+</div>
+</div>
+<div id="computed-s15-S136" class="exact-values" aria-live="polite"></div>
+<figcaption class="arithmetic">Both panels draw one state. The first panel is exact when every size it uses is at an exact step: SÂS’s entries √(dₐd_b) are written as surds, and R_d’s roots as rationals or quadratic surds where they are, else as decimals; between the steps everything is a decimal, marked ≈: the polynomials, determinants and e_j computed exactly and then rounded, the roots in floating point. The Gram eigenvalues and det(QᵀMQ) are computed decimals. The plot’s values are rounded decimals.</figcaption>
+</figure>
+<div class="reading" id="source-s15-S136">
+<div class="look"><h3>What to look for</h3><p>Opening: q = 4 blocks of sizes d = (2, 1, 1, 1), the cell of Gr(2, 5) with one collided pair (Table 1). The table reads the characteristic polynomial off the principal minors: det Â_j is 1 for even j and 0 for odd j (S139), the principal minor of SÂS on J is ∏_J d for even |J| and 0 for odd |J| (S140), so charpoly(SÂS) = X⁴ + 9X² + 2 = evenCharpoly(d) (S132, S133) and R_d(t) = t² − 9t + 2 (INT15). Putting λ = iσ and t = σ² gives the characteristic polynomial back (S141), and the Gram matrix MᵀM has R_d(X)² (S142). R_d’s roots (9 ± √73)/2 are MᵀM’s positive eigenvalues (S143), each twice (S142); the top frame’s det(QᵀMQ) is the larger (S135), and it is the cell’s maximal participation, (9 + √73)/2 ≈ 8.77 (S136). Reorder the blocks: M changes, R_d does not (S134), and every order of the sizes has one value (S137). Set every size to 1: the largest root is cot²(π/2q) (S144). Make a size fractional: the identities hold for any weights, but there is no cell, so S136 does not apply. At q = 0 the optional S146 fails, 1 against 0, and it is recorded false; for q ≥ 1 it holds (sitting 16’s S147). S084 is open by its full name; its text, for every rank, is proved as sitting 16’s S085.</p></div>
+<h3>Statement</h3>
+<p>det Â_q is 1 for even q and 0 for odd q (S139). For any real weights s on q points and any set J, the principal minor of SÂS on J, in increasing order, is ∏_J s² for even |J| and 0 for odd |J| (S140); so charpoly(SÂS) = evenCharpoly(s²) (S132), and with the weights √|B| of a collision cell, evenCharpoly of the block sizes (S133). Let R_d(t) be the sum over even j of (−1)^(j/2) e_j(d) t^⌊(q−j)/2⌋ (INT15), and d = s². Then charpoly(SÂS) = (−1)^⌊q/2⌋ X^(q mod 2) R_d(−X²) (S141), charpoly(MᵀM) = X^(q mod 2) R_d(X)² (S142), and reordering d leaves R_d unchanged (S134). For positive weights, R_d(t) = 0 exactly when t &gt; 0 is an eigenvalue of MᵀM (S143), and for a strict top frame Q of MᵀM with two columns, det(QᵀMQ) is positive, a root of R_d and at least every root (S135). On a collision cell of Gr(2, n) with q ≥ 2 blocks (H12), Part has a maximizer X₀, unique as a plane, and Part(X₀) &gt; 0 is the largest root of R_d for the block sizes (S136); maximizers of two cells whose sizes differ by a permutation have equal Part (S137). For n ≥ 2, cot²(π/2n) is the largest root of R_d at d = 𝟙 (S144). The optional S146, charpoly of the compression = oddCharpoly(s²), lacks q ≥ 1 and is recorded false at q = 0. S084, the multiset statement in every rank, is open by its full name.</p>
+<p><code>CyclicPoint.Layer7.rank_two_value</code> · The rank-two value is the largest root of R_d</p>
+<p data-item="S136" data-source="prop:k2value"><cite>The Regular Cyclic Point on the Boundary: Weighted Positivity and Participation Maxima on Collision Cells</cite> · Proposition 19, its proof and the paragraph after it, Table 1, and Proposition 20 for the optional statement</p>
+<p><span data-reading="S136" aria-disabled="true">Cyclic Point Boundary Edition · S136</span></p>
+<div class="topics"><span class="chip">S139 · The sign matrix’s determinant</span> <span class="chip">S140 · A principal minor of SÂS</span> <span class="chip">S132 · The characteristic polynomial of SÂS</span> <span class="chip">S133 · With the block sizes</span> <span class="chip">S141 · R_d by the substitution λ = iσ, t = σ²</span> <span class="chip">S142 · The Gram polynomial is R_d squared</span> <span class="chip">S134 · Reordering the sizes</span> <span class="chip">S143 · R_d’s roots are the Gram eigenvalues</span> <span class="chip">S135 · The top frame gives the largest root</span> <span class="chip">S137 · One value for every order of the sizes</span> <span class="chip">S144 · All single blocks: cot²(π/2n)</span> <span class="chip">S146 · The compression’s polynomial (recorded false at q = 0)</span> <span class="chip">S084 · Every rank (open by its full name)</span> <span class="chip">INT15 · e_j, evenCharpoly, R_d, s² and the sizes</span> <span class="chip">H12 · The ranges: 2 ≤ q and 2 ≤ n</span></div>
+</div>
+</section>
+<section id="s16-S085" role="tabpanel" aria-labelledby="tab-s16-S085" tabindex="0" hidden>
+<div class="item-line"><span>Sitting 16 · S085</span><button type="button" class="note-badge" aria-label="Note: What to look for" aria-controls="note-s16-S085" aria-expanded="false">i</button></div>
+<div class="note" id="note-s16-S085" hidden><strong>What to look for</strong><span>Opening: D = (2, 1, 1, 1, 2), the sizes of Table 1’s Gr(3,7) cell {1,2},{6,7}, and D′ = (1, 2, 1, 2, 1), the same sizes in an order that is not a turn or a reflection of D, with k = 3. The forms M of D and of D′ differ in 12 entries, yet both compressions have charpoly(K) = oddCharpoly(d) = X⁵ + 25/7·X³ + 4/7·X (S147) and charpoly(KᵀK) = X·oddRootPoly(d)(X)², with oddRootPoly(d) = t² − 25/7·t + 4/7 for every order (S148, S153); so their top values agree: det(QᵀKQ) = 3.40354 on K’s top 2-frame for D and for D′ (S152, and S151 for KᵀK). The value 7 · 3.40354 = 23.82475, Table 1’s (25+3√57)/2, is then the largest Part on both cells (S085, which takes both maximizers as hypotheses; sitting 14 gives them). At k = 3 it is n times the top root of oddRootPoly (S154), and for single blocks that root is cot²(π/n) (S155). Move u: the blocks pass one another by adjacent swaps, and no root and no value moves. Marked not claimed: θ_d(x) = Σ arctan(d_b/x) falls from qπ/2 to 0, its level points x_α (θ = απ/2) stand over the pair values, and n·x₂² = 23.82475; the polar forms (S149, S150) and this level-point formula (S086) are stated without proof (UF-20).</span></div>
+<h2 class="question">Why does the largest Part on a collision cell depend only on its block sizes?</h2>
+<figure aria-label="The blocks D and a reordering D′ as bars; e_j of the sizes; the weighted sign forms M of D and of D′; the characteristic polynomials of the compression K and of the Gram matrices, oddRootPoly and R_d; their roots; the value at rank k and the two forms’ top values; rank three and single blocks; the angle θ_d, its polar forms and its level points, stated without proof; the order in view moving from D to D′ by adjacent swaps; θ_d(x) with its level lines and level points; the pair values of M and of K on the same axis.">
+<div class="panels">
+<div class="panel">
+<div class="picture">
+<svg id="drawing-s16-S085" viewBox="0 0 360 634" role="img" aria-label="The blocks D and a reordering D′ as bars; e_j of the sizes; the weighted sign forms M of D and of D′; the characteristic polynomials of the compression K and of the Gram matrices, oddRootPoly and R_d; their roots; the value at rank k and the two forms’ top values; rank three and single blocks; the angle θ_d, its polar forms and its level points, stated without proof; the order in view moving from D to D′ by adjacent swaps; θ_d(x) with its level lines and level points; the pair values of M and of K on the same axis."></svg>
+</div>
+<div class="controls" id="controls-s16-S085"></div>
+</div>
+</div>
+<div id="computed-s16-S085" class="exact-values" aria-live="polite"></div>
+<figcaption class="arithmetic">Both panels draw one state. The polynomials are exact: each is computed from a rational matrix with the form’s characteristic polynomial (Â·diag(d) for M = SÂS, Â(diag(d) − ddᵀ/e₁) for K) and compared with its formula in the e_j. The roots, the top values and the value are computed decimals (a rational root, and the value at k ≥ q − 1, print exactly), as are the angle’s lines. u moves the blocks into D′ continuously; the first panel takes the nearest whole swap. The plot’s values are rounded decimals.</figcaption>
+</figure>
+<div class="reading" id="source-s16-S085">
+<div class="look"><h3>What to look for</h3><p>Opening: D = (2, 1, 1, 1, 2), the sizes of Table 1’s Gr(3,7) cell {1,2},{6,7}, and D′ = (1, 2, 1, 2, 1), the same sizes in an order that is not a turn or a reflection of D, with k = 3. The forms M of D and of D′ differ in 12 entries, yet both compressions have charpoly(K) = oddCharpoly(d) = X⁵ + 25/7·X³ + 4/7·X (S147) and charpoly(KᵀK) = X·oddRootPoly(d)(X)², with oddRootPoly(d) = t² − 25/7·t + 4/7 for every order (S148, S153); so their top values agree: det(QᵀKQ) = 3.40354 on K’s top 2-frame for D and for D′ (S152, and S151 for KᵀK). The value 7 · 3.40354 = 23.82475, Table 1’s (25+3√57)/2, is then the largest Part on both cells (S085, which takes both maximizers as hypotheses; sitting 14 gives them). At k = 3 it is n times the top root of oddRootPoly (S154), and for single blocks that root is cot²(π/n) (S155). Move u: the blocks pass one another by adjacent swaps, and no root and no value moves. Marked not claimed: θ_d(x) = Σ arctan(d_b/x) falls from qπ/2 to 0, its level points x_α (θ = απ/2) stand over the pair values, and n·x₂² = 23.82475; the polar forms (S149, S150) and this level-point formula (S086) are stated without proof (UF-20).</p></div>
+<h3>Statement</h3>
+<p>For positive weights s and q ≥ 1, the compression K = PₛMPₛ of M = SÂS has the characteristic polynomial oddCharpoly(s²) = Σ_{i odd} (e_i/e₁) X^(q+1−i), X times the paper’s polynomial of degree q − 1 on s⊥ (S147), and its Gram matrix KᵀK has X^(2 − q mod 2) · oddRootPoly(s²)², where oddRootPoly(d) = Σ_{h even &lt; q} (−1)^(h/2) (e_(h+1)/e₁) X^((q−1−h)/2) (S148); oddRootPoly(d ∘ σ) = oddRootPoly(d) for every permutation σ (S153). Two matrices with one characteristic polynomial have the same det(QᵀAQ) on strict top eigenspaces Q and Q′ (S151), and two skew ones the same det(QᵀMQ) on strict top eigenspaces of their Gram matrices with 2m columns (S152). For blocks D and D′ with blockSize D′ a = blockSize D (σ a) and 2 ≤ k ≤ q, an X₀ of largest Part on Cell(D) and an X₀′ of largest Part on Cell(D′) have Part X₀ = Part X₀′ (S085). For q ≥ 3, Cell(D) in rank 3 has a maximizer X₀, unique up to its row space, with Part X₀ &gt; 0 and Part X₀/n the largest root of oddRootPoly(sizes D) (S154); for single blocks and n ≥ 3 that root is cyclicValue 3 n / n = cot²(π/n) (S155). Not claimed (stated without proof): x^(q mod 2) R_d(x²) = ρ cos θ_d(x) for x &gt; 0 (S149), x^((q+1) mod 2) e₁ oddRootPoly(x²) = ρ sin θ_d(x) for positive d and x &gt; 0 (S150), with θ_d(x) = Σ_b arctan(d_b/x) and ρ = ∏_b √(x² + d_b²), and Part X₀ = n^[k odd] ∏_a x_a² with θ_d(x_a) = (2a + 1 + [k odd])π/2 (S086).</p>
+<p><code>CyclicPoint.AllRank.collision_multiset</code> · The largest Part depends only on the multiset of block sizes</p>
+<p data-item="S085" data-source="thm:value cor:k3value"><cite>The Regular Cyclic Point on the Boundary: Weighted Positivity and Participation Maxima on Collision Cells</cite> · Theorem 4 and its proof, Proposition 20, Lemma 21, Corollary 22 and the sentence after it, and Table 1</p>
+<p><span data-reading="S085" aria-disabled="true">Cyclic Point Boundary Edition · S085</span></p>
+<div class="topics"><span class="chip">S147 · The compression’s characteristic polynomial, oddCharpoly</span> <span class="chip">S148 · The compression’s Gram polynomial and oddRootPoly</span> <span class="chip">S153 · oddRootPoly is symmetric in the sizes</span> <span class="chip">S151 · One characteristic polynomial, one top value</span> <span class="chip">S152 · The skew form, on strict top frames of its Gram matrix</span> <span class="chip">S154 · The rank-three value</span> <span class="chip">S155 · Single blocks: cot²(π/n)</span> <span class="chip">S149 · Not claimed: the cosine form of R_d</span> <span class="chip">S150 · Not claimed: the sine form of oddRootPoly</span> <span class="chip">S086 · Not claimed: the level points and the arctangent value</span> <span class="chip">INT16 · What the formal statements cover of Theorem 4</span></div>
+</div>
+</section>
+<section id="prep-01" class="preparation" hidden><div class="item-line">Sitting 1</div><h2>Participation of a family, of a matrix, and the clean cell</h2><div>in preparation</div></section>
+<section id="prep-02" class="preparation" hidden><div class="item-line">Sitting 2</div><h2>The endpoint cell for q = k, the signed shift, and the fixtures</h2><div>in preparation</div></section>
+<section id="prep-03" class="preparation" hidden><div class="item-line">Sitting 3</div><h2>Minors of the sign matrix on integer labels, and the even compound</h2><div>in preparation</div></section>
+<section id="prep-04" class="preparation" hidden><div class="item-line">Sitting 4</div><h2>The odd operator: the star border and the contracted compound</h2><div>in preparation</div></section>
+<section id="prep-05" class="preparation" hidden><div class="item-line">Sitting 5</div><h2>The symmetric Perron theorem and its applications</h2><div>in preparation</div></section>
+<section id="prep-06" class="preparation" hidden><div class="item-line">Sitting 6</div><h2>The Pfaffian core</h2><div>in preparation</div></section>
+<section id="prep-07" class="preparation" hidden><div class="item-line">Sitting 7</div><h2>Pfaffian algebra, matchings and the pairing recursion</h2><div>in preparation</div></section>
+<section id="prep-08" class="preparation" hidden><div class="item-line">Sitting 8</div><h2>The numerators</h2><div>in preparation</div></section>
+<section id="prep-09" class="preparation" hidden><div class="item-line">Sitting 9</div><h2>What Part I does not formalize, and the process note</h2><div>in preparation</div></section>
+<section id="prep-10" class="preparation" hidden><div class="item-line">Sitting 10</div><h2>The spectral headlines: top calibrated planes exist, are unique and have one strict sign</h2><div>in preparation</div></section>
+<section id="prep-11" class="preparation" hidden><div class="item-line">Sitting 11</div><h2>The bridge statements: skew frames, Plücker vectors, the Rayleigh bound and rank-one updates</h2><div>in preparation</div></section>
+<section id="prep-12" class="preparation" hidden><div class="item-line">Sitting 12</div><h2>Compounds, Cauchy-Binet, the Perron consumers, the kernel of the compression and the open pair-basis statements</h2><div>in preparation</div></section>
+<section id="prep-13" class="preparation" hidden><div class="item-line">Sitting 13</div><h2>Collision cells: the block structure of the minors, the parametrization, averaging, the reduced point and the weighted maxima</h2><div>in preparation</div></section>
+<section id="prep-14" class="preparation" hidden><div class="item-line">Sitting 14</div><h2>The collision theorems, the clean endpoint, the cyclic shift and the seam</h2><div>in preparation</div></section>
+<section id="prep-15" class="preparation" hidden><div class="item-line">Sitting 15</div><h2>Rank two: the weighted sign form&#x27;s characteristic polynomial, R_d and the rank-two value</h2><div>in preparation</div></section>
+<section id="prep-16" class="preparation" hidden><div class="item-line">Sitting 16</div><h2>The all-rank value: the odd polynomial, spectral invariance, multiset invariance, rank three, and what is not claimed</h2><div>in preparation</div></section>
+<section id="prep-17" class="preparation" hidden><div class="item-line">Sitting 17</div><h2>What the Lean of Parts I and II does not cover: from the paper&#x27;s &#x27;What is not claimed&#x27;</h2><div>in preparation</div></section>
+</div><details id="scene-index" open>
+<summary>Explainers by sitting</summary>
+<nav aria-label="Explainers by sitting"><ol class="sittings" role="tablist" aria-orientation="vertical">
+<li class="sitting"><span class="sitting-number">1</span><div>
+<span class="sitting-title">Participation of a family, of a matrix, and the clean cell</span><ul>
+<li><a id="tab-s01-S009" href="#s01-S009" role="tab" aria-controls="s01-S009" aria-selected="false" tabindex="-1">Participation of the clean matrix</a></li>
+</ul>
+</div></li>
+<li class="sitting"><span class="sitting-number">2</span><div>
+<span class="sitting-title">The endpoint cell for q = k, the signed shift, and the fixtures</span><ul>
+<li><a id="tab-s02-S056" href="#s02-S056" role="tab" aria-controls="s02-S056" aria-selected="false" tabindex="-1">Participation at the block endpoint</a></li>
+</ul>
+</div></li>
+<li class="sitting"><span class="sitting-number">3</span><div>
+<span class="sitting-title">Minors of the sign matrix on integer labels, and the even compound</span><ul>
+<li><a id="tab-s03-S025" href="#s03-S025" role="tab" aria-controls="s03-S025" aria-selected="false" tabindex="-1">An entry of the even compound</a></li>
+</ul>
+</div></li>
+<li class="sitting"><span class="sitting-number">4</span><div>
+<span class="sitting-title">The odd operator: the star border and the contracted compound</span><ul>
+<li><a id="tab-s04-S047" href="#s04-S047" role="tab" aria-controls="s04-S047" aria-selected="false" tabindex="-1">Weights in the odd contracted entry</a></li>
+</ul>
+</div></li>
+<li class="sitting"><span class="sitting-number">5</span><div>
+<span class="sitting-title">The symmetric Perron theorem and its applications</span><ul>
+<li><a id="tab-s05-S042" href="#s05-S042" role="tab" aria-controls="s05-S042" aria-selected="false" tabindex="-1">The Perron vector of a connected matrix</a></li>
+</ul>
+</div></li>
+<li class="sitting"><span class="sitting-number">6</span><div>
+<span class="sitting-title">The Pfaffian core</span><ul>
+<li><a id="tab-s06-S063" href="#s06-S063" role="tab" aria-controls="s06-S063" aria-selected="false" tabindex="-1">The first-row expansion of the Pfaffian</a></li>
+</ul>
+</div></li>
+<li class="sitting"><span class="sitting-number">7</span><div>
+<span class="sitting-title">Pfaffian algebra, matchings and the pairing recursion</span><ul>
+<li><a id="tab-s07-S072" href="#s07-S072" role="tab" aria-controls="s07-S072" aria-selected="false" tabindex="-1">The Pfaffian as a sum over matchings</a></li>
+</ul>
+</div></li>
+<li class="sitting"><span class="sitting-number">8</span><div>
+<span class="sitting-title">The numerators</span><ul>
+<li><a id="tab-s08-S017" href="#s08-S017" role="tab" aria-controls="s08-S017" aria-selected="false" tabindex="-1">The even numerator as a determinant</a></li>
+</ul>
+</div></li>
+<li class="sitting"><span class="sitting-number">9</span><div>
+<a class="sitting-title later" href="#item=UF-1">What Part I does not formalize, and the process note</a><small>in preparation</small>
+</div></li>
+<li class="sitting"><span class="sitting-number">10</span><div>
+<span class="sitting-title">The spectral headlines: top calibrated planes exist, are unique and have one strict sign</span><ul>
+<li><a id="tab-s10-S076" href="#s10-S076" role="tab" aria-controls="s10-S076" aria-selected="false" tabindex="-1">Top eigenspaces and their one strict sign</a></li>
+</ul>
+</div></li>
+<li class="sitting"><span class="sitting-number">11</span><div>
+<span class="sitting-title">The bridge statements: skew frames, Plücker vectors, the Rayleigh bound and rank-one updates</span><ul>
+<li><a id="tab-s11-S104" href="#s11-S104" role="tab" aria-controls="s11-S104" aria-selected="false" tabindex="-1">The bridge lemmas, for any matrix</a></li>
+</ul>
+</div></li>
+<li class="sitting"><span class="sitting-number">12</span><div>
+<span class="sitting-title">Compounds, Cauchy-Binet, the Perron consumers, the kernel of the compression and the open pair-basis statements</span><ul>
+<li><a id="tab-s12-S112" href="#s12-S112" role="tab" aria-controls="s12-S112" aria-selected="false" tabindex="-1">An invariant plane’s Plücker vector and the Perron consumers</a></li>
+</ul>
+</div></li>
+<li class="sitting"><span class="sitting-number">13</span><div>
+<span class="sitting-title">Collision cells: the block structure of the minors, the parametrization, averaging, the reduced point and the weighted maxima</span><ul>
+<li><a id="tab-s13-S124" href="#s13-S124" role="tab" aria-controls="s13-S124" aria-selected="false" tabindex="-1">Averaging within a block, and the reduced point</a></li>
+</ul>
+</div></li>
+<li class="sitting"><span class="sitting-number">14</span><div>
+<span class="sitting-title">The collision theorems, the clean endpoint, the cyclic shift and the seam</span><ul>
+<li><a id="tab-s14-S082" href="#s14-S082" role="tab" aria-controls="s14-S082" aria-selected="false" tabindex="-1">The maximizer of a collision cell, the signed shift and the seam</a></li>
+</ul>
+</div></li>
+<li class="sitting"><span class="sitting-number">15</span><div>
+<span class="sitting-title">Rank two: the weighted sign form&#x27;s characteristic polynomial, R_d and the rank-two value</span><ul>
+<li><a id="tab-s15-S136" href="#s15-S136" role="tab" aria-controls="s15-S136" aria-selected="false" tabindex="-1">Rank two: the characteristic polynomial of SÂS, R_d and the value</a></li>
+</ul>
+</div></li>
+<li class="sitting"><span class="sitting-number">16</span><div>
+<span class="sitting-title">The all-rank value: the odd polynomial, spectral invariance, multiset invariance, rank three, and what is not claimed</span><ul>
+<li><a id="tab-s16-S085" href="#s16-S085" role="tab" aria-controls="s16-S085" aria-selected="false" tabindex="-1">One value for every order of the block sizes, in every rank</a></li>
+</ul>
+</div></li>
+<li class="sitting"><span class="sitting-number">17</span><div>
+<a class="sitting-title later" href="#item=UF-10">What the Lean of Parts I and II does not cover: from the paper&#x27;s &#x27;What is not claimed&#x27;</a><small>in preparation</small>
+</div></li>
+</ol></nav>
+</details></main></body></html>

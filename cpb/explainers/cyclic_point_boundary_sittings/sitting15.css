@@ -1,0 +1,73 @@
+/* Sitting 15's scene (s15-S136): its own marks, in the page's colours (page.css), light and dark. Every rule is scoped
+   to the scene's section, so the earlier scenes draw as before. */
+#s15-S136 .picture svg .small-head { font-size: 9.5px; }
+#s15-S136 .picture svg .small-heading { font-size: 11.5px; }
+#s15-S136 .picture svg .table-label { font-size: 9.5px; }
+#s15-S136 .picture svg .heading-cell { font-weight: 650; }
+#s15-S136 .cell.odd-cell { fill: var(--matrix); fill-opacity: .45; }
+/* the clickable parts: a table column (drawn over its cells), a diagonal 0 of M, a root chip; numbers and labels drawn
+   over a clickable part leave the pointer to it */
+#s15-S136 .col-hit { fill: transparent; stroke: none; cursor: pointer; pointer-events: all; }
+#s15-S136 .picture svg .col-hit.picked { stroke: var(--ink); stroke-width: 1.6; }
+#s15-S136 .diag-hit, #s15-S136 .root-chip { cursor: pointer; pointer-events: all; }
+#s15-S136 .picture svg .diag-hit.picked { stroke: var(--ink); stroke-width: 1.6; }
+#s15-S136 .picture svg :is(text.number, .chip-text, .table-label) { pointer-events: none; }
+/* a statement's line with a link takes the pointer (page.css leaves texts to what is under them; these lines are
+   over nothing), so that pointing at it lights its parts in both drawings */
+#s15-S136 .picture svg text.line-text[data-link] { pointer-events: auto; cursor: default; }
+#s15-S136 .root-chip { stroke: var(--rule); stroke-width: .7; }
+#s15-S136 .root-chip.top-chip { stroke: var(--negative); stroke-width: 1.2; }
+#s15-S136 .picture svg .root-chip.picked { fill: var(--chosen); stroke: var(--ink); stroke-width: 1.8; }
+#s15-S136 .picture svg .chip-text { font-size: 10.5px; fill: var(--ink); }
+/* the plot */
+#s15-S136 .faint-axis { stroke-opacity: .55; }
+#s15-S136 .eig-mark .eig-head { fill: var(--positive); }
+#s15-S136 .eig-mark .eig-drop { stroke: var(--positive); stroke-width: 1.2; stroke-dasharray: 3 2; }
+#s15-S136 .eig-mark.picked .eig-head { fill: var(--focus); }
+#s15-S136 .picture svg .eig-label { fill: var(--positive); }
+#s15-S136 .root-dot { fill: var(--surface); stroke: var(--accent); stroke-width: 1.8; }
+#s15-S136 .root-dot.picked { fill: var(--chosen); stroke: var(--ink); stroke-width: 2.2; }
+#s15-S136 .eig-dot { fill: var(--positive); stroke: var(--surface); stroke-width: 1; }
+#s15-S136 .eig-dot.picked { fill: var(--focus); }
+#s15-S136 .value-ring { stroke: var(--negative); }
+#s15-S136 .picture svg .value-key { fill: var(--negative); font-weight: 650; }
+#s15-S136 .probe-line { stroke: var(--muted); stroke-width: 1; stroke-dasharray: 2 3; }
+#s15-S136 .probe-dot { fill: var(--muted); stroke: var(--surface); stroke-width: 1; }
+#s15-S136 .probe-arc { fill: none; stroke: var(--muted); stroke-width: 1; stroke-dasharray: 2 3; }
+#s15-S136 .arc { fill: none; stroke: var(--positive); stroke-width: 1.4; }
+#s15-S136 .arc.faint-arc { stroke-opacity: .4; stroke-dasharray: 3 3; }
+#s15-S136 .arc.picked { stroke: var(--focus); stroke-width: 2; }
+#s15-S136 .ones-curve { stroke: var(--negative); stroke-width: 1.6; }
+#s15-S136 .point.here { fill: var(--focus); }
+#s15-S136 .cell-mark { fill: var(--chosen); stroke: var(--ink); stroke-width: 1.2; }
+/* lights: a drive's (lit) and a pointer's (hot) */
+#s15-S136 .picture svg text.line-text:is(.lit, .hot) { fill: var(--focus); font-weight: 650; }
+#s15-S136 .picture svg .col-hit:is(.lit, .hot) { fill: var(--focus); fill-opacity: .12; stroke: var(--focus); stroke-width: 2; }
+#s15-S136 .picture svg .root-chip:is(.lit, .hot) { stroke: var(--focus); stroke-width: 2.4; }
+#s15-S136 .picture svg .curve:is(.lit, .hot), #s15-S136 .picture svg .arc:is(.lit, .hot) { stroke: var(--focus); stroke-width: 3; }
+#s15-S136 .picture svg :is(.root-dot, .eig-dot, .cell-mark):is(.lit, .hot) { stroke: var(--focus); stroke-width: 2.6; }
+#s15-S136 .picture svg .eig-mark:is(.lit, .hot) .eig-head { fill: var(--focus); }
+#s15-S136 .picture svg .eig-mark:is(.lit, .hot) .eig-drop { stroke: var(--focus); stroke-width: 2; }
+#s15-S136 .picture svg [tabindex]:focus-visible { stroke: var(--focus); stroke-width: 3; stroke-dasharray: none; }
+/* The explore panel's narrow frame (embed without fit, under 600 px; the edition's 306 × 720): as in sitting 10, the two
+   drawings stand side by side above the controls, and every slider but the sizes is one line. */
+@media (max-width: 599px) {
+  :root[data-embed="1"][data-fit="0"] #s15-S136 .panels { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-areas: "a b" "c c" "d d"; gap: 6px; align-items: start; }
+  :root[data-embed="1"][data-fit="0"] #s15-S136 .panel { display: contents; }
+  :root[data-embed="1"][data-fit="0"] #s15-S136 .panel > .picture { grid-area: a; }
+  :root[data-embed="1"][data-fit="0"] #s15-S136 .plot-panel > .picture { grid-area: b; }
+  :root[data-embed="1"][data-fit="0"] #s15-S136 .panel > .controls { grid-area: c; }
+  :root[data-embed="1"][data-fit="0"] #s15-S136 .plot-panel > .controls { grid-area: d; }
+  :root[data-embed="1"][data-fit="0"] #s15-S136 .control:not(.weight):has(> input[type=range]) { grid-column: 1 / -1;
+    grid-template-columns: auto minmax(60px, 1fr) auto; align-items: center; gap: 0 6px; }
+  :root[data-embed="1"][data-fit="0"] #s15-S136 .control:not(.weight):has(> input[type=range]) label { display: contents; }
+  :root[data-embed="1"][data-fit="0"] #s15-S136 .control:not(.weight):has(> input[type=range]) label span { order: 0; white-space: nowrap; font-size: .76rem; }
+  :root[data-embed="1"][data-fit="0"] #s15-S136 .control:not(.weight):has(> input[type=range]) input { order: 1; height: 20px; }
+  :root[data-embed="1"][data-fit="0"] #s15-S136 .control:not(.weight):has(> input[type=range]) output { order: 2; min-width: 2.6em; text-align: right; }
+}
+/* The explore panel's wide frames (embed without fit, 600 px and wider: the edition's 1024 and 1188 × 720): the exact
+   panel's six controls and its reset in two rows of four, as in sitting 12, so that the panel fits the frame's 720 px */
+@media (min-width: 600px) {
+  :root[data-embed="1"][data-fit="0"] #s15-S136 .panel > .controls { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}

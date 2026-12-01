@@ -1,0 +1,69 @@
+/* Sitting 12's scene (s12-S112): its own marks, in the page's colours (page.css), light and dark. Every rule is scoped
+   to the scene's section, so the nine earlier scenes draw as before. */
+#s12-S112 .picture svg .warn { fill: var(--negative); font-weight: 650; }
+#s12-S112 .picture svg .small-head { font-size: 9.5px; }
+/* the row labels of a matrix whose rows are under 14.5 units tall (ten rows): their boxes then stay inside their rows */
+#s12-S112 .picture svg .tight-head { font-size: 8.5px; }
+#s12-S112 .picture svg .small-heading { font-size: 11.5px; }
+#s12-S112 .frac-rule { stroke: var(--ink); stroke-width: .8; }
+#s12-S112 .picture svg .bar-key { font-size: 9px; }
+#s12-S112 .row-box { fill: none; stroke: none; }
+#s12-S112 .picture svg .row-box.picked { fill: var(--chosen); fill-opacity: .7; stroke: var(--ink); stroke-width: 1.4; }
+#s12-S112 .premise-chip { stroke: var(--rule); stroke-width: .7; cursor: pointer; pointer-events: all; }
+#s12-S112 .premise-chip.ok { fill: var(--chosen); fill-opacity: .55; }
+#s12-S112 .premise-chip.fails { fill: none; stroke: var(--negative); stroke-width: 1.2; stroke-dasharray: 3 2; }
+#s12-S112 .premise-chip.open { fill: none; stroke: var(--muted); stroke-width: 1; stroke-dasharray: 1.5 2; }
+#s12-S112 .picture svg .premise-chip.picked { stroke: var(--ink); stroke-width: 2; stroke-dasharray: none; }
+/* the plot */
+#s12-S112 .plane-disk { fill: var(--chosen); fill-opacity: .4; stroke: var(--accent); stroke-width: 1.3; }
+#s12-S112 .parallelogram { fill: var(--positive); fill-opacity: .28; stroke: var(--positive); stroke-width: 1.2; }
+#s12-S112 .out-line { stroke: var(--negative); stroke-width: 1.4; stroke-dasharray: 5 3; }
+#s12-S112 .faint-axis { stroke-opacity: .55; }
+#s12-S112 .vec.p-vec .shaft { stroke: var(--accent); stroke-width: 2.6; }
+#s12-S112 .vec.p-vec .head { fill: var(--accent); }
+#s12-S112 .vec.pm-vec .shaft { stroke: var(--negative); stroke-width: 2; stroke-dasharray: 4 2; }
+#s12-S112 .vec.pm-vec .head { fill: var(--negative); }
+#s12-S112 .vec.frame-vec .shaft { stroke: var(--positive); stroke-width: 1.8; }
+#s12-S112 .vec.frame-vec .head { fill: var(--positive); }
+#s12-S112 .curve.ratio-curve { stroke: var(--positive); stroke-dasharray: 5 3; }
+#s12-S112 .picture svg .angle-key { fill: var(--accent); font-weight: 650; }
+#s12-S112 .picture svg .ratio-key { fill: var(--positive); font-weight: 650; }
+#s12-S112 .point.ratio-point { fill: var(--positive); }
+#s12-S112 .qbar { fill: var(--negative); fill-opacity: .75; }
+#s12-S112 .picked-pair .pbar, #s12-S112 .picked-pair .qbar { stroke: var(--ink); stroke-width: 1.2; }
+#s12-S112 .block-cell { fill: var(--matrix); stroke: var(--rule); stroke-width: .5; }
+#s12-S112 .block-cell.plus { fill: var(--positive); }
+#s12-S112 .block-cell.minus { fill: var(--negative); }
+/* lights: a drive's (lit) and a pointer's (hot) */
+#s12-S112 .picture svg :is(.out-line, .parallelogram, .plane-disk):is(.lit, .hot) { stroke: var(--focus); stroke-width: 2.6; }
+#s12-S112 .picture svg .row-box:is(.lit, .hot) { fill: var(--focus); fill-opacity: .18; stroke: var(--focus); stroke-width: 2; }
+#s12-S112 .picture svg .premise-chip:is(.lit, .hot) { stroke: var(--focus); stroke-width: 2.4; stroke-dasharray: none; }
+#s12-S112 .picture svg [data-geometry^="plot-minor-"]:is(.lit, .hot) rect { stroke: var(--focus); stroke-width: 2; }
+#s12-S112 .picture svg .curve:is(.lit, .hot) { stroke: var(--focus); stroke-width: 3; }
+#s12-S112 .picture svg text.line-text:is(.lit, .hot) { fill: var(--focus); font-weight: 650; }
+/* a minor's bar is drawn over its clickable column (.bar-hit), which takes the pointer for it */
+#s12-S112 .picture svg :is(.pbar, .nbar)[data-bar^="minor-"] { pointer-events: none; }
+#s12-S112 .picture svg [tabindex]:focus-visible { stroke: var(--focus); stroke-width: 3; stroke-dasharray: none; }
+/* The explore panel's narrow frame (embed without fit, under 600 px; the edition's 306 × 720): as in sitting 10, the two
+   drawings stand side by side above the controls, and every slider but the weights is one line. */
+@media (max-width: 599px) {
+  :root[data-embed="1"][data-fit="0"] #s12-S112 .panels { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-areas: "a b" "c c" "d d"; gap: 6px; align-items: start; }
+  :root[data-embed="1"][data-fit="0"] #s12-S112 .panel { display: contents; }
+  :root[data-embed="1"][data-fit="0"] #s12-S112 .panel > .picture { grid-area: a; }
+  :root[data-embed="1"][data-fit="0"] #s12-S112 .plot-panel > .picture { grid-area: b; }
+  :root[data-embed="1"][data-fit="0"] #s12-S112 .panel > .controls { grid-area: c; }
+  :root[data-embed="1"][data-fit="0"] #s12-S112 .plot-panel > .controls { grid-area: d; }
+  :root[data-embed="1"][data-fit="0"] #s12-S112 .control:not(.weight):has(> input[type=range]) { grid-column: 1 / -1;
+    grid-template-columns: auto minmax(60px, 1fr) auto; align-items: center; gap: 0 6px; }
+  :root[data-embed="1"][data-fit="0"] #s12-S112 .control:not(.weight):has(> input[type=range]) label { display: contents; }
+  :root[data-embed="1"][data-fit="0"] #s12-S112 .control:not(.weight):has(> input[type=range]) label span { order: 0; white-space: nowrap; font-size: .76rem; }
+  :root[data-embed="1"][data-fit="0"] #s12-S112 .control:not(.weight):has(> input[type=range]) input { order: 1; height: 20px; }
+  :root[data-embed="1"][data-fit="0"] #s12-S112 .control:not(.weight):has(> input[type=range]) output { order: 2; min-width: 2.6em; text-align: right; }
+}
+/* The explore panel's wide frames (embed without fit, 600 px and wider: the edition's 1024 and 1188 × 720): the exact
+   panel's seven controls and its reset in two rows of four, so the panel fits the frame's 720 px (three rows of three
+   did not: 743 px) */
+@media (min-width: 600px) {
+  :root[data-embed="1"][data-fit="0"] #s12-S112 .panel > .controls { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}

@@ -1,0 +1,62 @@
+/* Sitting 16's scene (s16-S085): its own marks, in the page's colours (page.css), light and dark. Every rule is scoped
+   to the scene's section, so the twelve earlier scenes draw as before. */
+#s16-S085 .picture svg .chip-text { font-size: 9px; fill: var(--ink); }
+#s16-S085 .picture svg .slot-text { font-size: 10px; fill: var(--ink); font-weight: 600; }
+#s16-S085 .picture svg .subscript { font-size: 75%; }
+#s16-S085 .block-chip, #s16-S085 .slot { stroke: var(--rule); stroke-width: .7; }
+#s16-S085 .block-chip[data-select] { cursor: pointer; }
+#s16-S085 :is(.block-chip, .slot).b0 { fill: var(--chosen); }
+#s16-S085 :is(.block-chip, .slot).b1 { fill: var(--matrix); }
+#s16-S085 :is(.block-chip, .slot).b2 { fill: var(--positive); fill-opacity: .35; }
+#s16-S085 .picture svg :is(.block-chip, .slot).picked { stroke: var(--ink); stroke-width: 2; }
+#s16-S085 .root-chip, #s16-S085 .level-chip { fill: var(--matrix); stroke: var(--rule); stroke-width: .8; cursor: pointer; }
+#s16-S085 .root-chip.top, #s16-S085 .level-chip.used { fill: var(--chosen); }
+#s16-S085 .picture svg :is(.root-chip, .level-chip).picked { stroke: var(--ink); stroke-width: 1.8; }
+/* the plot */
+#s16-S085 .track { fill: none; stroke: var(--rule); stroke-width: 1; stroke-dasharray: 3 3; }
+#s16-S085 .level-line { stroke: var(--rule); stroke-width: 1; stroke-dasharray: 4 3; }
+#s16-S085 .level-line.used { stroke: var(--negative); stroke-opacity: .7; }
+#s16-S085 .picture svg .level-line.picked { stroke: var(--ink); stroke-dasharray: none; }
+#s16-S085 .level-point { fill: var(--surface); stroke: var(--negative); stroke-width: 1.5; }
+#s16-S085 .level-point.used { fill: var(--negative); }
+#s16-S085 .picture svg .level-point.picked { stroke: var(--ink); stroke-width: 2.2; }
+#s16-S085 .drop { stroke: var(--muted); stroke-width: .8; stroke-dasharray: 1.5 2.5; stroke-opacity: .7; }
+#s16-S085 .probe-line { stroke: var(--accent); stroke-width: 1.2; stroke-opacity: .55; }
+#s16-S085 .strip { stroke: var(--rule); stroke-width: 1; }
+#s16-S085 .mark { stroke-width: 1.5; }
+#s16-S085 .mark-R { fill: var(--surface); stroke: var(--accent); }
+#s16-S085 .mark-S { fill: var(--surface); stroke: var(--positive); }
+#s16-S085 .mark-R.top { fill: var(--accent); }
+#s16-S085 .mark-S.top { fill: var(--positive); }
+#s16-S085 .picture svg .mark.picked { stroke: var(--ink); stroke-width: 2.4; }
+/* lights: a drive's (lit) and a pointer's (hot) */
+#s16-S085 .picture svg :is(.block-chip, .slot, .root-chip, .level-chip, .track):is(.lit, .hot) { stroke: var(--focus); stroke-width: 2.2; }
+#s16-S085 .picture svg :is(.level-line, .strip, .drop, .probe-line):is(.lit, .hot) { stroke: var(--focus); stroke-width: 2.2; stroke-opacity: 1; stroke-dasharray: none; }
+#s16-S085 .picture svg :is(.mark, .level-point):is(.lit, .hot) { stroke: var(--focus); stroke-width: 2.6; }
+#s16-S085 .picture svg [tabindex]:focus-visible { stroke: var(--focus); stroke-width: 3; }
+/* The explore panel's narrow frame (embed without fit, under 600 px; the edition's 306 × 720): as in sittings 10 to
+   14, the two drawings stand side by side above the controls, and each slider is one line. */
+@media (max-width: 599px) {
+  :root[data-embed="1"][data-fit="0"] #s16-S085 .panels { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-areas: "a b" "c c" "d d"; gap: 6px; align-items: start; }
+  :root[data-embed="1"][data-fit="0"] #s16-S085 .panel { display: contents; }
+  :root[data-embed="1"][data-fit="0"] #s16-S085 .panel > .picture { grid-area: a; }
+  :root[data-embed="1"][data-fit="0"] #s16-S085 .plot-panel > .picture { grid-area: b; }
+  :root[data-embed="1"][data-fit="0"] #s16-S085 .panel > .controls { grid-area: c; }
+  :root[data-embed="1"][data-fit="0"] #s16-S085 .plot-panel > .controls { grid-area: d; }
+  :root[data-embed="1"][data-fit="0"] #s16-S085 .control:has(> input[type=range]) { grid-column: 1 / -1;
+    grid-template-columns: auto minmax(60px, 1fr) auto; align-items: center; gap: 0 6px; }
+  :root[data-embed="1"][data-fit="0"] #s16-S085 .control:has(> input[type=range]) label { display: contents; }
+  :root[data-embed="1"][data-fit="0"] #s16-S085 .control:has(> input[type=range]) label span { order: 0; white-space: nowrap; font-size: .76rem; }
+  :root[data-embed="1"][data-fit="0"] #s16-S085 .control:has(> input[type=range]) input { order: 1; height: 20px; }
+  :root[data-embed="1"][data-fit="0"] #s16-S085 .control:has(> input[type=range]) output { order: 2; min-width: 2.6em; text-align: right; }
+  :root[data-embed="1"][data-fit="0"] #s16-S085 .control:has(> input[type=range]) small { display: none; }
+}
+/* The explore panel's wide frames (embed without fit, 600 px and wider: the edition's 1024 and 1188 × 720): the exact
+   panel is tall (360 × 634), so each panel's controls stand beside its picture, in one column, as in sitting 14 */
+@media (min-width: 600px) {
+  :root[data-embed="1"][data-fit="0"] #s16-S085 .panel { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+    align-items: start; gap: 0 6px; }
+  :root[data-embed="1"][data-fit="0"] #s16-S085 .panel > .picture { border-bottom: 1px solid var(--rule); border-radius: 9px; }
+  :root[data-embed="1"][data-fit="0"] #s16-S085 .panel > .controls { grid-template-columns: minmax(0, 1fr); border-radius: 9px; }
+}

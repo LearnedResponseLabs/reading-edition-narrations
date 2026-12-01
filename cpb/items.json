@@ -1,0 +1,1071 @@
+{
+ "note": "The narrated pages by item; page is relative to this folder.",
+ "items": {
+  "H1": {
+   "page": "cpb/H1/index.html",
+   "label": "H1 · the averaging constants",
+   "seconds": 273.3
+  },
+  "H2": {
+   "page": "cpb/H2/index.html",
+   "label": "H2 · positive surviving weights, a nonempty support, a positive common value, and full row rank",
+   "seconds": 293.4
+  },
+  "H3": {
+   "page": "cpb/H3/index.html",
+   "label": "H3 · nonzero scale and determinant",
+   "seconds": 288.2
+  },
+  "INT1": {
+   "page": "cpb/INT1/index.html",
+   "label": "INT1 · part and the participation of a family",
+   "seconds": 317.8,
+   "rows": [
+    "TP.Subset",
+    "CyclicPoint.Bases",
+    "TP.index",
+    "CyclicPoint.bases",
+    "TP.maxMinor",
+    "CyclicPoint.plucker",
+    "PG.total",
+    "PG.squares",
+    "PG.participation",
+    "CyclicPoint.part"
+   ]
+  },
+  "INT2": {
+   "page": "cpb/INT2/index.html",
+   "label": "INT2 · the clean cell, its support and independent rows",
+   "seconds": 262.5,
+   "rows": [
+    "CyclicPoint.bases",
+    "TP.maxMinor",
+    "CyclicPoint.plucker",
+    "CyclicPoint.support",
+    "CyclicPoint.FullRowRank"
+   ]
+  },
+  "S001": {
+   "page": "cpb/S001/index.html",
+   "label": "S001 · scalePart",
+   "seconds": 242.1
+  },
+  "S002": {
+   "page": "cpb/S002/index.html",
+   "label": "S002 · rowChangeMinor",
+   "seconds": 271.4
+  },
+  "S003": {
+   "page": "cpb/S003/index.html",
+   "label": "S003 · rowChangePart",
+   "seconds": 285.1
+  },
+  "S004": {
+   "page": "cpb/S004/index.html",
+   "label": "S004 · rankOnePart",
+   "seconds": 256.7
+  },
+  "S007": {
+   "page": "cpb/S007/index.html",
+   "label": "S007 · cleanBound",
+   "seconds": 319.3
+  },
+  "S008": {
+   "page": "cpb/S008/index.html",
+   "label": "S008 · uniformPart",
+   "seconds": 267.5
+  },
+  "S009": {
+   "page": "cpb/S009/index.html",
+   "label": "S009 · cleanRepresentative",
+   "seconds": 304.0
+  },
+  "S010": {
+   "page": "cpb/S010/index.html",
+   "label": "S010 · cleanRepresentativeBound",
+   "seconds": 72.9,
+   "base": "S009"
+  },
+  "S013": {
+   "page": "cpb/S013/index.html",
+   "label": "S013 · varianceIdentity",
+   "seconds": 342.6
+  },
+  "S014": {
+   "page": "cpb/S014/index.html",
+   "label": "S014 · averaging",
+   "seconds": 347.6
+  },
+  "INT3": {
+   "page": "cpb/INT3/index.html",
+   "label": "INT3 · consecutive blocks and the endpoint matrix",
+   "seconds": 316.6,
+   "rows": [
+    "CyclicPoint.OrderedBlocks",
+    "CyclicPoint.blockSize",
+    "CyclicPoint.endpointMatrix",
+    "CyclicPoint.Transversal",
+    "CyclicPoint.support"
+   ]
+  },
+  "INT4": {
+   "page": "cpb/INT4/index.html",
+   "label": "INT4 · the signed cyclic shift",
+   "seconds": 278.9,
+   "rows": [
+    "CyclicPoint.twistedShift"
+   ]
+  },
+  "S006": {
+   "page": "cpb/S006/index.html",
+   "label": "S006 · signedWrap",
+   "seconds": 306.1
+  },
+  "S011": {
+   "page": "cpb/S011/index.html",
+   "label": "S011 · controls",
+   "seconds": 335.0
+  },
+  "S012": {
+   "page": "cpb/S012/index.html",
+   "label": "S012 · endpoint21",
+   "seconds": 356.5
+  },
+  "S053": {
+   "page": "cpb/S053/index.html",
+   "label": "S053 · endpoint_minors",
+   "seconds": 320.0
+  },
+  "S054": {
+   "page": "cpb/S054/index.html",
+   "label": "S054 · endpoint_count",
+   "seconds": 301.1
+  },
+  "S055": {
+   "page": "cpb/S055/index.html",
+   "label": "S055 · endpoint_fullRank",
+   "seconds": 228.9
+  },
+  "S056": {
+   "page": "cpb/S056/index.html",
+   "label": "S056 · endpoint_part",
+   "seconds": 309.9
+  },
+  "S060": {
+   "page": "cpb/S060/index.html",
+   "label": "S060 · signTwo",
+   "seconds": 231.9
+  },
+  "H4": {
+   "page": "cpb/H4/index.html",
+   "label": "H4 · ranges of the sign-matrix lemmas",
+   "seconds": 276.2
+  },
+  "INT5": {
+   "page": "cpb/INT5/index.html",
+   "label": "INT5 · the sign matrix, minors on integer labels, the criterion and the tie average",
+   "seconds": 309.4,
+   "rows": [
+    "CyclicPoint.signMatrix",
+    "CyclicPoint.Layer1.signEntry",
+    "CyclicPoint.Layer1.orderedSign",
+    "CyclicPoint.Layer1.belowCount",
+    "CyclicPoint.Layer1.alternating",
+    "CyclicPoint.Layer1.perturbed",
+    "CyclicPoint.Layer1.tieAverage"
+   ]
+  },
+  "S021": {
+   "page": "cpb/S021/index.html",
+   "label": "S021 · disjointEven",
+   "seconds": 306.1
+  },
+  "S022": {
+   "page": "cpb/S022/index.html",
+   "label": "S022 · emptyMinor",
+   "seconds": 166.4
+  },
+  "S023": {
+   "page": "cpb/S023/index.html",
+   "label": "S023 · tieIdentity",
+   "seconds": 297.5
+  },
+  "S024": {
+   "page": "cpb/S024/index.html",
+   "label": "S024 · perturbOrder",
+   "seconds": 315.0
+  },
+  "S025": {
+   "page": "cpb/S025/index.html",
+   "label": "S025 · evenNonnegative",
+   "seconds": 288.2
+  },
+  "S026": {
+   "page": "cpb/S026/index.html",
+   "label": "S026 · strictEdge",
+   "seconds": 285.8
+  },
+  "S027": {
+   "page": "cpb/S027/index.html",
+   "label": "S027 · diagonalScaling",
+   "seconds": 325.4
+  },
+  "S028": {
+   "page": "cpb/S028/index.html",
+   "label": "S028 · scalePositive",
+   "seconds": 228.7
+  },
+  "S029": {
+   "page": "cpb/S029/index.html",
+   "label": "S029 · exchangeConnected",
+   "seconds": 283.5
+  },
+  "S030": {
+   "page": "cpb/S030/index.html",
+   "label": "S030 · endpointVertices",
+   "seconds": 196.5
+  },
+  "S031": {
+   "page": "cpb/S031/index.html",
+   "label": "S031 · evenSymmetric",
+   "seconds": 288.3
+  },
+  "INT6": {
+   "page": "cpb/INT6/index.html",
+   "label": "INT6 · the compound, the weighted sign matrix and the odd operator",
+   "seconds": 339.6,
+   "rows": [
+    "CyclicPoint.Layer1.compound",
+    "CyclicPoint.Layer1.exchange",
+    "CyclicPoint.Layer1.minorScale",
+    "CyclicPoint.weightedSign",
+    "CyclicPoint.distinguished",
+    "CyclicPoint.Layer1.starBorder",
+    "CyclicPoint.Layer1.cofactor",
+    "CyclicPoint.Layer1.contracted",
+    "CyclicPoint.Layer1.iota",
+    "CyclicPoint.Layer1.epsilon",
+    "CyclicPoint.Layer1.normSq",
+    "CyclicPoint.Layer1.projection"
+   ]
+  },
+  "S044": {
+   "page": "cpb/S044/index.html",
+   "label": "S044 · contractionCoordinates",
+   "seconds": 342.9
+  },
+  "S045": {
+   "page": "cpb/S045/index.html",
+   "label": "S045 · projectionElimination",
+   "seconds": 339.3
+  },
+  "S046": {
+   "page": "cpb/S046/index.html",
+   "label": "S046 · borderScaling",
+   "seconds": 301.1
+  },
+  "S047": {
+   "page": "cpb/S047/index.html",
+   "label": "S047 · oddFactorization",
+   "seconds": 324.1
+  },
+  "S048": {
+   "page": "cpb/S048/index.html",
+   "label": "S048 · borderCofactor",
+   "seconds": 274.6
+  },
+  "S049": {
+   "page": "cpb/S049/index.html",
+   "label": "S049 · oddNonnegative",
+   "seconds": 326.1
+  },
+  "S050": {
+   "page": "cpb/S050/index.html",
+   "label": "S050 · oddStrictEdge",
+   "seconds": 334.8
+  },
+  "INT7": {
+   "page": "cpb/INT7/index.html",
+   "label": "INT7 · the Perron data: quadratic form, eigenvectors, connectedness and the Rayleigh maximum",
+   "seconds": 316.5,
+   "rows": [
+    "PG.LinearAlgebra.normSq",
+    "PG.LinearAlgebra.quadratic",
+    "PG.LinearAlgebra.Eigen",
+    "PG.LinearAlgebra.Nonnegative",
+    "PG.LinearAlgebra.Positive",
+    "PG.LinearAlgebra.adjacency",
+    "PG.LinearAlgebra.Connected",
+    "PG.LinearAlgebra.RayleighMaximum",
+    "PG.LinearAlgebra.absVec",
+    "PG.LinearAlgebra.energy"
+   ]
+  },
+  "S035": {
+   "page": "cpb/S035/index.html",
+   "label": "S035 · rayleighMaximum",
+   "seconds": 276.1
+  },
+  "S036": {
+   "page": "cpb/S036/index.html",
+   "label": "S036 · rayleighEquality",
+   "seconds": 316.2
+  },
+  "S037": {
+   "page": "cpb/S037/index.html",
+   "label": "S037 · largestEigenvalue",
+   "seconds": 322.4
+  },
+  "S038": {
+   "page": "cpb/S038/index.html",
+   "label": "S038 · absoluteQuadratic",
+   "seconds": 274.6
+  },
+  "S039": {
+   "page": "cpb/S039/index.html",
+   "label": "S039 · absoluteEigen",
+   "seconds": 306.6
+  },
+  "H5": {
+   "page": "cpb/H5/index.html",
+   "label": "H5 · the symmetric Perron hypotheses",
+   "seconds": 325.5
+  },
+  "S032": {
+   "page": "cpb/S032/index.html",
+   "label": "S032 · strictPositivity",
+   "seconds": 337.0
+  },
+  "S033": {
+   "page": "cpb/S033/index.html",
+   "label": "S033 · evenCompoundPerron",
+   "seconds": 325.8
+  },
+  "S040": {
+   "page": "cpb/S040/index.html",
+   "label": "S040 · sumSquaresIdentity",
+   "seconds": 332.0
+  },
+  "S041": {
+   "page": "cpb/S041/index.html",
+   "label": "S041 · sumSquaresEquality",
+   "seconds": 332.5
+  },
+  "S042": {
+   "page": "cpb/S042/index.html",
+   "label": "S042 · symmetricPerron",
+   "seconds": 356.8
+  },
+  "S043": {
+   "page": "cpb/S043/index.html",
+   "label": "S043 · conditionalTopEigenvectorSign",
+   "seconds": 316.7
+  },
+  "S051": {
+   "page": "cpb/S051/index.html",
+   "label": "S051 · oddContractedPerron",
+   "seconds": 320.1
+  },
+  "S052": {
+   "page": "cpb/S052/index.html",
+   "label": "S052 · oddContractedSymmetric",
+   "seconds": 299.3
+  },
+  "H6": {
+   "page": "cpb/H6/index.html",
+   "label": "H6 · Pfaffian generality and IsAlt",
+   "seconds": 311.8
+  },
+  "INT8": {
+   "page": "cpb/INT8/index.html",
+   "label": "INT8 · the Pfaffian's definitions: alternation, the first-row recursion and the codes for matchings",
+   "seconds": 325.7,
+   "rows": [
+    "PG.LinearAlgebra.IsAlt",
+    "PG.LinearAlgebra.pfPartner",
+    "PG.LinearAlgebra.pfDelete",
+    "PG.LinearAlgebra.pf",
+    "PG.LinearAlgebra.PfMatching",
+    "PG.LinearAlgebra.matchingVertex",
+    "PG.LinearAlgebra.matchingParity",
+    "PG.LinearAlgebra.pairingRec"
+   ]
+  },
+  "S015": {
+   "page": "cpb/S015/index.html",
+   "label": "S015 · isAlt_congr",
+   "seconds": 286.6
+  },
+  "S016": {
+   "page": "cpb/S016/index.html",
+   "label": "S016 · pf_rect",
+   "seconds": 308.9
+  },
+  "S061": {
+   "page": "cpb/S061/index.html",
+   "label": "S061 · pf_zero",
+   "seconds": 221.5
+  },
+  "S062": {
+   "page": "cpb/S062/index.html",
+   "label": "S062 · pf_two",
+   "seconds": 207.1
+  },
+  "S063": {
+   "page": "cpb/S063/index.html",
+   "label": "S063 · pf_expand",
+   "seconds": 321.8
+  },
+  "S064": {
+   "page": "cpb/S064/index.html",
+   "label": "S064 · pfDelete_strictMono",
+   "seconds": 234.5
+  },
+  "S065": {
+   "page": "cpb/S065/index.html",
+   "label": "S065 · isAlt_submatrix",
+   "seconds": 292.4
+  },
+  "S066": {
+   "page": "cpb/S066/index.html",
+   "label": "S066 · pf_submatrix_perm",
+   "seconds": 285.7
+  },
+  "S067": {
+   "page": "cpb/S067/index.html",
+   "label": "S067 · pf_congr",
+   "seconds": 294.9
+  },
+  "S068": {
+   "page": "cpb/S068/index.html",
+   "label": "S068 · pf_sq",
+   "seconds": 308.8
+  },
+  "S057": {
+   "page": "cpb/S057/index.html",
+   "label": "S057 · pf_diagonal",
+   "seconds": 302.8
+  },
+  "S069": {
+   "page": "cpb/S069/index.html",
+   "label": "S069 · pf_map",
+   "seconds": 268.1
+  },
+  "S070": {
+   "page": "cpb/S070/index.html",
+   "label": "S070 · pf_sq_two",
+   "seconds": 281.8
+  },
+  "S071": {
+   "page": "cpb/S071/index.html",
+   "label": "S071 · matchingVertex_bijective",
+   "seconds": 249.6
+  },
+  "S072": {
+   "page": "cpb/S072/index.html",
+   "label": "S072 · pf_matching_sum",
+   "seconds": 321.1
+  },
+  "S073": {
+   "page": "cpb/S073/index.html",
+   "label": "S073 · pf_eq_pairingRec",
+   "seconds": 287.1
+  },
+  "S074": {
+   "page": "cpb/S074/index.html",
+   "label": "S074 · pairingRec_twoRow",
+   "seconds": 315.6
+  },
+  "H7": {
+   "page": "cpb/H7/index.html",
+   "label": "H7 · arbitrary real weights and matrices",
+   "seconds": 307.2
+  },
+  "INT9": {
+   "page": "cpb/INT9/index.html",
+   "label": "INT9 · the numerators' definitions: plucker, coefficient, weightedSign, border and starIndex",
+   "seconds": 313.6,
+   "rows": [
+    "CyclicPoint.plucker",
+    "CyclicPoint.coefficient",
+    "CyclicPoint.weightedSign",
+    "CyclicPoint.border",
+    "CyclicPoint.Layer4.starIndex"
+   ]
+  },
+  "S005": {
+   "page": "cpb/S005/index.html",
+   "label": "S005 · total_eq_sum_plucker",
+   "seconds": 239.4
+  },
+  "S017": {
+   "page": "cpb/S017/index.html",
+   "label": "S017 · even_numerator",
+   "seconds": 323.3
+  },
+  "S018": {
+   "page": "cpb/S018/index.html",
+   "label": "S018 · odd_numerator",
+   "seconds": 328.4
+  },
+  "S019": {
+   "page": "cpb/S019/index.html",
+   "label": "S019 · even_numerator_unweighted",
+   "seconds": 306.9
+  },
+  "S020": {
+   "page": "cpb/S020/index.html",
+   "label": "S020 · odd_numerator_unweighted",
+   "seconds": 304.3
+  },
+  "S034": {
+   "page": "cpb/S034/index.html",
+   "label": "S034 · even_numerator_quadratic",
+   "seconds": 337.9
+  },
+  "S058": {
+   "page": "cpb/S058/index.html",
+   "label": "S058 · weightedSign_pf_minor",
+   "seconds": 319.7
+  },
+  "S059": {
+   "page": "cpb/S059/index.html",
+   "label": "S059 · starSign_pf",
+   "seconds": 329.6
+  },
+  "H8": {
+   "page": "cpb/H8/index.html",
+   "label": "H8 · positive weights and the ranks of the frames",
+   "seconds": 290.1
+  },
+  "INT10": {
+   "page": "cpb/INT10/index.html",
+   "label": "INT10 · the top eigenspace's definitions: signMatrix, weightedSign, gram, Orthonormal, columnSpace, perpendicular, quadratic and IsTopEigenspace",
+   "seconds": 335.0,
+   "rows": [
+    "CyclicPoint.signMatrix",
+    "CyclicPoint.weightedSign",
+    "CyclicPoint.Layer3.gram",
+    "CyclicPoint.Layer3.Orthonormal",
+    "CyclicPoint.Layer3.columnSpace",
+    "CyclicPoint.Layer3.perpendicular",
+    "CyclicPoint.Layer3.quadratic",
+    "CyclicPoint.Layer3.IsTopEigenspace"
+   ]
+  },
+  "INT11": {
+   "page": "cpb/INT11/index.html",
+   "label": "INT11 · one strict sign, the compression and the line frame: pluckerOf, OneStrictSign, distinguished, normSq, projection, compressed, columnsPerp and lineFrame",
+   "seconds": 318.0,
+   "rows": [
+    "CyclicPoint.Layer3.pluckerOf",
+    "CyclicPoint.Layer3.OneStrictSign",
+    "CyclicPoint.distinguished",
+    "CyclicPoint.Layer1.normSq",
+    "CyclicPoint.Layer1.projection",
+    "CyclicPoint.Layer3.compressed",
+    "CyclicPoint.Layer3.columnsPerp",
+    "CyclicPoint.Layer3.lineFrame"
+   ]
+  },
+  "S075": {
+   "page": "cpb/S075/index.html",
+   "label": "S075 · evenExistence",
+   "seconds": 312.1
+  },
+  "S076": {
+   "page": "cpb/S076/index.html",
+   "label": "S076 · evenPositivity",
+   "seconds": 354.4
+  },
+  "S077": {
+   "page": "cpb/S077/index.html",
+   "label": "S077 · oddExistence",
+   "seconds": 94.3,
+   "base": "S075"
+  },
+  "S078": {
+   "page": "cpb/S078/index.html",
+   "label": "S078 · oddPositivity",
+   "seconds": 356.1
+  },
+  "S094": {
+   "page": "cpb/S094/index.html",
+   "label": "S094 · topEigenspace_unique",
+   "seconds": 354.6
+  },
+  "S079": {
+   "page": "cpb/S079/index.html",
+   "label": "S079 · lineFrame_orthonormal",
+   "seconds": 332.5
+  },
+  "S095": {
+   "page": "cpb/S095/index.html",
+   "label": "S095 · plucker_unit",
+   "seconds": 204.3
+  },
+  "S099": {
+   "page": "cpb/S099/index.html",
+   "label": "S099 · fullFrame_sign",
+   "seconds": 261.6
+  },
+  "S100": {
+   "page": "cpb/S100/index.html",
+   "label": "S100 · fullFrame_top",
+   "seconds": 247.6
+  },
+  "S104": {
+   "page": "cpb/S104/index.html",
+   "label": "S104 · skew_top_invariant",
+   "seconds": 331.6
+  },
+  "S105": {
+   "page": "cpb/S105/index.html",
+   "label": "S105 · invariant_gram_det",
+   "seconds": 289.0
+  },
+  "S106": {
+   "page": "cpb/S106/index.html",
+   "label": "S106 · compound_gram_top_bound",
+   "seconds": 330.9
+  },
+  "S116": {
+   "page": "cpb/S116/index.html",
+   "label": "S116 · det_rankOne_update",
+   "seconds": 305.4
+  },
+  "S117": {
+   "page": "cpb/S117/index.html",
+   "label": "S117 · compound_rankOne_update",
+   "seconds": 308.3
+  },
+  "S138": {
+   "page": "cpb/S138/index.html",
+   "label": "S138 · skew_det_nonneg",
+   "seconds": 273.1
+  },
+  "S145": {
+   "page": "cpb/S145/index.html",
+   "label": "S145 · skew_compression",
+   "seconds": 206.0
+  },
+  "H9": {
+   "page": "cpb/H9/index.html",
+   "label": "H9 · the supplied spectral premises",
+   "seconds": 278.0
+  },
+  "S080": {
+   "page": "cpb/S080/index.html",
+   "label": "S080 · oddColumnsPerp",
+   "seconds": 82.4,
+   "base": "S119"
+  },
+  "S096": {
+   "page": "cpb/S096/index.html",
+   "label": "S096 · gramPlucker",
+   "seconds": 72.4,
+   "base": "S095"
+  },
+  "S098": {
+   "page": "cpb/S098/index.html",
+   "label": "S098 · evenPositivity_of_topCompound",
+   "seconds": 348.4
+  },
+  "S101": {
+   "page": "cpb/S101/index.html",
+   "label": "S101 · cauchyBinet_bases",
+   "seconds": 304.8
+  },
+  "S102": {
+   "page": "cpb/S102/index.html",
+   "label": "S102 · compound_transpose",
+   "seconds": 253.4
+  },
+  "S103": {
+   "page": "cpb/S103/index.html",
+   "label": "S103 · compound_one",
+   "seconds": 215.6
+  },
+  "S107": {
+   "page": "cpb/S107/index.html",
+   "label": "S107 · plucker_mul",
+   "seconds": 235.6
+  },
+  "S108": {
+   "page": "cpb/S108/index.html",
+   "label": "S108 · plucker_ne_zero",
+   "seconds": 203.2
+  },
+  "S109": {
+   "page": "cpb/S109/index.html",
+   "label": "S109 · columnChange",
+   "seconds": 228.4
+  },
+  "S110": {
+   "page": "cpb/S110/index.html",
+   "label": "S110 · compound_mul",
+   "seconds": 240.7
+  },
+  "S111": {
+   "page": "cpb/S111/index.html",
+   "label": "S111 · compound_orthogonal",
+   "seconds": 267.3
+  },
+  "S112": {
+   "page": "cpb/S112/index.html",
+   "label": "S112 · invariantPlucker",
+   "seconds": 339.0
+  },
+  "S113": {
+   "page": "cpb/S113/index.html",
+   "label": "S113 · oddPositivity_of_topContracted",
+   "seconds": 341.6
+  },
+  "S114": {
+   "page": "cpb/S114/index.html",
+   "label": "S114 · projection_kills",
+   "seconds": 240.0
+  },
+  "S115": {
+   "page": "cpb/S115/index.html",
+   "label": "S115 · compressed_kills",
+   "seconds": 63.5,
+   "base": "S114"
+  },
+  "S119": {
+   "page": "cpb/S119/index.html",
+   "label": "S119 · topGram_kernel_perp",
+   "seconds": 320.6
+  },
+  "S120": {
+   "page": "cpb/S120/index.html",
+   "label": "S120 · evenPositivity_of_pairBasis",
+   "seconds": 292.9
+  },
+  "S121": {
+   "page": "cpb/S121/index.html",
+   "label": "S121 · oddPositivity_of_pairBasis",
+   "seconds": 298.5
+  },
+  "INT12": {
+   "page": "cpb/INT12/index.html",
+   "label": "INT12 · the reduced point's definitions: FullRowRank, PositiveMaximal, collisionMatrix, blockMean, blockWeights, unreduce, coefficient, weightedPart and SamePlane",
+   "seconds": 328.8,
+   "rows": [
+    "CyclicPoint.FullRowRank",
+    "CyclicPoint.PositiveMaximal",
+    "CyclicPoint.Layer5.collisionMatrix",
+    "CyclicPoint.Layer5.blockMean",
+    "CyclicPoint.Layer5.blockWeights",
+    "CyclicPoint.Layer5.unreduce",
+    "CyclicPoint.coefficient",
+    "CyclicPoint.Layer5.weightedPart",
+    "CyclicPoint.SamePlane"
+   ]
+  },
+  "INT13": {
+   "page": "cpb/INT13/index.html",
+   "label": "INT13 · the collision cell's definitions: OrderedBlocks, blockSize, Separated, CollisionCell, SeamCell and adjacentBlocks",
+   "seconds": 316.2,
+   "rows": [
+    "CyclicPoint.OrderedBlocks",
+    "CyclicPoint.blockSize",
+    "CyclicPoint.Layer5.Separated",
+    "CyclicPoint.Layer5.CollisionCell",
+    "CyclicPoint.Layer5.SeamCell",
+    "CyclicPoint.Layer5.adjacentBlocks"
+   ]
+  },
+  "S081": {
+   "page": "cpb/S081/index.html",
+   "label": "S081 · collisionCell_iff",
+   "seconds": 306.3
+  },
+  "S091": {
+   "page": "cpb/S091/index.html",
+   "label": "S091 · collision_minor",
+   "seconds": 295.5
+  },
+  "S123": {
+   "page": "cpb/S123/index.html",
+   "label": "S123 · separated_strictMono",
+   "seconds": 219.0
+  },
+  "S124": {
+   "page": "cpb/S124/index.html",
+   "label": "S124 · blockAveraging",
+   "seconds": 342.9
+  },
+  "S125": {
+   "page": "cpb/S125/index.html",
+   "label": "S125 · unreduce_part",
+   "seconds": 261.2
+  },
+  "S126": {
+   "page": "cpb/S126/index.html",
+   "label": "S126 · weighted_even",
+   "seconds": 339.6
+  },
+  "S127": {
+   "page": "cpb/S127/index.html",
+   "label": "S127 · weighted_odd",
+   "seconds": 350.1
+  },
+  "S130": {
+   "page": "cpb/S130/index.html",
+   "label": "S130 · unreduce_cell",
+   "seconds": 255.0
+  },
+  "S131": {
+   "page": "cpb/S131/index.html",
+   "label": "S131 · unreduce_samePlane",
+   "seconds": 227.4
+  },
+  "H10": {
+   "page": "cpb/H10/index.html",
+   "label": "H10 · the ranges of k",
+   "seconds": 251.9
+  },
+  "H11": {
+   "page": "cpb/H11/index.html",
+   "label": "H11 · the weighted ranges and independent rows",
+   "seconds": 320.3
+  },
+  "S087": {
+   "page": "cpb/S087/index.html",
+   "label": "S087 · samePlane_iff_rowChange",
+   "seconds": 224.4
+  },
+  "S092": {
+   "page": "cpb/S092/index.html",
+   "label": "S092 · samePlane_of_plucker",
+   "seconds": 246.0
+  },
+  "S118": {
+   "page": "cpb/S118/index.html",
+   "label": "S118 · bordered_cauchyBinet",
+   "seconds": 302.1
+  },
+  "S082": {
+   "page": "cpb/S082/index.html",
+   "label": "S082 · collision",
+   "seconds": 340.7
+  },
+  "S093": {
+   "page": "cpb/S093/index.html",
+   "label": "S093 · adjacent_collision",
+   "seconds": 316.5
+  },
+  "S122": {
+   "page": "cpb/S122/index.html",
+   "label": "S122 · collision_clean",
+   "seconds": 309.6
+  },
+  "S128": {
+   "page": "cpb/S128/index.html",
+   "label": "S128 · collision_even",
+   "seconds": 342.6
+  },
+  "S129": {
+   "page": "cpb/S129/index.html",
+   "label": "S129 · collision_odd",
+   "seconds": 342.1
+  },
+  "H13": {
+   "page": "cpb/H13/index.html",
+   "label": "H13 · fixedness under a self-map",
+   "seconds": 252.7
+  },
+  "INT14": {
+   "page": "cpb/INT14/index.html",
+   "label": "INT14 · the shift's definitions against the dihedral group: twistedShift, part and SeamCell",
+   "seconds": 297.2,
+   "rows": [
+    "CyclicPoint.twistedShift",
+    "CyclicPoint.part",
+    "CyclicPoint.Layer5.SeamCell"
+   ]
+  },
+  "S083": {
+   "page": "cpb/S083/index.html",
+   "label": "S083 · collision_seam",
+   "seconds": 79.8,
+   "base": "S082"
+  },
+  "S088": {
+   "page": "cpb/S088/index.html",
+   "label": "S088 · twistedShift_iterate",
+   "seconds": 207.1
+  },
+  "S089": {
+   "page": "cpb/S089/index.html",
+   "label": "S089 · part_twistedShift",
+   "seconds": 267.9
+  },
+  "S090": {
+   "page": "cpb/S090/index.html",
+   "label": "S090 · samePlane_twistedShift",
+   "seconds": 209.6
+  },
+  "S097": {
+   "page": "cpb/S097/index.html",
+   "label": "S097 · collision_fixed",
+   "seconds": 324.3
+  },
+  "S084": {
+   "page": "cpb/S084/index.html",
+   "label": "S084 · collision_multiset",
+   "seconds": 218.9
+  },
+  "S133": {
+   "page": "cpb/S133/index.html",
+   "label": "S133 · charpoly_sizes",
+   "seconds": 76.9,
+   "base": "S132"
+  },
+  "S134": {
+   "page": "cpb/S134/index.html",
+   "label": "S134 · rankTwoPoly_perm",
+   "seconds": 218.1
+  },
+  "S137": {
+   "page": "cpb/S137/index.html",
+   "label": "S137 · rank_two_multiset",
+   "seconds": 268.5
+  },
+  "S142": {
+   "page": "cpb/S142/index.html",
+   "label": "S142 · charpoly_gram",
+   "seconds": 239.2
+  },
+  "H12": {
+   "page": "cpb/H12/index.html",
+   "label": "H12 · the ranges of the rank-two statements",
+   "seconds": 347.2
+  },
+  "INT15": {
+   "page": "cpb/INT15/index.html",
+   "label": "INT15 · the rank-two definitions: esymm, evenCharpoly, rankTwoPoly, squaredWeights and sizes",
+   "seconds": 313.0,
+   "rows": [
+    "CyclicPoint.Layer7.esymm",
+    "CyclicPoint.Layer7.evenCharpoly",
+    "CyclicPoint.Layer7.rankTwoPoly",
+    "CyclicPoint.Layer7.squaredWeights",
+    "CyclicPoint.Layer7.sizes"
+   ]
+  },
+  "S132": {
+   "page": "cpb/S132/index.html",
+   "label": "S132 · charpoly_weightedSign",
+   "seconds": 296.4
+  },
+  "S135": {
+   "page": "cpb/S135/index.html",
+   "label": "S135 · rankTwo_top",
+   "seconds": 330.9
+  },
+  "S136": {
+   "page": "cpb/S136/index.html",
+   "label": "S136 · rank_two_value",
+   "seconds": 355.2
+  },
+  "S139": {
+   "page": "cpb/S139/index.html",
+   "label": "S139 · signMatrix_det",
+   "seconds": 205.3
+  },
+  "S140": {
+   "page": "cpb/S140/index.html",
+   "label": "S140 · principal_minor",
+   "seconds": 288.8
+  },
+  "S141": {
+   "page": "cpb/S141/index.html",
+   "label": "S141 · charpoly_rankTwo",
+   "seconds": 329.2
+  },
+  "S143": {
+   "page": "cpb/S143/index.html",
+   "label": "S143 · rankTwoPoly_roots",
+   "seconds": 357.1
+  },
+  "S144": {
+   "page": "cpb/S144/index.html",
+   "label": "S144 · rankTwoPoly_ones",
+   "seconds": 209.7
+  },
+  "S146": {
+   "page": "cpb/S146/index.html",
+   "label": "S146 · charpoly_compressed",
+   "seconds": 291.1
+  },
+  "INT16": {
+   "page": "cpb/INT16/index.html",
+   "label": "INT16 · the all-rank value: oddCharpoly, oddRootPoly, theta and cyclicValue",
+   "seconds": 342.5,
+   "rows": [
+    "CyclicPoint.Layer7.oddCharpoly",
+    "CyclicPoint.AllRank.oddRootPoly",
+    "CyclicPoint.AllRank.theta",
+    "CyclicPoint.Layer6.cyclicValue"
+   ]
+  },
+  "S085": {
+   "page": "cpb/S085/index.html",
+   "label": "S085 · collision_multiset",
+   "seconds": 332.7
+  },
+  "S086": {
+   "page": "cpb/S086/index.html",
+   "label": "S086 · collision_value_arctan",
+   "seconds": 306.0
+  },
+  "S147": {
+   "page": "cpb/S147/index.html",
+   "label": "S147 · charpoly_compressed_pos",
+   "seconds": 292.0
+  },
+  "S148": {
+   "page": "cpb/S148/index.html",
+   "label": "S148 · charpoly_gram_compressed",
+   "seconds": 307.4
+  },
+  "S149": {
+   "page": "cpb/S149/index.html",
+   "label": "S149 · rankTwoPoly_cos",
+   "seconds": 307.7
+  },
+  "S150": {
+   "page": "cpb/S150/index.html",
+   "label": "S150 · oddRootPoly_sin",
+   "seconds": 121.1,
+   "base": "S149"
+  },
+  "S151": {
+   "page": "cpb/S151/index.html",
+   "label": "S151 · top_value_congr",
+   "seconds": 293.1
+  },
+  "S152": {
+   "page": "cpb/S152/index.html",
+   "label": "S152 · skew_top_value_congr",
+   "seconds": 234.7
+  },
+  "S153": {
+   "page": "cpb/S153/index.html",
+   "label": "S153 · oddRootPoly_perm",
+   "seconds": 242.2
+  },
+  "S154": {
+   "page": "cpb/S154/index.html",
+   "label": "S154 · rank_three_value",
+   "seconds": 330.1
+  },
+  "S155": {
+   "page": "cpb/S155/index.html",
+   "label": "S155 · oddRootPoly_ones",
+   "seconds": 224.7
+  }
+ }
+}
