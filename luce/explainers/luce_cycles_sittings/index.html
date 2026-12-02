@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cycles of Luce Permutations · Interactive figures</title>
+  <link rel="stylesheet" href="common/frame.css">
+  <link rel="stylesheet" href="page.css">
+</head>
+<body>
+<main>
+  <header class="series-header">
+    <h1>Cycles of Luce Permutations</h1>
+    <label class="theme-control">Theme
+      <select id="theme"><option value="auto">System</option><option value="light">Light</option><option value="dark">Dark</option></select>
+    </label>
+  </header>
+  <details id="scene-index">
+    <summary>Reading sittings</summary>
+    <nav aria-label="Reading sittings"><ol class="sittings" role="tablist"></ol></nav>
+  </details>
+  <div id="episodes"></div>
+  <noscript>Turn on JavaScript to use the figures.</noscript>
+</main>
+<script src="sittings.js"></script>
+<script src="model.js"></script>
+<script src="figures.js"></script>
+<script src="scenes.js"></script>
+<script src="app.js"></script>
+<script src="common/frame.js"></script>
+<script src="start.js"></script>
+</body>
+</html>

@@ -7,6 +7,7 @@ edition lives on the main site and loads its narrations from this repository's f
 |---|---|
 | `cpf/` | [The regular cyclic point maximizes Plücker participation on the positive Grassmannian](https://learnedresponselabs.github.io/editions/cpf/) |
 | `cpb/` | [The regular cyclic point on the boundary: weighted positivity and participation maxima on collision cells](https://learnedresponselabs.github.io/editions/cpb/) |
+| `luce/` | [Cycles of Luce permutations along a temperature path](https://learnedresponselabs.github.io/editions/luce/) |
 
 The pages here are meant to be opened from the edition, which links each narration beside its item.
 

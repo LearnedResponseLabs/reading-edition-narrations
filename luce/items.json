@@ -1,0 +1,50 @@
+{
+ "note": "The narrated pages by item; page is relative to this folder.",
+ "items": {
+  "lem-bernoulli": {
+   "page": "luce/lem-bernoulli/index.html",
+   "label": "Lemma 3.3",
+   "seconds": 317.2
+  },
+  "lem-centring": {
+   "page": "luce/lem-centring/index.html",
+   "label": "Lemma 3.4 · Rank centring",
+   "seconds": 297.4
+  },
+  "lem-exposure": {
+   "page": "luce/lem-exposure/index.html",
+   "label": "Lemma 3.1 · Exposure",
+   "seconds": 334.6
+  },
+  "prop-lag": {
+   "page": "luce/prop-lag/index.html",
+   "label": "Proposition 3.5",
+   "seconds": 302.5
+  },
+  "lem-block": {
+   "page": "luce/lem-block/index.html",
+   "label": "Lemma 4.2 · Completing a block with external paths",
+   "seconds": 325.8
+  },
+  "lem-cond-assign": {
+   "page": "luce/lem-cond-assign/index.html",
+   "label": "Lemma 4.1 · Conditional assignments",
+   "seconds": 360.9
+  },
+  "lem-final": {
+   "page": "luce/lem-final/index.html",
+   "label": "Lemma 4.4 · The final matching",
+   "seconds": 355.0
+  },
+  "lem-holdback": {
+   "page": "luce/lem-holdback/index.html",
+   "label": "Lemma 4.3 · Holding back slots",
+   "seconds": 332.8
+  },
+  "lem-weighted": {
+   "page": "luce/lem-weighted/index.html",
+   "label": "Lemma 4.5 · Weighted uniform completion",
+   "seconds": 359.5
+  }
+ }
+}
