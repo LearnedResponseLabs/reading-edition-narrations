@@ -21,11 +21,6 @@
    "label": "Proposition 3.5",
    "seconds": 302.5
   },
-  "lem-block": {
-   "page": "luce/lem-block/index.html",
-   "label": "Lemma 4.2 · Completing a block with external paths",
-   "seconds": 325.8
-  },
   "lem-cond-assign": {
    "page": "luce/lem-cond-assign/index.html",
    "label": "Lemma 4.1 · Conditional assignments",
@@ -35,11 +30,6 @@
    "page": "luce/lem-final/index.html",
    "label": "Lemma 4.4 · The final matching",
    "seconds": 355.0
-  },
-  "lem-holdback": {
-   "page": "luce/lem-holdback/index.html",
-   "label": "Lemma 4.3 · Holding back slots",
-   "seconds": 332.8
   },
   "lem-weighted": {
    "page": "luce/lem-weighted/index.html",
