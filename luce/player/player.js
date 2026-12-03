@@ -94,6 +94,7 @@ function lineGeom(){
 // beside it on screen, and the beat shows more views. The text keeps its size (fitLean does not shrink a boxed text).
 function fitBox(){
  if(!LB)return;const pre=$('lean');pre.style.removeProperty('max-height');B.classList.remove('lean-box');lb.on=false;
+ for(const d of R.querySelectorAll('#defs .def')){d.style.removeProperty('line-height');d.style.removeProperty('font-size');}
  if(!lbActive())return;
  B.classList.add('lean-box');   // with the scroll bar's gutter, which may rewrap the text
  const pane=Q('.lean-panel');let over;
@@ -103,6 +104,14 @@ function fitBox(){
  const g=lineGeom(),m=Math.max(4,tallestSpan(g)+1,Math.floor((pre.clientHeight-over-2-g.pads)/g.lh));
  if(over<=1||m>=g.lines){B.classList.remove('lean-box');return;}
  pre.style.maxHeight=(m*g.lh+g.pads+g.borders)+'px';lb.on=true;
+ // On a page of its own at desktop width the page does not scroll: definition cards still too tall for what the pane
+ // leaves beside the box at its least height are set closer, line height 1.5 down to 1.3, then smaller, down to 11 px,
+ // as fitLean sets a Lean text with no box (a card of 19 lines wraps to 31 in a compare pane and needs 61 px more).
+ // Only beside a box that holds its height: a pane that overflows for want of it is the box's fault, not the cards'.
+ if(SA&&!narrow()&&pre.style.maxHeight){const pane=Q('.lean-panel'),cards=[...R.querySelectorAll('#defs .def')],over=()=>pane.scrollHeight>pane.clientHeight+1;
+  if(cards.length&&over()){let lh=1.5,fs=parseFloat(getComputedStyle(cards[0]).fontSize)||12.5;
+   while(over()&&lh>1.3){lh=Math.max(1.3,Math.round((lh-0.05)*100)/100);for(const d of cards)d.style.lineHeight=String(lh);}
+   while(over()&&fs>11){fs=Math.max(11,fs-0.5);for(const d of cards)d.style.fontSize=fs+'px';}}}
 }
 // The tallest Lean span of any beat, in lines as the text is laid out in the box.
 function tallestSpan(g){

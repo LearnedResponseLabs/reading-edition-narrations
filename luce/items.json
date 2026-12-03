@@ -29,12 +29,27 @@
   "lem-final": {
    "page": "luce/lem-final/index.html",
    "label": "Lemma 4.4 · The final matching",
-   "seconds": 355.0
+   "seconds": 357.0
   },
   "lem-weighted": {
    "page": "luce/lem-weighted/index.html",
    "label": "Lemma 4.5 · Weighted uniform completion",
    "seconds": 359.5
+  },
+  "lem-encounters": {
+   "page": "luce/lem-encounters/index.html",
+   "label": "Lemma 6.2 · Encounters with a new vertex",
+   "seconds": 321.3
+  },
+  "lem-forward": {
+   "page": "luce/lem-forward/index.html",
+   "label": "Lemma 6.4 · Forward survival, fast first",
+   "seconds": 309.6
+  },
+  "lem-holes": {
+   "page": "luce/lem-holes/index.html",
+   "label": "Lemma 6.1 · Conditional hole assignments",
+   "seconds": 327.9
   }
  }
 }
