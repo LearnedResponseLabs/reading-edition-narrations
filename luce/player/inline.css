@@ -134,3 +134,13 @@
 .lean-box .lean{overflow-y:auto;overscroll-behavior:contain;scrollbar-gutter:stable;padding-block:0;border-block:1px solid var(--rule)}   /* no padding: a view is whole lines, edge to edge */
 .lean-box .lb-more{display:block;width:max-content;margin:3px 0 3px auto;height:17px;padding:0 8px;border-radius:8px;background:var(--box);color:#fff;font:600 11px/17px var(--sans,system-ui);pointer-events:none}
 .lean-box .lb-more[hidden]{visibility:hidden}
+
+/* A written statement taller than its pane (player.js, the written box): the statement scrolls in a box of its own
+   between its tag and its note, with a mark in a row of its own above or below it when the beat's boxes go on there.
+   Only while the pane, laid out as before, would scroll. */
+.wb-more{display:none}
+.written-box .written-panel{display:flex;flex-direction:column;overflow:hidden}
+.written-box .written-panel>*{flex:none}
+.written-box .written{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain}
+.written-box .wb-more{display:block;width:max-content;margin:3px 0 3px auto;height:17px;padding:0 8px;border-radius:8px;background:var(--box);color:#fff;font:600 11px/17px var(--sans,system-ui);pointer-events:none}
+.written-box .wb-more[hidden]{visibility:hidden}
