@@ -50,6 +50,36 @@
    "page": "luce/lem-holes/index.html",
    "label": "Lemma 6.1 · Conditional hole assignments",
    "seconds": 327.9
+  },
+  "lem-bins": {
+   "page": "luce/lem-bins/index.html",
+   "label": "Lemma 5.1 · Bin estimates",
+   "seconds": 340.4
+  },
+  "lem-block": {
+   "page": "luce/lem-block/index.html",
+   "label": "Lemma 4.2 · Completing a block with external paths",
+   "seconds": 336.2
+  },
+  "lem-external": {
+   "page": "luce/lem-external/index.html",
+   "label": "Lemma 5.2 · Abundant external slots",
+   "seconds": 341.7
+  },
+  "lem-holdback": {
+   "page": "luce/lem-holdback/index.html",
+   "label": "Lemma 4.3 · Holding back slots",
+   "seconds": 341.2
+  },
+  "lem-irregular": {
+   "page": "luce/lem-irregular/index.html",
+   "label": "Lemma 6.3 · Frequency of irregular steps",
+   "seconds": 329.1
+  },
+  "prop-central": {
+   "page": "luce/prop-central/index.html",
+   "label": "Proposition 5.3",
+   "seconds": 336.4
   }
  }
 }
