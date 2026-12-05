@@ -3,6 +3,7 @@
   const SVG = 'http://www.w3.org/2000/svg';
 
   const preparation = i => 'preparation-' + i;
+  const illustrates = (scene, item) => scene.item === item || (scene.items || []).includes(item);
 
   function route(hash, scenes, sittings) {
     const plain = hash.replace(/^#/, '');
@@ -11,8 +12,10 @@
     if (exact) return exact.id;
     if (plain.startsWith('item=')) {
       const item = plain.slice(5);
+      const illustrated = scenes.find(scene => illustrates(scene, item));
+      if (illustrated) return illustrated.id;
       const selected = sittings.findIndex(sitting => sitting.items.includes(item)) + 1;
-      if (selected) return scenes.find(scene => scene.sitting === selected)?.id || preparation(selected);
+      if (selected) return preparation(selected);
     }
     return scenes[0].id;
   }
@@ -65,7 +68,7 @@
 
   function applyHighlight(svg, name) {
     const mark = target(svg, name);
-    if (!mark) return null;
+    if (!mark || !svg.getClientRects().length) return null;
     const box = mark.getBoundingClientRect();
     const inverse = svg.getScreenCTM().inverse();
     const start = new DOMPoint(box.left, box.top).matrixTransform(inverse);
@@ -100,13 +103,16 @@
     for (const [i, sitting] of sittings.entries()) {
       const n = i + 1;
       const own = scenes.filter(scene => scene.sitting === n);
+      const uncovered = sitting.items.filter(item => !own.some(scene => illustrates(scene, item)));
       const list = own.length ? `<span>${sitting.title}</span><ul>${own.map(scene =>
         `<li><a href="#${scene.id}" role="tab" id="tab-${scene.id}" aria-controls="${scene.id}" aria-selected="false">${scene.label}</a></li>`
-      ).join('')}</ul>` : `<a href="#item=${sitting.items[0]}">${sitting.title}</a><small>In preparation</small>`;
+      ).join('')}</ul>${uncovered.length ? `<a href="#item=${uncovered[0]}">${uncovered.length} more results: figures in preparation</a>` : ''}`
+        : `<a href="#item=${sitting.items[0]}">${sitting.title}</a><small>In preparation</small>`;
       index.insertAdjacentHTML('beforeend', `<li class="sitting"><span class="sitting-number">${n}</span><div>${list}</div></li>`);
-      if (own.length === 0) {
+      if (uncovered.length) {
         main.insertAdjacentHTML('beforeend', `<section id="${preparation(n)}" hidden>
-          <div class="item-line">Sitting ${n}</div><h2>${sitting.title}</h2><p>In preparation</p></section>`);
+          <div class="item-line">Sitting ${n}</div><h2>${sitting.title}</h2>
+          <p>Interactive figures for ${uncovered.length} results in this sitting are in preparation.</p></section>`);
       }
       for (const scene of own) {
         const {id, source, question, note, statement} = scene;
@@ -133,11 +139,11 @@
     doc.documentElement.dataset.embed = embedded ? '1' : '0';
     const fit = embedded && query.get('fit') === '1';
     doc.documentElement.dataset.fit = fit ? '1' : '0';
-    // A narration of another result of the sitting embeds this figure with ?for=<its id>; the heading then says whose
+    // A narration of another related result embeds this figure with ?for=<its id>; the heading then says whose
     // figure it is, so a reader of Lemma 4.2 is not shown "Lemma 4.1 · Conditional assignments" as if it were theirs.
     const shownFor = embedded ? query.get('for') : null;
     for (const scene of shownFor ? scenes : []) {
-      const span = scene.item !== shownFor && sittings[scene.sitting - 1]?.items.includes(shownFor)
+      const span = scene.item !== shownFor && illustrates(scene, shownFor)
         ? doc.querySelector(`#${scene.id} .item-line > span`) : null;
       if (span) span.textContent = `Sitting ${scene.sitting} · Figure of ${scene.source}`;
     }
@@ -147,11 +153,14 @@
     const sizeIndex = () => { index.open = desktop.matches; };
     desktop.addEventListener('change', sizeIndex);
     sizeIndex();
+    const readingScenes = new Set([...(root.LuceScaleScenes || []), ...(root.LuceCriticalScenes || []), ...(root.LuceTailsScenes || [])]);
+    const readingIds = new Set([...readingScenes].map(scene => scene.id));
     const sessions = new Map();
     let active;
 
     function select(id) {
       active = id;
+      doc.documentElement.toggleAttribute('data-reading-figure', fit && readingIds.has(id));
       for (const section of main.children) section.hidden = section.id !== id;
       for (const tab of index.querySelectorAll('[role=tab]')) {
         const selected = tab.getAttribute('aria-controls') === id;
@@ -168,6 +177,41 @@
       const section = doc.getElementById(scene.id);
       const controls = section.querySelector('.cp-controls');
       const picture = section.querySelector('.cp-picture');
+      const adjustable = fit && readingScenes.has(scene);
+      let adjustments;
+      section.toggleAttribute('data-adjustable', adjustable);
+      if (adjustable) {
+        adjustments = doc.createElement('details');
+        adjustments.className = 'cp-adjustments';
+        const expand = doc.createElement('button');
+        expand.className = 'cp-expand';
+        expand.type = 'button';
+        expand.textContent = 'Expand figure';
+        expand.addEventListener('click', () => {
+          if (win !== win.top && win.location.protocol !== 'file:') {
+            win.parent.postMessage({kind: 'cp-expand-reading-figure'}, win.location.origin);
+          }
+        });
+        section.querySelector('.item-line').append(expand);
+        const summary = doc.createElement('summary');
+        summary.textContent = 'Adjust the figure';
+        controls.before(adjustments);
+        adjustments.append(summary, controls);
+        const compact = win.matchMedia('(max-width: 485px)');
+        const setAdjustmentLayout = () => {
+          adjustments.open = !compact.matches;
+        };
+        compact.addEventListener('change', setAdjustmentLayout);
+        setAdjustmentLayout();
+        const controlsOnly = win.matchMedia('(max-width: 485px) and (max-height: 260px)');
+        const updateAdjustments = () => {
+          section.toggleAttribute('data-adjusting', controlsOnly.matches && adjustments.open);
+          fitFigure();
+          notifyFigureChange();
+        };
+        controlsOnly.addEventListener('change', updateAdjustments);
+        adjustments.addEventListener('toggle', updateAdjustments);
+      }
       const svg = doc.createElementNS(SVG, 'svg');
       svg.setAttribute('role', 'img');
       svg.setAttribute('aria-label', scene.alt);
@@ -200,7 +244,7 @@
       function fitFigure() {
         if (!fit || section.hidden) return;
         const gap = 9;
-        const height = win.innerHeight - picture.getBoundingClientRect().top - win.scrollY - controls.offsetHeight - gap;
+        const height = win.innerHeight - picture.getBoundingClientRect().top - win.scrollY - (adjustments || controls).offsetHeight - gap;
         section.style.setProperty('--picture-max-height', Math.max(50, height) + 'px');
       }
       function commit(next, plan, name) {
@@ -227,7 +271,10 @@
           highlight = null;
         }
         commit(next, plan, highlight);
-        if (embedded && win !== win.top && win.location.protocol !== 'file:') {
+        notifyFigureChange();
+      }
+      function notifyFigureChange() {
+        if (!section.hidden && embedded && win !== win.top && win.location.protocol !== 'file:') {
           win.parent.postMessage({kind: 'cp-changed', scene: scene.id}, win.location.origin);
         }
       }
@@ -269,6 +316,13 @@
           badge.focus();
         }
       });
+      if (scene.id === 'f05-scale-cor-pd-regime') {
+        win.addEventListener('luce-regime-ready', () => {
+          narrow = isNarrow();
+          commit(input, prepare(doc, scene, input, narrow), highlight);
+          notifyFigureChange();
+        });
+      }
       sessions.set(scene.id, {
         state,
         layout() {

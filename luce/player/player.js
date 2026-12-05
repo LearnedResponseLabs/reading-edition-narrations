@@ -71,6 +71,35 @@ function leanClip(){const pre=$('lean'),r=pre.getBoundingClientRect();return {to
 // shows; the beat opens at its first view; while it plays, the box moves to each next view at an equal share of the
 // voice, in one smooth step, and never moves on its own otherwise. Boxes are drawn only on what the box shows, and a
 // mark at its edge says when the beat's boxes go on above or below. A pane that holds its statement is left as it was.
+const CB=P.compare_box===true&&LB;
+if(CB&&P.item==='lem-clocks')B.classList.add('clock-definition-compare');
+if(P.item==='lem-nodust-bound'){
+ B.classList.add('dust-bound-compare');
+ // The KaTeX split table aligns two authored rows. In Math, lay its visually
+ // rendered addends out as breakable groups; the accessible TeX and MathML stay intact.
+ const table=Q('#written .katex-display > .wk-w9 > .katex-html > .base > .mord > .mtable');
+ const right=table?.children[1];
+ const rows=right&&[...right.querySelectorAll(':scope > .vlist-t > .vlist-r:first-child > .vlist > span > .mord')];
+ if(table?.children.length===2&&right.classList.contains('col-align-l')&&rows.length===2&&
+    rows.every(row=>row.querySelectorAll(':scope > .mbin').length===3)){
+  table.closest('.wdisp').classList.add('dust-split');
+  // Keep each top-level plus with its following addend. Nested arithmetic
+  // and all KaTeX atoms stay in their source order.
+  for(const row of rows){
+   const nodes=[...row.children];
+   let group=null;
+   for(const node of nodes){
+    if(!group||node.classList.contains('mbin')){
+     group=document.createElement('span');
+     group.className='dust-addend';
+     row.insertBefore(group,node);
+    }
+    group.append(node);
+   }
+  }
+ }
+}
+if(P.item==='lem-nodust-holdback')B.classList.add('holdback-definition-compare');
 const WB=!P.rows,wb={on:false,views:[{top:0,spans:[]}],k:0},wbMarks={};
 if(WB){const wr=$('written');
  for(const d of ['up','down']){const m=document.createElement('span');m.className='wb-more '+d;m.setAttribute('aria-hidden','true');
@@ -98,10 +127,11 @@ function fitBox(){
  if(!lbActive())return;
  B.classList.add('lean-box');   // with the scroll bar's gutter, which may rewrap the text
  const pane=Q('.lean-panel');let over;
- if(SA&&!narrow())over=pane.scrollHeight-pane.clientHeight;
+ if(compareActive())over=pane.getBoundingClientRect().bottom-(visibleBottom()-16);
+ else if(SA&&!narrow())over=pane.scrollHeight-pane.clientHeight;
  else{const top=Math.min(...[Q('.written-panel'),pane].filter(e=>e.getClientRects().length).map(e=>e.getBoundingClientRect().top));
   over=pane.getBoundingClientRect().bottom-top-(visibleBottom()-16);}
- const g=lineGeom(),m=Math.max(4,tallestSpan(g)+1,Math.floor((pre.clientHeight-over-2-g.pads)/g.lh));
+ const g=lineGeom(),m=Math.max(4,tallestSpan(g,compareActive()?current?.b:null)+1,Math.floor((pre.clientHeight-over-2-g.pads)/g.lh));
  if(over<=1||m>=g.lines){B.classList.remove('lean-box');return;}
  pre.style.maxHeight=(m*g.lh+g.pads+g.borders)+'px';lb.on=true;
  // On a page of its own at desktop width the page does not scroll: definition cards still too tall for what the pane
@@ -114,9 +144,9 @@ function fitBox(){
    while(over()&&fs>11){fs=Math.max(11,fs-0.5);for(const d of cards)d.style.fontSize=fs+'px';}}}
 }
 // The tallest Lean span of any beat, in lines as the text is laid out in the box.
-function tallestSpan(g){
+function tallestSpan(g,beat){
  const pre=$('lean'),y0=pre.getBoundingClientRect().top+pre.clientTop-pre.scrollTop+g.padTop,r=document.createRange();let t=0;
- for(const tr of P.tracks)for(const b of tr.beats)for(const [x,y] of leanSpans(b)){r.setStart(leanText,x);r.setEnd(leanText,y);
+ for(const b of beat?[beat]:P.tracks.flatMap(tr=>tr.beats))for(const [x,y] of leanSpans(b)){r.setStart(leanText,x);r.setEnd(leanText,y);
   const ls=rectsOf(r).map(q=>Math.floor(((q.top+q.bottom)/2-y0)/g.lh));if(ls.length)t=Math.max(t,Math.max(...ls)-Math.min(...ls)+1);}
  return t;
 }
@@ -149,10 +179,49 @@ function boxFor(q,offset){
  if(!LB)return;const pre=$('lean'),keep=pre.scrollTop;fitBox();if(lb.on)pre.scrollTop=keep;planViews(q.b);
  const n=lb.views.length,share=q.b.seconds/n;leanView(share>0?Math.min(n-1,Math.floor(offset/share)):0,true);
 }
-// The written box is on where the written pane, laid out as before, is taller than it shows and scrolls: never on a
-// narrow page, nor inside an edition, where the pane grows with its statement.
+// In a stacked Compare view an opted-in item budgets the written pane before fitting both statement views.
+const compareActive=()=>CB&&B.dataset.track==='compare'&&lbActive()&&
+ (narrow()||(!SA&&B.clientWidth<=1300));
+function compareRoom(){
+ const pane=Q('.written-panel'),lean=Q('.lean-panel'),pre=$('lean'),r=pane.getBoundingClientRect();
+ const gap=parseFloat(getComputedStyle(SA||narrow()?Q('.stage'):Q('.nr-left')).rowGap)||0;
+ const g=lineGeom(),marks=B.classList.contains('lean-box')?23:46;
+ const leanRoom=pre.getBoundingClientRect().top-lean.getBoundingClientRect().top+marks+
+   Math.max(4,tallestSpan(g,current?.b)+1)*g.lh+g.pads+g.borders+4;
+ const written=$('written'),wlh=parseFloat(getComputedStyle(written).lineHeight)||22;
+ const spanHeight=k=>{const rs=writtenEls(k).flatMap(el=>elRects(el)).filter(x=>x.height>0);
+  return rs.length?Math.max(...rs.map(x=>x.bottom))-Math.min(...rs.map(x=>x.top)):0;};
+ const writtenMarks=B.classList.contains('written-box')?0:46;
+ const writtenRoom=r.height-written.getBoundingClientRect().height+writtenMarks+
+   Math.max(3*wlh,...(current?writtenSpans(current.b).map(spanHeight):[]))+8;
+ return {top:r.top,gap,leanRoom,writtenRoom};
+}
+const comparePinCap=({top,gap,leanRoom,writtenRoom})=>
+ Math.floor(Q('.foot').getBoundingClientRect().top-Math.max(8,top)-gap-leanRoom-writtenRoom-24);
+const inlineCompareFigureNote='Figure shown below for this step';
+function fitCompare(pane){
+ if(!CB)return;
+ pane.style.removeProperty('max-height');
+ if(!compareActive()){B.style.removeProperty('--compare-figure-cap');return;}
+ const {top,gap,leanRoom,writtenRoom}=compareRoom(),start=Math.max(8,top);
+ // Give the live figure the space left after reserving the statement views.
+ // A requested larger pin keeps its saved size for the other tracks.
+ if(narrow()&&B.classList.contains('pop')){
+  const cap=comparePinCap({top,gap,leanRoom,writtenRoom});
+  if(cap>=MIN_FIGURE_HEIGHT)B.style.setProperty('--compare-figure-cap',cap+'px');
+  else{
+   showPop(false);
+   B.style.removeProperty('--compare-figure-cap');
+   $('popout').title=inlineCompareFigureNote;
+  }
+ }else B.style.removeProperty('--compare-figure-cap');
+ const budget=visibleBottom()-start-gap-12;
+ const height=Math.min(budget-leanRoom,Math.max(writtenRoom,budget/2));
+ if(height>=writtenRoom)pane.style.maxHeight=Math.floor(height)+'px';
+}
 function fitWritten(){
  if(!WB)return;const pane=Q('.written-panel');if(B.classList.contains('written-box'))B.classList.remove('written-box');wb.on=false;
+ fitCompare(pane);
  if(!pane.getClientRects().length||pane.scrollHeight<=pane.clientHeight+1||!/auto|scroll/.test(getComputedStyle(pane).overflowY))return;
  B.classList.add('written-box');const wr=$('written');
  if(wr.scrollHeight<=wr.clientHeight+1){B.classList.remove('written-box');return;}
@@ -281,6 +350,12 @@ function rowRects(beat){
 let nextId=1;const waiting=new Map();
 on(window,'message',e=>{
  if(e.source!==frame.contentWindow||!e.data)return;
+ if(e.data.kind==='cp-expand-reading-figure'){
+  if(e.origin===location.origin&&B.classList.contains('reading-figure')&&B.classList.contains('pop')){
+   V.style.removeProperty('--figh');try{localStorage.removeItem(FIGH);}catch(e){}
+  }
+  return;
+ }
  // The reader moved one of the figure's sliders: the lit box follows its element, or goes if the element is gone.
  if(e.data.kind==='cp-changed'){clearTimeout(relightTimer);relightTimer=setTimeout(()=>relight(true),60);return;}
  if(e.data.kind!=='cp-state')return;
@@ -488,8 +563,40 @@ function fitFigure(){
  const room=innerHeight-16-Q('.foot').offsetHeight-8-capH(),h=Math.max(240,Math.min(fitH,room));
  if(V.style.getPropertyValue('--fith')!==h+'px')V.style.setProperty('--fith',h+'px');
 }
+function readingFigure(){
+ try{return frame.contentDocument.documentElement.hasAttribute('data-reading-figure');}catch(e){return false;}
+}
+// Keep the main transport intact. The reading-figure opt-in groups secondary music and credits beside the time display.
+let musicSettings=null;
+function layoutMusicSettings(enabled){
+ if(!enabled){
+  if(!musicSettings||!musicSettings.details.isConnected)return;
+  const {details,anchors}=musicSettings;
+  for(const [anchor,node] of anchors)anchor.after(node);
+  details.open=false;details.remove();B.classList.remove('music-settings-open');
+  return;
+ }
+ if(!musicSettings){
+  const details=document.createElement('details'),summary=document.createElement('summary'),panel=document.createElement('div');
+  details.className='music-settings';summary.textContent='Music';panel.className='music-settings-panel';
+  details.append(summary,panel);
+  const anchors=[$('music-option'),$('credit')].map(node=>{
+   const anchor=document.createComment('music-settings');node.before(anchor);return [anchor,node];
+  });
+  details.addEventListener('toggle',()=>B.classList.toggle('music-settings-open',details.open&&details.isConnected));
+  details.addEventListener('keydown',e=>{if(e.key==='Escape'&&details.open){e.preventDefault();details.open=false;summary.focus();}});
+  on(document,'click',e=>{if(details.open&&!e.composedPath().includes(details))details.open=false;});
+  musicSettings={details,anchors,panel};
+ }
+ const {details,anchors,panel}=musicSettings;
+ if(!details.isConnected){for(const [,node] of anchors)panel.append(node);Q('.seekrow').append(details);}
+ if(playing)details.open=false;
+}
 function paint(){
  if(!current)return;
+ const largeReadingFigure=narrow()&&readingFigure();
+ B.classList.toggle('reading-figure',largeReadingFigure);
+ layoutMusicSettings(largeReadingFigure&&(!$('music-option').hidden||!!$('credit').textContent));
  fitFigure();
  if(!SA&&B.classList.contains('pop'))V.style.setProperty('--popb',Math.max(6,innerHeight-Q('.foot').getBoundingClientRect().top+6)+'px');
  // A figure popped out inside an edition goes back in when its section leaves the screen.
@@ -544,6 +651,11 @@ function placeCaption(){const n=narrow(),c=$('caption');B.classList.toggle('narr
 // are on screen together. Beats that move or light the figure pop it out unless the viewer has chosen.
 // Inside an edition the section's own width decides, since the edition's index takes part of the window.
 const wide=matchMedia('(max-width:1000px)'),narrow=()=>SA?wide.matches:B.clientWidth<760;let popChoice=null;
+if(P.item==='lem-nodust-bound'){
+ const reflowCompare=()=>B.classList.toggle('dust-reflow-compare',!SA||wide.matches);
+ reflowCompare();on(wide,'change',reflowCompare);
+}
+
 // Not on a touch screen: on a phone the popped-out figure takes too much of the screen, and the reader scrolls between
 // the statements and the figure instead. A narrow desktop window keeps it. The button is hidden there (inline.css, player.css), and no beat pops the figure out.
 const TOUCH=matchMedia('(hover:none) and (pointer:coarse)');
@@ -552,12 +664,42 @@ const HAS_MATH=P.tracks.some(t=>t.id==='math');
 // The introduction is not shown; each track's button says what it does as its title, and a variant says
 // which item explains its notation there.
 if(!HAS_MATH&&P.base)trackButtons[0].title+=' This item is a variant of '+P.base+'; its notation is explained with '+P.base+'.';
-function footHeight(){V.style.setProperty('--foot',Q('.foot').offsetHeight+'px');refitBox();refitWritten();}
-function setPop(on){on=on&&!TOUCH.matches;B.classList.toggle('pop',on);$('popout').setAttribute('aria-pressed',String(on));$('popout').textContent=on?'Close figure':'Pop out figure';footHeight();}
+function footHeight(){
+ V.style.setProperty('--foot',Q('.foot').offsetHeight+'px');
+ if(CB){if(compareActive())holdAnchor();refitWritten();refitBox();}
+ else{refitBox();refitWritten();}
+}
+function showPop(on){B.classList.toggle('pop',on);$('popout').setAttribute('aria-pressed',String(on));$('popout').textContent=on?'Close figure':'Pop out figure';}
+let deferredReadingPin=false;
+function deferReadingPin(){
+ if(!narrow()||!readingFigure()||!B.classList.contains('pop'))return false;
+ if(B.dataset.track==='compare'){
+  // Bounded Compare already sizes or defers its own pin.
+  if(compareActive())return false;
+  const cap=comparePinCap(compareRoom());
+  if(cap>=MIN_FIGURE_HEIGHT&&Q('.figure').offsetHeight<=cap)return false;
+ }else if(P.item==='prop-corner'&&B.dataset.track==='math'&&current){
+  // The fast-first and fast-last selections can span more than the reading
+  // space above the pinned figure. Keep both selections in ordinary flow.
+  const marks=statementRects(current.b);
+  if(!marks.length||Math.max(...marks.map(r=>r.bottom))-Math.min(...marks.map(r=>r.top))<=visibleBottom()-8)return false;
+ }else return false;
+ deferredReadingPin=true;
+ showPop(false);
+ $('popout').title=inlineCompareFigureNote;
+ $('popout').textContent='Figure shown below';
+ return true;
+}
+function setPop(on){
+ if(CB||deferredReadingPin)$('popout').removeAttribute('title');
+ showPop(on&&!TOUCH.matches);
+ if(on&&!deferReadingPin())deferredReadingPin=false;
+ footHeight();
+}
 // The pinned figure's height is the viewer's: drag its grip (or use the arrow keys on it). It is kept for the next visit.
-const FIGH='lecture-figure-height';
+const FIGH='lecture-figure-height',MIN_FIGURE_HEIGHT=140;
 function setFigure(h,save){
- const max=Math.max(160,innerHeight-Q('.foot').offsetHeight-90);h=Math.round(Math.max(140,Math.min(max,h)));
+ const max=Math.max(160,innerHeight-Q('.foot').offsetHeight-90);h=Math.round(Math.max(MIN_FIGURE_HEIGHT,Math.min(max,h)));
  V.style.setProperty('--figh',h+'px');if(save)try{localStorage.setItem(FIGH,String(h));}catch(e){}
 }
 try{const h=parseFloat(localStorage.getItem(FIGH));if(h>0)setFigure(h,false);}catch(e){}
@@ -595,8 +737,19 @@ function rowView(q,look){
 function bringIntoView(q,look=true){
  if(ROWS)return rowView(q,look);
  if(!narrow()){if(!SA&&playing)keepInView(q);return;}
- if(!SA&&!playing)return;   // inside an edition the page moves, and the figure pops out, only while it plays
+ if(!SA&&!playing){
+  // Paused inline track changes keep their scroll position, but an existing pin can cover Compare.
+  if(deferReadingPin())footHeight();
+  else if(q.t.id==='math'&&deferredReadingPin&&readingFigure())setPop(true);
+  return;
+ }
  setPop(popChoice!==null?popChoice:q.t.id==='math'||!HAS_MATH);
+ if(compareActive()){
+  footHeight();
+  const pane=Q('.written-panel').getBoundingClientRect(),box=Q('.lb-wrap').getBoundingClientRect();
+  if(pane.top<8||box.bottom>visibleBottom())window.scrollBy(0,pane.top-8);
+  return; // compare views take priority over optional cards below the statements
+ }
  const side=q.t.id==='lean'?{written:[],lean:q.b.lean,defs:q.b.defs}:q.t.id==='math'?{written:q.b.written,lean:[],defs:[]}:q.b;
  let r=scrollRects(side);if(!r.length)return;
  const top=Math.min(...r.map(x=>x.top)),bottom=Math.max(...r.map(x=>x.bottom));
@@ -700,7 +853,7 @@ function check(expect,st){
 // while the layout changes, and its own value is back two frames later, once the new layout has been laid out and painted.
 let anchorHeld=0,anchorWas='';
 function holdAnchor(){
- if(SA)return;const s=document.scrollingElement||document.documentElement;
+ if(SA&&!CB)return;const s=document.scrollingElement||document.documentElement;
  if(!anchorHeld++){anchorWas=s.style.overflowAnchor;s.style.overflowAnchor='none';}
  requestAnimationFrame(()=>requestAnimationFrame(()=>{if(!--anchorHeld)s.style.overflowAnchor=anchorWas;}));
 }

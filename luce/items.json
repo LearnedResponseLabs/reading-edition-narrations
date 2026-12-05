@@ -34,7 +34,7 @@
   "lem-weighted": {
    "page": "luce/lem-weighted/index.html",
    "label": "Lemma 4.5 · Weighted uniform completion",
-   "seconds": 359.5
+   "seconds": 359.4
   },
   "lem-encounters": {
    "page": "luce/lem-encounters/index.html",
@@ -80,6 +80,216 @@
    "page": "luce/prop-central/index.html",
    "label": "Proposition 5.3",
    "seconds": 336.4
+  },
+  "thm-pd": {
+   "page": "luce/thm-pd/index.html",
+   "label": "Theorem 2.2 · Poisson–Dirichlet side",
+   "seconds": 326.6
+  },
+  "conj-largest": {
+   "page": "luce/conj-largest/index.html",
+   "label": "Conjecture 11.10 · Largest-cycle lower bound",
+   "seconds": 146.4
+  },
+  "cor-odd-tail": {
+   "page": "luce/cor-odd-tail/index.html",
+   "label": "Corollary 2.6 · The odd mass",
+   "seconds": 158.4
+  },
+  "cor-pd-regime": {
+   "page": "luce/cor-pd-regime/index.html",
+   "label": "Corollary 2.9 · The Poisson–Dirichlet regime",
+   "seconds": 238.2
+  },
+  "cor-window": {
+   "page": "luce/cor-window/index.html",
+   "label": "Corollary 2.7 · The critical window",
+   "seconds": 226.2
+  },
+  "hyp-local": {
+   "page": "luce/hyp-local/index.html",
+   "label": "Hypothesis 11.8 · Local long cycles",
+   "seconds": 156.9
+  },
+  "lem-bands": {
+   "page": "luce/lem-bands/index.html",
+   "label": "Lemma 7.2 · Local bands",
+   "seconds": 204.2
+  },
+  "lem-bounded-spectrum": {
+   "page": "luce/lem-bounded-spectrum/index.html",
+   "label": "Lemma 7.1 · Bounded spectrum",
+   "seconds": 160.6
+  },
+  "lem-bounded-tails": {
+   "page": "luce/lem-bounded-tails/index.html",
+   "label": "Lemma 11.3 · Exponential tails at bounded width",
+   "seconds": 165.7
+  },
+  "lem-clocks": {
+   "page": "luce/lem-clocks/index.html",
+   "label": "Lemma 10.4 · Clock estimates",
+   "seconds": 293.7
+  },
+  "lem-comparison": {
+   "page": "luce/lem-comparison/index.html",
+   "label": "Lemma 8.2 · Comparison with the two-colour law",
+   "seconds": 286.2
+  },
+  "lem-deadlines": {
+   "page": "luce/lem-deadlines/index.html",
+   "label": "Lemma 10.1 · Matching with deadlines",
+   "seconds": 262.7
+  },
+  "lem-directional": {
+   "page": "luce/lem-directional/index.html",
+   "label": "Lemma 11.2 · Directional tails",
+   "seconds": 161.3
+  },
+  "lem-fixed-width": {
+   "page": "luce/lem-fixed-width/index.html",
+   "label": "Lemma 9.1 · Fixed-width upper bounds",
+   "seconds": 168.1
+  },
+  "lem-freq": {
+   "page": "luce/lem-freq/index.html",
+   "label": "Lemma 11.1 · Exponential frequency bound",
+   "seconds": 175.3
+  },
+  "lem-lb-bounded": {
+   "page": "luce/lem-lb-bounded/index.html",
+   "label": "Lemma 11.5 · Logarithmic lower bound at bounded width",
+   "seconds": 156.9
+  },
+  "lem-lb-w2": {
+   "page": "luce/lem-lb-w2/index.html",
+   "label": "Lemma 11.7 · Order $d^{-2}$",
+   "seconds": 139.9
+  },
+  "lem-local": {
+   "page": "luce/lem-local/index.html",
+   "label": "Lemma 11.6 · Local comparison",
+   "seconds": 168.8
+  },
+  "lem-multiswitch": {
+   "page": "luce/lem-multiswitch/index.html",
+   "label": "Lemma 10.3 · Several eligible paths",
+   "seconds": 269.0
+  },
+  "lem-nodust-bound": {
+   "page": "luce/lem-nodust-bound/index.html",
+   "label": "Lemma 10.13 · The dust bound",
+   "seconds": 284.9
+  },
+  "lem-nodust-completion": {
+   "page": "luce/lem-nodust-completion/index.html",
+   "label": "Lemma 10.8 · Weighted completion",
+   "seconds": 233.5
+  },
+  "lem-nodust-external": {
+   "page": "luce/lem-nodust-external/index.html",
+   "label": "Lemma 10.11 · External slots in a region",
+   "seconds": 264.7
+  },
+  "lem-nodust-holdback": {
+   "page": "luce/lem-nodust-holdback/index.html",
+   "label": "Lemma 10.10 · Holding back, with other parts unexposed",
+   "seconds": 259.1
+  },
+  "lem-nodust-parts": {
+   "page": "luce/lem-nodust-parts/index.html",
+   "label": "Lemma 10.9 · Completing matching parts",
+   "seconds": 269.4
+  },
+  "lem-nodust-residual": {
+   "page": "luce/lem-nodust-residual/index.html",
+   "label": "Lemma 10.12 · Reduction to residual matchings",
+   "seconds": 289.0
+  },
+  "lem-supply": {
+   "page": "luce/lem-supply/index.html",
+   "label": "Lemma 10.5 · Supply of singletons",
+   "seconds": 300.5
+  },
+  "lem-switch": {
+   "page": "luce/lem-switch/index.html",
+   "label": "Lemma 10.2 · The exact switch",
+   "seconds": 257.9
+  },
+  "lem-twocolour": {
+   "page": "luce/lem-twocolour/index.html",
+   "label": "Lemma 8.1 · The two-colour law",
+   "seconds": 232.2
+  },
+  "lem-twopaths": {
+   "page": "luce/lem-twopaths/index.html",
+   "label": "Lemma 10.6 · Two marked paths",
+   "seconds": 260.4
+  },
+  "prop-corner": {
+   "page": "luce/prop-corner/index.html",
+   "label": "Proposition 9.3",
+   "seconds": 246.8
+  },
+  "prop-frozen": {
+   "page": "luce/prop-frozen/index.html",
+   "label": "Proposition 11.4 · The frozen side",
+   "seconds": 272.5
+  },
+  "prop-nocut": {
+   "page": "luce/prop-nocut/index.html",
+   "label": "Proposition 10.7",
+   "seconds": 255.7
+  },
+  "prop-odd": {
+   "page": "luce/prop-odd/index.html",
+   "label": "Proposition 9.2",
+   "seconds": 226.3
+  },
+  "prop-reduction": {
+   "page": "luce/prop-reduction/index.html",
+   "label": "Proposition 11.9",
+   "seconds": 146.2
+  },
+  "thm-largest": {
+   "page": "luce/thm-largest/index.html",
+   "label": "Theorem 2.12 · The largest cycle above the threshold",
+   "seconds": 206.4
+  },
+  "thm-micro": {
+   "page": "luce/thm-micro/index.html",
+   "label": "Theorem 2.3 · Microscopic side",
+   "seconds": 233.3
+  },
+  "thm-nodust": {
+   "page": "luce/thm-nodust/index.html",
+   "label": "Theorem 2.10 · No dust in the critical window",
+   "seconds": 305.2
+  },
+  "thm-odd": {
+   "page": "luce/thm-odd/index.html",
+   "label": "Theorem 2.4 · Odd cycles with the fast labels last",
+   "seconds": 226.7
+  },
+  "thm-parity": {
+   "page": "luce/thm-parity/index.html",
+   "label": "Theorem 2.5 · Parity limits with the fast labels last",
+   "seconds": 328.6
+  },
+  "thm-scale": {
+   "page": "luce/thm-scale/index.html",
+   "label": "Theorem 2.1 · Cycle scale",
+   "seconds": 163.9
+  },
+  "thm-tail": {
+   "page": "luce/thm-tail/index.html",
+   "label": "Theorem 2.11 · Exponential tail",
+   "seconds": 166.1
+  },
+  "thm-window": {
+   "page": "luce/thm-window/index.html",
+   "label": "Theorem 2.8 · No Poisson–Dirichlet limit in the window",
+   "seconds": 262.2
   }
  }
 }

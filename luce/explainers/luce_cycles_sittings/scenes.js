@@ -7,6 +7,7 @@
     {
       id: 's01-exposure',
       sitting: 1,
+      items: ["lem-exposure", "lem-bernoulli", "lem-centring", "prop-lag"],
       item: 'lem-exposure',
       label: 'Exposure',
       graphical: true,
@@ -25,7 +26,8 @@
     },
     {
       id: 's02-assignment',
-      sitting: 2,
+      sitting: 1,
+      items: ["lem-cond-assign", "lem-block", "lem-holdback", "lem-final", "lem-weighted"],
       item: 'lem-cond-assign',
       label: 'Conditional assignments',
       graphical: true,
@@ -42,7 +44,8 @@
     },
     {
       id: 's03-ranked-cycles',
-      sitting: 3,
+      sitting: 2,
+      items: ["lem-bins", "lem-external", "prop-central", "thm-pd"],
       item: 'thm-pd',
       label: 'Poisson–Dirichlet side',
       graphical: true,
@@ -59,7 +62,8 @@
     },
     {
       id: 's04-forward-survival',
-      sitting: 4,
+      sitting: 3,
+      items: ["lem-holes", "lem-encounters", "lem-irregular", "lem-forward"],
       item: 'lem-forward',
       label: 'Forward survival, fast first',
       graphical: true,
@@ -75,6 +79,11 @@
       draw: figures.forwardSurvival
     }
   ];
+  const scaleScenes = root.LuceScaleScenes || (typeof require !== 'undefined' ? require('./scale_scenes.js') : []);
+  scenes.push(...scaleScenes);
+  scenes.push(...(root.LuceCriticalScenes || require('./critical_scenes.js')));
+  // Private registration extension; original four descriptors above are unchanged.
+  scenes.push(...(root.LuceTailsScenes || require('./tails_scenes.js')));
   root.LuceScenes = scenes;
   if (typeof module !== 'undefined') module.exports = scenes;
 })(globalThis);

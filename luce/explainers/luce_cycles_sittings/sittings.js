@@ -1,16 +1,11 @@
 globalThis.LuceSittings = [
   {
-    "title": "Conventions, exposure and elementary estimates",
+    "title": "The tools: exposure and conditional matching",
     "items": [
       "lem-exposure",
       "lem-bernoulli",
       "lem-centring",
-      "prop-lag"
-    ]
-  },
-  {
-    "title": "Conditional matching lemmas",
-    "items": [
+      "prop-lag",
       "lem-cond-assign",
       "lem-block",
       "lem-holdback",
@@ -19,7 +14,7 @@ globalThis.LuceSittings = [
     ]
   },
   {
-    "title": "Time bins and the Poisson–Dirichlet side",
+    "title": "The Poisson–Dirichlet limit",
     "items": [
       "lem-bins",
       "lem-external",
@@ -28,31 +23,21 @@ globalThis.LuceSittings = [
     ]
   },
   {
-    "title": "Diagonal exposure and the fast-first upper bound",
+    "title": "Cycle-size bounds: fast first and the lower bound",
     "items": [
       "lem-holes",
       "lem-encounters",
       "lem-irregular",
-      "lem-forward"
-    ]
-  },
-  {
-    "title": "Lower bounds",
-    "items": [
+      "lem-forward",
       "lem-bounded-spectrum",
       "lem-bands"
     ]
   },
   {
-    "title": "The fast-last upper bound",
+    "title": "Assembling the cycle scale and microscopic regime",
     "items": [
       "lem-twocolour",
-      "lem-comparison"
-    ]
-  },
-  {
-    "title": "Bounded width, odd cycles and assembly",
-    "items": [
+      "lem-comparison",
       "lem-fixed-width",
       "prop-odd",
       "thm-scale",
@@ -63,52 +48,63 @@ globalThis.LuceSittings = [
     ]
   },
   {
-    "title": "The critical window",
+    "title": "Critical-window tools: deadlines and switches",
     "items": [
       "lem-deadlines",
       "lem-switch",
-      "lem-clocks",
-      "lem-supply",
-      "lem-twopaths",
-      "thm-window",
-      "cor-pd-regime",
-      "prop-nocut"
+      "lem-multiswitch"
     ]
   },
   {
-    "title": "Exponential tails and the largest cycle",
+    "title": "Why the critical window is not Poisson–Dirichlet",
+    "items": [
+      "lem-clocks",
+      "lem-supply",
+      "lem-twopaths",
+      "thm-window"
+    ]
+  },
+  {
+    "title": "No dust in the critical window",
+    "items": [
+      "prop-nocut",
+      "lem-nodust-completion",
+      "lem-nodust-parts",
+      "lem-nodust-holdback",
+      "lem-nodust-external",
+      "lem-nodust-residual",
+      "lem-nodust-bound",
+      "thm-nodust"
+    ]
+  },
+  {
+    "title": "Exponential tails, freezing and the exact threshold",
     "items": [
       "lem-freq",
       "lem-directional",
       "lem-bounded-tails",
-      "thm-tail",
+      "prop-frozen",
+      "cor-pd-regime",
+      "thm-tail"
+    ]
+  },
+  {
+    "title": "The largest cycle: bounds and the remaining gap",
+    "items": [
       "lem-lb-bounded",
       "lem-local",
       "lem-lb-w2",
       "thm-largest",
       "hyp-local",
-      "prop-reduction"
-    ]
-  },
-  {
-    "title": "Total variation to uniform: the scale β ∼ n⁻¹ᐟ²",
-    "items": [
-      "thm-tv",
-      "prop-mallows-tv"
-    ]
-  },
-  {
-    "title": "Excedances: the scale β ∼ n",
-    "items": [
-      "thm-exc",
-      "prop-exc-zero"
-    ]
-  },
-  {
-    "title": "Numerical observations and conjectures",
-    "items": [
-      "conj-window",
+      "prop-reduction",
       "conj-largest"
+    ]
+  },
+  {
+    "title": "Odd cycles and the two parity limits",
+    "items": [
+      "thm-parity",
+      "cor-odd-tail"
     ]
   }
 ];

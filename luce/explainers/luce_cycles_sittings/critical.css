@@ -1,0 +1,4 @@
+/* Only new item sections: preserve every existing scene's CSS and layout. */
+section[id^="c-"] .cp-controls fieldset { flex-wrap: wrap; max-width: 100%; }
+section[id^="c-"] .cp-controls fieldset label { min-width: 0; }
+section[id^="c-"] .cp-controls fieldset span { overflow-wrap: anywhere; }

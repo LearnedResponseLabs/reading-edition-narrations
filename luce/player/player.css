@@ -105,8 +105,8 @@ body.rows .stage,body.rows[data-track] .stage{grid-template-columns:minmax(0,1.4
  #popout{display:inline-block}#popout[aria-pressed="true"]{border-color:var(--fig)}
  /* Popped out: the explainer is pinned above the caption at the height the viewer drags its grip to, and the
     statements scroll in the space left above it. */
- body.pop{padding-bottom:calc(var(--foot,190px) + var(--figh,40vh) + 16px)}
- body.pop .figure{position:fixed;left:8px;right:8px;bottom:calc(var(--foot,190px) + 6px);height:var(--figh,40vh);z-index:6;display:flex;flex-direction:column;filter:drop-shadow(0 4px 12px rgba(0,0,0,.22))}
+ body.pop{padding-bottom:calc(var(--foot,190px) + var(--figh,var(--reading-figh,40vh)) + 16px)}
+ body.pop .figure{position:fixed;left:8px;right:8px;bottom:calc(var(--foot,190px) + 6px);height:var(--figh,var(--reading-figh,40vh));z-index:6;display:flex;flex-direction:column;filter:drop-shadow(0 4px 12px rgba(0,0,0,.22))}
  body.pop .grip{display:block;flex:none;height:24px;margin:0 22%;background:var(--panel);border:1px solid var(--rule);border-bottom:0;border-radius:12px 12px 0 0;cursor:ns-resize;touch-action:none;position:relative}
  body.pop .grip::before{content:'';position:absolute;left:50%;top:9px;width:40px;height:5px;margin-left:-20px;border-radius:3px;background:var(--muted)}
  body.pop .grip:focus-visible{outline:2px solid var(--box)}
@@ -145,3 +145,82 @@ body.embed .intro{display:none}
 .written-box .written{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain}
 .written-box .wb-more{display:block;width:max-content;margin:3px 0 3px auto;height:17px;padding:0 8px;border-radius:8px;background:var(--box);color:#fff;font:600 11px/17px var(--sans,system-ui);pointer-events:none}
 .written-box .wb-more[hidden]{visibility:hidden}
+
+body.pop.reading-figure{--reading-figh:max(140px,calc(100dvh - var(--foot,190px) - 90px))}
+
+body.pop .figure{max-height:var(--compare-figure-cap,none)}
+
+/* Secondary sound settings use the time row; opening their panel cannot change the figure's height budget. */
+.reading-figure .music-settings>summary{cursor:pointer;white-space:nowrap;color:var(--ink);font-size:12px}
+.reading-figure .music-settings>summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.reading-figure .music-settings-panel{position:absolute;bottom:calc(100% + 6px);right:8px;width:min(300px,calc(100% - 16px));padding:10px 12px;background:var(--panel);border:1px solid var(--rule);border-radius:8px;box-shadow:0 4px 14px #0003}
+.reading-figure .music-settings-panel label{display:flex;align-items:center;gap:5px;color:var(--ink)}
+.reading-figure .music-settings-panel label[hidden]{display:none}
+.reading-figure .music-settings-panel .credit{display:block;margin:7px 0 0}
+.reading-figure.music-settings-open .foot{z-index:9}
+.reading-figure.playing .music-settings{display:none}
+
+/* Keep the long, source-faithful clock definition readable beside the comparison. */
+@media (min-width: 1001px) {
+ body.clock-definition-compare[data-track="compare"] .stage {
+  grid-template-columns: minmax(0,.75fr) minmax(0,1.35fr) minmax(0,1.05fr);
+ }
+}
+
+@media (min-width: 1001px) {
+ body.dust-bound-compare[data-track="compare"] .stage {
+  grid-template-columns: minmax(0,1.23fr) minmax(0,1fr) minmax(0,.92fr);
+ }
+ body.holdback-definition-compare[data-track="compare"] .stage {
+  grid-template-columns: minmax(0,.75fr) minmax(0,1.45fr) minmax(0,.95fr);
+ }
+}
+
+@media (min-width: 1001px) {
+ body.holdback-definition-compare[data-track="compare"] :is(.lean, .def) {
+  font-size: 12px;
+  line-height: 1.4;
+ }
+}
+
+/* The visual layer can wrap at addends. Its source-aligned KaTeX table
+   continues to render in wide standalone Compare; the accessible MathML is never reflowed. */
+.dust-addend{display:contents}
+.dust-bound-compare:is([data-track="math"],.dust-reflow-compare[data-track="compare"]) .dust-split > div{font-size:inherit!important}
+.dust-bound-compare:is([data-track="math"],.dust-reflow-compare[data-track="compare"]) .dust-split .katex-html > .base,
+.dust-bound-compare:is([data-track="math"],.dust-reflow-compare[data-track="compare"]) .dust-split .katex-html > .base > .mord,
+.dust-bound-compare:is([data-track="math"],.dust-reflow-compare[data-track="compare"]) .dust-split .katex-html > .base > .mord > .mtable,
+.dust-bound-compare:is([data-track="math"],.dust-reflow-compare[data-track="compare"]) .dust-split .mtable > :is(.col-align-r,.col-align-l),
+.dust-bound-compare:is([data-track="math"],.dust-reflow-compare[data-track="compare"]) .dust-split .mtable > :is(.col-align-r,.col-align-l) > .vlist-t,
+.dust-bound-compare:is([data-track="math"],.dust-reflow-compare[data-track="compare"]) .dust-split .mtable > :is(.col-align-r,.col-align-l) > .vlist-t > .vlist-r:first-child,
+.dust-bound-compare:is([data-track="math"],.dust-reflow-compare[data-track="compare"]) .dust-split .mtable > :is(.col-align-r,.col-align-l) > .vlist-t > .vlist-r:first-child > .vlist,
+.dust-bound-compare:is([data-track="math"],.dust-reflow-compare[data-track="compare"]) .dust-split .mtable > :is(.col-align-r,.col-align-l) > .vlist-t > .vlist-r:first-child > .vlist > span,
+.dust-bound-compare:is([data-track="math"],.dust-reflow-compare[data-track="compare"]) .dust-split .mtable > .col-align-l > .vlist-t > .vlist-r:first-child > .vlist > span > .mord{
+ display:contents;
+}
+.dust-bound-compare:is([data-track="math"],.dust-reflow-compare[data-track="compare"]) .dust-split :is(.katex-html > .base > .strut,
+ .mtable > :is(.col-align-r,.col-align-l) > .vlist-t > .vlist-r:not(:first-child),
+ .mtable > :is(.col-align-r,.col-align-l) > .vlist-t > .vlist-r > .vlist-s,
+ .mtable > :is(.col-align-r,.col-align-l) > .vlist-t > .vlist-r > .vlist > span > .pstrut){
+ display:none;
+}
+.dust-bound-compare:is([data-track="math"],.dust-reflow-compare[data-track="compare"]) .dust-split :is(.katex-html,.katex-html > .base){text-align:left;white-space:normal}
+.dust-bound-compare:is([data-track="math"],.dust-reflow-compare[data-track="compare"]) .dust-split .dust-addend{display:inline-block;white-space:nowrap}
+.dust-bound-compare:is([data-track="math"],.dust-reflow-compare[data-track="compare"]) .dust-split .mtable > .col-align-r > .vlist-t > .vlist-r:first-child > .vlist > span > .mord{display:inline-block;white-space:nowrap}
+.dust-bound-compare:is([data-track="math"],.dust-reflow-compare[data-track="compare"]) .dust-split .weqno{align-self:flex-end}
+
+/* In the Lean track, keep the source and its definition cards visible beside
+   one another when the screen has three columns' worth of room. */
+@media (min-width:1440px){
+ body:is(.dust-bound-compare,.holdback-definition-compare)[data-track="lean"] .stage {
+  grid-template-columns:minmax(0,2.2fr) minmax(0,1fr);
+ }
+ body:is(.dust-bound-compare,.holdback-definition-compare)[data-track="lean"] .lean-panel {
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);
+  align-content:start;gap:12px;
+ }
+ body:is(.dust-bound-compare,.holdback-definition-compare)[data-track="lean"] .lean-main{min-width:0}
+ body:is(.dust-bound-compare,.holdback-definition-compare)[data-track="lean"] .defs:not(:empty){
+  margin-top:0;border-top:0;border-left:1px solid var(--rule);padding:0 0 0 10px;
+ }
+}
