@@ -19,7 +19,7 @@
   "prop-lag": {
    "page": "luce/prop-lag/index.html",
    "label": "Proposition 3.5",
-   "seconds": 302.5
+   "seconds": 302.3
   },
   "lem-cond-assign": {
    "page": "luce/lem-cond-assign/index.html",
@@ -44,7 +44,7 @@
   "lem-forward": {
    "page": "luce/lem-forward/index.html",
    "label": "Lemma 6.4 · Forward survival, fast first",
-   "seconds": 309.6
+   "seconds": 309.4
   },
   "lem-holes": {
    "page": "luce/lem-holes/index.html",
@@ -79,12 +79,12 @@
   "prop-central": {
    "page": "luce/prop-central/index.html",
    "label": "Proposition 5.3",
-   "seconds": 336.4
+   "seconds": 336.3
   },
   "thm-pd": {
    "page": "luce/thm-pd/index.html",
    "label": "Theorem 2.2 · Poisson–Dirichlet side",
-   "seconds": 326.6
+   "seconds": 325.9
   },
   "conj-largest": {
    "page": "luce/conj-largest/index.html",
@@ -99,12 +99,12 @@
   "cor-pd-regime": {
    "page": "luce/cor-pd-regime/index.html",
    "label": "Corollary 2.9 · The Poisson–Dirichlet regime",
-   "seconds": 238.2
+   "seconds": 237.7
   },
   "cor-window": {
    "page": "luce/cor-window/index.html",
    "label": "Corollary 2.7 · The critical window",
-   "seconds": 226.2
+   "seconds": 226.0
   },
   "hyp-local": {
    "page": "luce/hyp-local/index.html",
@@ -114,12 +114,12 @@
   "lem-bands": {
    "page": "luce/lem-bands/index.html",
    "label": "Lemma 7.2 · Local bands",
-   "seconds": 204.2
+   "seconds": 204.1
   },
   "lem-bounded-spectrum": {
    "page": "luce/lem-bounded-spectrum/index.html",
    "label": "Lemma 7.1 · Bounded spectrum",
-   "seconds": 160.6
+   "seconds": 160.8
   },
   "lem-bounded-tails": {
    "page": "luce/lem-bounded-tails/index.html",
@@ -144,12 +144,12 @@
   "lem-directional": {
    "page": "luce/lem-directional/index.html",
    "label": "Lemma 11.2 · Directional tails",
-   "seconds": 161.3
+   "seconds": 161.1
   },
   "lem-fixed-width": {
    "page": "luce/lem-fixed-width/index.html",
    "label": "Lemma 9.1 · Fixed-width upper bounds",
-   "seconds": 168.1
+   "seconds": 167.8
   },
   "lem-freq": {
    "page": "luce/lem-freq/index.html",
@@ -179,7 +179,7 @@
   "lem-nodust-bound": {
    "page": "luce/lem-nodust-bound/index.html",
    "label": "Lemma 10.13 · The dust bound",
-   "seconds": 284.9
+   "seconds": 284.6
   },
   "lem-nodust-completion": {
    "page": "luce/lem-nodust-completion/index.html",
@@ -219,7 +219,7 @@
   "lem-twocolour": {
    "page": "luce/lem-twocolour/index.html",
    "label": "Lemma 8.1 · The two-colour law",
-   "seconds": 232.2
+   "seconds": 232.4
   },
   "lem-twopaths": {
    "page": "luce/lem-twopaths/index.html",
@@ -229,22 +229,22 @@
   "prop-corner": {
    "page": "luce/prop-corner/index.html",
    "label": "Proposition 9.3",
-   "seconds": 246.8
+   "seconds": 246.7
   },
   "prop-frozen": {
    "page": "luce/prop-frozen/index.html",
    "label": "Proposition 11.4 · The frozen side",
-   "seconds": 272.5
+   "seconds": 272.4
   },
   "prop-nocut": {
    "page": "luce/prop-nocut/index.html",
    "label": "Proposition 10.7",
-   "seconds": 255.7
+   "seconds": 255.0
   },
   "prop-odd": {
    "page": "luce/prop-odd/index.html",
    "label": "Proposition 9.2",
-   "seconds": 226.3
+   "seconds": 226.4
   },
   "prop-reduction": {
    "page": "luce/prop-reduction/index.html",
@@ -259,12 +259,12 @@
   "thm-micro": {
    "page": "luce/thm-micro/index.html",
    "label": "Theorem 2.3 · Microscopic side",
-   "seconds": 233.3
+   "seconds": 233.2
   },
   "thm-nodust": {
    "page": "luce/thm-nodust/index.html",
    "label": "Theorem 2.10 · No dust in the critical window",
-   "seconds": 305.2
+   "seconds": 305.4
   },
   "thm-odd": {
    "page": "luce/thm-odd/index.html",
@@ -279,7 +279,7 @@
   "thm-scale": {
    "page": "luce/thm-scale/index.html",
    "label": "Theorem 2.1 · Cycle scale",
-   "seconds": 163.9
+   "seconds": 163.7
   },
   "thm-tail": {
    "page": "luce/thm-tail/index.html",
@@ -289,7 +289,7 @@
   "thm-window": {
    "page": "luce/thm-window/index.html",
    "label": "Theorem 2.8 · No Poisson–Dirichlet limit in the window",
-   "seconds": 262.2
+   "seconds": 261.7
   }
  }
 }
